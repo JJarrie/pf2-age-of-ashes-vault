@@ -1,0 +1,23 @@
+---
+type: lieu
+aliases: ["École pour filles de dame Docur", "école de dame Docur"]
+tags: [lieu, livre-3, kintargo]
+source: "Livre 3, p. 40-41 (PDF)"
+statut: complet
+categorie: site
+parent: "[[Kintargo]]"
+---
+
+# École pour filles de dame Docur
+
+> Pensionnat privé de **[[Kintargo]]** (architecture elfique), fondé il y a deux siècles par **[[Mialari Docur]]**. Sanctuaire pour demi-elfes de milieux prospères — et **couverture du réseau d'espionnage [[Lacunafex]]** et d'une **planque du [[Réseau Campanule]]**.
+
+## Description
+Bâtiment de pierre pâle gravé de lierres/fleurs, 5 portes en arche (Livraisons, Parents, Élèves, Professeurs, Visiteurs). Enseignement réputé (lettres, langues, musique) — façade du Lacunafex (espionnage).
+
+## Rôle dans la campagne
+- Les **élèves escrimeuses** ont capturé 3 voyous de la Triade venus « nettoyer » la planque. **[[Mialari Docur]]** propose plusieurs options (dont la **fausse évasion** pour filer les voyous jusqu'à la [[Tour Tanessen]]).
+
+## Liens
+- Rattaché à : [[Kintargo]] · Directrice : [[Mialari Docur]] · Réseaux : [[Lacunafex]] · [[Réseau Campanule]]
+- Scénario : [[Chapitre 2 — Des ombres dans la Cité d'argent]]

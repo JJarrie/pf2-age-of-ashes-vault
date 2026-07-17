@@ -1,0 +1,844 @@
+---
+type: index
+aliases: ["Sommaires des livres", "Signets PDF", "Tables des matières"]
+tags: [index, sommaire, sources]
+statut: complet
+---
+
+# Sommaires des livres (signets PDF)
+
+> Index généré depuis les signets des PDF. Le numéro de page = page du PDF **et** page du `.txt` dans `_Sources/` (numérotation 1:1). Citer `Livre X, p. Y`.
+
+## Guide du joueur  
+*Niveaux — · `pf2_l01_guide_du_joueur_age_des_cendres_web_v0.pdf` · `_Sources/pf2_l01_guide_du_joueur_age_des_cendres_web_v0.txt`*
+
+_(pas de signets)_
+
+## Livre 1 — La Colline du Chevalier Infernal  
+*Niveaux 1–4 · `pf2_cam01a_la_colline_du_chevalier_infernal_web_v0.pdf` · `_Sources/pf2_cam01a_la_colline_du_chevalier_infernal_web_v0.txt`*
+
+- p.5 — La colline du Chevalier infernal
+  - p.6 — Chapitre 1 : Les élus du conseil
+    - p.8 — Bienvenue à Brèchemont
+      - p.8 — Se présenter devant le conseil de la ville
+      - p.8 — Avant l’Appel aux héros
+      - p.9 — À l’extérieur de l’hôtel de ville
+    - p.10 — L’Appel aux héros
+      - p.11 — Des ricanements dans la fumée
+      - p.13 — Conséquences de l’incendie
+  - p.14 — Chapitre 2 : La citadelle en ruine
+    - p.17 — A1. Vestibule
+    - p.17 — A2. Couloirs
+    - p.18 — A3. Baraquements
+    - p.19 — A4. Cuisine
+    - p.19 — A5. Réfectoire
+    - p.19 — A6. Salle d’instruction
+    - p.20 — A7. Garde-manger
+    - p.20 — A8. Salle d’entraînement
+    - p.20 — A9. Matériel pour l’Épreuve
+    - p.21 — A10. Arène de l’Épreuve
+    - p.23 — A11. Promenade de Paravicar
+    - p.24 — A12. Cour intérieure
+    - p.25 — A13. Tribunal de la Pointe
+    - p.26 — A14. Salle d’attente
+    - p.26 — A15. Annexe du tribunal
+    - p.26 — A16. Bureau du licteur
+    - p.27 — A17. Salle des archives
+    - p.27 — A18. Salle de lecture
+    - p.27 — A19. Salle des greffiers
+    - p.28 — A20. Archives juridiques
+    - p.28 — A21. Cellules
+    - p.28 — A22. Remparts
+    - p.29 — Interroger Calmont
+    - p.30 — Les gobelins Impétueux-bafouilleurs
+  - p.32 — Chapitre 3 : La citadelle inférieure
+    - p.33 — Dans les cryptes d’Altaérein
+      - p.33 — B1. Le hall des cryptesModérée 2
+      - p.35 — B2. Salle de criseFaible 2
+      - p.35 — B3. Halls de la gloire
+      - p.36 — B4. Armurerie ouestFaible 2
+      - p.36 — B5. Armurerie estModérée 2
+      - p.37 — B6. Maître des lamesModérée 2
+      - p.38 — B7. AntichambreModérée 2
+      - p.39 — B8. Appartements du licteurFaible 2
+      - p.40 — B9. SalonModérée 2
+      - p.40 — B10. Salles nordFaible 2
+      - p.41 — B11. Chambre sud du maralicteur
+      - p.41 — B12. Sépulcre de la Pointe
+      - p.42 — B13. Hall des tombeauxModérée 3
+      - p.43 — B14. OssuaireModérée 3
+      - p.44 — B15. Hall des licteursModérée 3
+      - p.44 — B16. Caveau de la Pointe
+      - p.45 — B17. Remise des ornements
+  - p.46 — Chapitre 4 : Les secrets de Brèchemont
+    - p.46 — L’Oreille confite
+      - p.47 — Parler à Roxie
+    - p.48 — La Maison du bel ouvrage
+      - p.48 — Salle de recherche de Voz
+      - p.49 — Appartements personnels de Voz
+    - p.49 — La Voie du gardien
+      - p.50 — Les Lames sanglantes
+      - p.51 — C1. La clairière de l’avant-poste
+      - p.51 — C2. Tour de guet centraleFaible 3
+      - p.52 — C3. Plateforme nordTriviale 3
+      - p.52 — C4. Vieille réserveFaible 3
+      - p.53 — C5. Plateforme sudTriviale 3
+      - p.53 — C6. Entrée des grottes
+      - p.53 — C7. Tanière du tixitogFaible 3
+      - p.54 — C8. Campement de VozSérieuse 3
+    - p.55 — Les cavernes du Sang gobelin
+      - p.56 — D1. Nid d’araignéesModérée 4
+      - p.57 — D2. Refuge de RénaliTriviale 4
+      - p.57 — D3. Trône du dieu gobelinSérieuse 4
+      - p.59 — D4. Salle des trésors du dieu gobelin
+      - p.59 — D5. Fosse aux champignons
+      - p.60 — D6. Zone relais du portail du LotusSérieuse 4
+      - p.61 — D7. L’Anneau d’Alséta
+      - p.62 — D8. La chambre forte d’AlsétaFaible 4
+    - p.63 — Conclure l’aventure
+- p.64 — Brèchemont, l’avant-poste des secrets
+  - p.65 — Histoire de la ville
+    - p.66 — Le secret de Brèchemont
+    - p.66 — Gouvernement
+      - p.67 — Les conseillers de la ville
+    - p.68 — Religion
+    - p.68 — Endroits notables
+      - p.69 — 1. Archives de Brèchemont
+      - p.69 — 2. Scierie de la Brèche
+      - p.69 — 3. Hôtel de ville de Brèchemont
+      - p.69 — 4. Au tonneau de Cayden
+      - p.69 — 5. Fourrures de la forêt Écarlate
+      - p.70 — 6. La grande maison des Rêves
+      - p.70 — 7. Complainte de Lamond
+      - p.70 — 8. Cercle des fontaines
+      - p.70 — 9. Morgue de Morta
+      - p.70 — 10. Oreille confite
+      - p.70 — 11. Maison Posandi
+      - p.70 — 12. Hacher et Menu
+      - p.71 — 13. Maison du bel ouvrage
+      - p.71 — 14. Le Sourire de Shélyn
+      - p.71 — 15. Maçonnerie de Sailledent
+      - p.71 — 16. Chariots et roues de Vusker
+      - p.71 — 17. Répit du magicien
+- p.72 — Boîte à outils de l’aventure
+  - p.73 — L’Anneau d’Alséta et la colère de Dahak
+    - p.73 — Un âge des cendres
+    - p.73 — L’histoire de Mengkare
+      - p.74 — La Glorieuse Entreprise
+    - p.75 — La Triade écarlate
+      - p.76 — L’Anneau et la Triade
+    - p.77 — Chronologie de la campagne
+    - p.78 — Résumé de L’Âge des cendres
+      - p.78 — La colline du Chevalier infernal
+      - p.78 — La secte des Braises
+      - p.78 — Brûlons demain !
+      - p.78 — Les flammes de la cité hantée
+      - p.78 — Contre la Triade écarlate
+      - p.79 — Promesses brisées
+    - p.79 — Trésors de la colline du Chevalier infernal
+  - p.80 — Rénali
+    - p.81 — Rôle dans la campagne
+  - p.82 — Voz Lirayne
+    - p.83 — Rôle dans la campagne
+  - p.84 — Warbal des Impétueux-bafouilleurs
+    - p.85 — Rôle dans la campagne
+    - p.86 — Anadi
+      - p.86 — Chasseur anadis
+      - p.87 — Sage anadi
+      - p.87 — Aîné anadi
+    - p.88 — Carapace funeste
+    - p.89 — Gardien des portes
+    - p.90 — Grauladon
+    - p.91 — Oiseau impérial
+    - p.92 — Souverain infernal
+    - p.93 — Tixitog
+    - p.94 — Dans le prochain épisode
+      - p.94 — La secte des Braises
+      - p.94 — Mode de vie des Ekujaes
+      - p.94 — Une boîte à outils pour l’aventure et bien plus encore !
+
+## Livre 2 — La Secte des Braises  
+*Niveaux 4–7 · `pf2_cam01b_la_secte_des_braises_web_v1.pdf` · `_Sources/pf2_cam01b_la_secte_des_braises_web_v1.txt`*
+
+- p.5 — La secte des Braises
+  - p.6 — Chapitre 1 : Les enfants déicides
+    - p.8 — Lancer l’aventure
+      - p.8 — Un guide serviable
+      - p.9 — Revendiquer la citadelle d’Altaérein
+      - p.9 — Réparer le portail du Chasseur
+      - p.10 — La zone relais du portail du Chasseur
+      - p.12 — Le temple de Kétéphys
+      - p.14 — Parler à Jahsi
+      - p.15 — L’or contaminé
+    - p.15 — Akrivel
+      - p.16 — Se lier d’amitié avec les Ekujaes
+    - p.17 — Les alliés du clan du Léopard
+    - p.18 — Avant le festin
+      - p.18 — Événement 1. Un jeu dansant
+      - p.19 — Événement 2. L’approbation d’Harriet
+      - p.20 — Événement 3. Chasser pour manger
+      - p.22 — Événement 4. Les jumelles léopards.
+    - p.23 — Pendant le festin
+      - p.23 — Événement 5. Les entremetteurs
+      - p.24 — Événement 6. Tournoi de mangeurs de piments
+      - p.25 — Événement 7. Le cercle des conteurs
+      - p.26 — Événement 8. Parler à Nketiah
+  - p.28 — Chapitre 2 : Les colonnes de la ruine
+    - p.28 — Dans la jungle
+      - p.29 — Le rituel de Belmazog
+      - p.30 — Les colonnes draconiques
+    - p.31 — Rencontres dans la jungle
+      - p.31 — Utiliser la rivière
+      - p.32 — A1. Akrivel
+      - p.32 — A2. Le temple de Kétéphys
+      - p.32 — A3. Les mineurs kobolds
+      - p.35 — A4. Le peuple des Éléphants
+      - p.35 — A5. La colonne noire
+      - p.36 — A6. L’ange lié à la terre
+      - p.38 — A7. La colonne bleue
+      - p.39 — A8. La colonne verte
+      - p.40 — A9. La colonne indigo
+      - p.40 — A10. Une ruine gênante
+      - p.43 — A11. Les chasseurs de démons affins de la pluie
+      - p.44 — A12. La colonne jaune
+      - p.44 — A13. La forteresse du Chagrin
+      - p.44 — A14. La mine des Griffes de braise
+      - p.44 — A15. La colonne orange
+      - p.45 — A16. La colonne rouge
+  - p.46 — Chapitre 3 : Du sang contre de l’or
+    - p.47 — La mine des Griffes de braise
+      - p.47 — Les Griffes de braise en alerte
+      - p.49 — Les rumeurs parmi les Griffes de braise
+      - p.49 — B1. L’approche du campement
+      - p.49 — B2. Nid du vrock
+      - p.49 — B3. Campement des sabosans
+      - p.50 — B4. Lits des malades
+      - p.51 — B5. Dortoir
+      - p.51 — B6. Fosse à feu
+      - p.51 — B7. Poste de tri
+      - p.52 — B8. Laboratoire de Hezle
+      - p.53 — B9. Cage de la bête
+      - p.54 — B10. Rebuts contaminés
+      - p.54 — B11. Mine d’or
+      - p.55 — B12. Mare des ruissellements
+  - p.56 — Chapitre 4 : L’héritage d’os et de cendres
+    - p.56 — La forteresse du Chagrin
+      - p.56 — L’enveloppe de Dahak
+      - p.57 — C1. L’approche
+      - p.58 — C2. Entrée principale
+      - p.58 — C3. Dortoir
+      - p.59 — C4. La forge
+      - p.59 — C5. Cuisine
+      - p.59 — C6. Entrée du sanctuaire
+      - p.61 — C7. Salle de rassemblement
+      - p.61 — C8. La salle de Kyrion
+      - p.62 — C9. Salle de rituel
+      - p.63 — Parler à Belmazog
+      - p.64 — Parler à Kyrion
+    - p.65 — Conclure l’aventure
+- p.66 — Le mode de vie des Ekujaes
+  - p.67 — Histoire
+  - p.68 — Apparence
+  - p.68 — Société
+  - p.69 — Religion
+  - p.69 — Culture
+    - p.70 — L’âme des Ekujaes
+    - p.70 — Bijoux et kélédi
+    - p.71 — Le combat contre la Grande obscurité
+  - p.71 — Relations
+- p.72 — Boîte à outils de l’aventure
+  - p.73 — Camper dans la jungle
+    - p.73 — Les trésors de la secte des Braises
+    - p.74 — Gouverner la citadelle d’Altaérein
+      - p.74 — Gestion et organisation
+      - p.75 — Les activités de réparations basiques
+      - p.76 — Les activités d’amélioration
+      - p.77 — Les assistants embauchés
+  - p.78 — Belmazog
+    - p.79 — Rôle dans la campagne
+  - p.80 — Nketiah
+    - p.81 — Rôle dans la campagne
+    - p.82 — Asanbosam
+    - p.83 — Bida
+    - p.84 — Biloko
+      - p.84 — Guerrier biloko
+      - p.84 — Vétéran biloko
+      - p.85 — Éloko
+    - p.86 — Charau-ka
+      - p.86 — Guerrier charau-ka
+      - p.87 — Acolyte d’Angazhan charau-ka
+      - p.87 — Boucher charau-ka
+    - p.88 — Grippli
+      - p.88 — Éclaireur grippli
+      - p.89 — Archer grippli
+      - p.89 — Orateur végétal grippli
+    - p.90 — Kishi
+    - p.91 — Mokélé-mbembé
+    - p.92 — Sabosan
+    - p.93 — Sève vivante
+    - p.94 — Dans le prochain épisode
+      - p.94 — Brûlons demain !
+      - p.94 — Le guide du Corbel
+      - p.94 — L’antre des dragons
+      - p.94 — Une boîte à outils pour l’aventure et bien plus encore !
+
+## Livre 3 — Brûlons Demain  
+*Niveaux 8–10 · `pf2_cam01c_brulons_demain_web_v1.pdf` · `_Sources/pf2_cam01c_brulons_demain_web_v1.txt`*
+
+- p.5 — Brûlons demain !
+  - p.6 — Chapitre 1 : Sur le chemin de Kintargo
+    - p.8 — Lancer l’aventure
+      - p.8 — Le charron disparu
+    - p.8 — La boutique du charron
+      - p.8 — A1. L’atelierFaible 9
+      - p.9 — A2. La réserveModérée 9
+      - p.10 — A3. La chambre
+      - p.11 — Une rencontre oppressante
+      - p.12 — Qu’est-ce que la Triade écarlate ?
+    - p.12 — La zone relais du portail des Songes
+      - p.13 — B1. Le tombeau d’Abelstia
+      - p.13 — B2. Des rêves effroyablesFaible 9
+      - p.14 — B3. Des rêves mensongersModérée 9
+      - p.15 — B4. L’arche assombrieSérieuse 9
+    - p.16 — Les pillards de Cap cyprès
+      - p.17 — Cap cyprès
+      - p.17 — Patrouille d’esclavagistesModérée 9
+    - p.19 — Le Sourire du génie
+      - p.19 — C1. Le quaiFaible 9
+      - p.20 — C2. Le pontModérée 9
+      - p.20 — C3. La cabine du capitaine
+      - p.21 — C4. La caleModérée 9
+      - p.22 — C5. La cambuse du bateau
+    - p.22 — Le hangar à bateaux de Cap cyprès
+      - p.23 — D1. L’intérieur du hangar à bateauxModérée 9
+      - p.23 — D2. Réserve de matériel de pêche
+    - p.24 — Fumoir des Neuf écus
+      - p.24 — E1. La cour du fumoirModérée 9
+      - p.25 — E2. Le toit du fumoirModérée 9
+      - p.26 — E3. Intérieur du fumoir
+      - p.26 — Les héros de Cap cyprès
+  - p.28 — Chapitre 2 : Des ombres dans la Cité d’argent
+    - p.29 — Les fantômes du passé
+    - p.30 — Les Importations du Crépuscule
+      - p.30 — Se renseigner sur les Importations du Crépuscule
+      - p.31 — Se rendre à l’entrepôt
+      - p.31 — F1. La boutique
+      - p.33 — F2. Le couloir
+      - p.33 — F3. Le bureau
+      - p.33 — F4. L’entrepôtFaible 10
+      - p.34 — F5. Le recoin fortifiéModérée 10
+    - p.35 — La Colline aux cerfs-volants
+      - p.36 — Une interruption diaboliqueSérieuse 10
+    - p.38 — Le Café des longues routes
+      - p.38 — G1. Le restaurantModérée 10
+      - p.38 — G2. Le bureau
+      - p.38 — G3. Le garde-manger
+      - p.39 — G4. Le salonModérée 10
+      - p.39 — G5. La salle de repos des employés
+      - p.40 — G6. La chambre d’amis
+      - p.40 — G7. La chambre de Laria
+    - p.40 — L’École pour filles de dame Docur
+      - p.41 — Les prisonniers de dame Mialari
+      - p.41 — Interrogatoire
+      - p.41 — La fausse évasion
+    - p.42 — Tour Tanessen
+      - p.42 — L’intérieur de la Tour Tanessen
+      - p.43 — H1. Le sixième niveauModérée 10
+      - p.43 — H2. Le septième niveauSérieuse 10
+      - p.44 — H3. Le huitième niveauSérieuse 10
+      - p.47 — Parler avec les prisonniers
+  - p.48 — Chapitre 3 : La carrière sans issue
+    - p.48 — En direction du sud
+      - p.49 — Pierreblanche
+    - p.49 — La carrière de granit d’Ombrété
+      - p.51 — J1. Le chemin menant à la carrière
+      - p.51 — J2. La fosse de la carrièreModérée 11
+      - p.52 — J3. Le poste de gardeModérée 11
+      - p.52 — J4. Les baraquements des esclavagistesModérée 11
+      - p.52 — J5. Les quartiers des géantsModérée 11
+      - p.52 — J6. Le vestibuleModérée 11
+      - p.53 — J7. Le sanctuaire de MinderhalSérieuse 11
+      - p.54 — J8. La chambre des empoisonneursModérée 11
+      - p.55 — J9. La chambre de VaklishModérée 11
+      - p.56 — J10. Les quartiers de Laslunn
+      - p.56 — J11. La salle de l’écluseExtrême 11
+      - p.58 — J12. Le poste de guetModérée 11
+    - p.59 — Conclure l’aventure
+- p.60 — Le guide du Corbel
+  - p.61 — Histoire
+  - p.61 — Gouvernement
+  - p.62 — Lieux importants
+  - p.64 — Kintargo
+    - p.64 — Kintargo en un clin d’œil
+    - p.65 — Lieux importants dans Kintargo
+- p.66 — L’antre des dragons
+  - p.67 — Trésors
+  - p.68 — Les dragons chromatiques
+  - p.70 — Les dragons métalliques
+  - p.71 — Les autres dragons
+- p.72 — Boîte à outils de l’aventure
+  - p.73 — Trésors de l’aventure
+  - p.74 — Le savoir du Lacunafex
+    - p.74 — Les dons du Lacunafex
+    - p.75 — Les sorts du Lacunafex
+  - p.76 — Archétype de cultivateur du Campanule
+  - p.78 — Démon kalavakus
+  - p.79 — Diable osyluth
+  - p.80 — Géant de l’ombre
+  - p.81 — Roussalka
+  - p.82 — Sanglier sanglant
+  - p.83 — Velstrac
+    - p.83 — Augure
+    - p.84 — Évangéliste
+    - p.85 — Interlocuteur
+    - p.86 — Chef de chœur
+  - p.87 — Vestige de Barzillai
+  - p.88 — Laslunn
+    - p.88 — Utilisation dans la campagne
+  - p.90 — Mialari Docur
+    - p.91 — Utilisation dans la campagne
+  - p.92 — Nolly Peltry
+    - p.93 — Utilisation dans la campagne
+    - p.94 — Dans le prochain épisode
+      - p.94 — Les flammes de la cité hantée
+      - p.94 — Kovlar
+      - p.94 — Droskar
+      - p.94 — Une boîte à outils pour l’aventure et bien plus encore !
+
+## Livre 4 — Les Flammes de la Cité Hantée  
+*Niveaux 11–13 · `pf2_cam01d_les_flammes_de_la_cite_hantee_web_v1.pdf` · `_Sources/pf2_cam01d_les_flammes_de_la_cite_hantee_web_v1.txt`*
+
+- p.5 — Les flammes de la cité hantée
+  - p.6 — Chapitre 1 : Les échos des morts
+    - p.8 — Lancer l’aventure
+      - p.8 — Le portail des Joyaux
+      - p.8 — La zone relais du portail des JoyauxSérieuse 12
+    - p.12 — Les tunnels de cristal
+      - p.12 — A1. Caverne carnivore
+      - p.12 — A2. Nid des vers
+    - p.13 — Hall des géants voraces
+      - p.13 — B1. Salle des débats
+      - p.13 — B2. Hall décrépit
+      - p.14 — B3. Ferme blême
+      - p.15 — B4. Cuisine « hantée »
+      - p.15 — B5. Grand hall
+      - p.16 — Rencontrer Parjil
+  - p.18 — Chapitre 2 : Bienvenue à Kovlar
+    - p.18 — La cour des Régents
+      - p.19 — Influencer la cour
+    - p.23 — Les tâches des régents
+      - p.23 — Tâche 1 : Vérifier les murs
+      - p.24 — Tâche 2. Portés disparus
+      - p.25 — Tâche 3 : Une curieuse expédition
+      - p.25 — Tâche 4 : Affaires douteuses
+      - p.26 — Tâche 5. Terreur profonde
+      - p.27 — Tâche 6. Un vol dans les caveaux
+      - p.29 — Fausse arrestation
+      - p.30 — La prison de Cisèlepierre
+    - p.31 — La Forge cachée
+      - p.31 — Localiser la Forge cachée
+      - p.32 — Caractéristiques de la Forge cachée
+      - p.33 — D1. Entrée
+      - p.33 — D2. Couloir
+      - p.34 — D3. La chambre des esclaves
+      - p.34 — D4. Moulin incessant
+      - p.34 — D5. Forge
+      - p.35 — D6. Tunnel de sortie
+  - p.36 — Chapitre 3 : Au cœur de la cité hantée
+    - p.36 — Factions de Saggorak
+      - p.36 — Les Liés
+      - p.36 — Les Affamés
+      - p.37 — Les Murmures
+      - p.37 — Les Caparaçonnés
+      - p.37 — Les Pions
+    - p.38 — Vieil atelier
+      - p.38 — E1. Sous-sol
+      - p.39 — E2. Sanctuaire de Droskar
+      - p.39 — E3. Quartiers des hommes
+      - p.39 — E4. Salle commune
+      - p.39 — E5. Quartier des femmes
+      - p.39 — E6. Laboratoire d’alchimie
+      - p.40 — E7. Chambre de Zuferian
+    - p.40 — Explorer Saggorak
+      - p.41 — Nains dévoreurs
+      - p.41 — Toile des goliaths
+      - p.41 — Fantômes affamés
+      - p.41 — Étranges traqueurs
+      - p.42 — Voraces vindicatifs
+      - p.42 — L’offre du vieux roi
+      - p.42 — Audience avec le roi
+    - p.45 — Halls Hantés
+      - p.45 — F1. Vestibule
+      - p.45 — F2. Grand hall
+      - p.46 — F3. Chambre
+    - p.46 — Sanctuaire des Affamés
+      - p.47 — G1. Entrée du sanctuaire
+      - p.47 — G2. Grotte de fabrication des golems
+      - p.48 — G3. Salle d’inspection
+      - p.49 — G4. Arrière-caverne
+    - p.51 — Temple de Tous les dieux
+      - p.51 — H1. L’approche
+      - p.51 — H2. Hall central
+      - p.52 — H3. Chapelle de Bolka
+      - p.53 — H4. Aile de Folgrit
+      - p.53 — H5. Atrium
+      - p.53 — H6. Salles du serment et de la clémence
+      - p.54 — H7. Autel de Magrim
+      - p.54 — H8. Mausolée de Magrim
+      - p.54 — H9. Autel de Drangvitt
+      - p.54 — H10. Prison
+      - p.55 — H11. Forge de Droskar
+      - p.56 — H12. Forge de Torag
+    - p.56 — Le domaine du dragon
+      - p.57 — I1. Trop-plein
+      - p.57 — I2. La Gardienne
+      - p.58 — I3. Promenade des gardes
+      - p.58 — I4. Antre de Veshumirix
+    - p.59 — Conclure l’aventure
+- p.61 — Droskar
+  - p.61 — Incarnation et royaume
+  - p.62 — Dogme et fidèles
+  - p.63 — Temples et lieux de culte
+  - p.63 — Le rôle d’un prêtre de Droskar
+  - p.63 — Fêtes sacrées
+  - p.64 — Maximes
+  - p.64 — Texte sacré
+  - p.64 — Relations avec les autres religions
+  - p.64 — Droskar (NM)
+    - p.64 — Avantages de fidèle
+  - p.65 — Nouvelles règles
+    - p.65 — Historique
+    - p.65 — Don
+    - p.65 — Domaine du labeur
+- p.66 — Guide de Kovlar
+  - p.66 — Histoire
+  - p.67 — Gouvernement
+  - p.69 — Culture
+  - p.69 — La vie souterraine
+  - p.70 — La Mort qui rôde
+  - p.70 — Adages
+  - p.70 — Fêtes sacrées
+  - p.70 — Habitats
+    - p.70 — La Barricade
+    - p.71 — Commerce
+    - p.72 — Terrefeu
+    - p.72 — Le terrier aux champignons
+    - p.72 — Bord-du-lac
+    - p.73 — Le quartier des Voyageurs
+- p.74 — Boîte à outils de l’aventure
+  - p.75 — Trésors de l’aventure
+    - p.75 — Runes de Saggorak
+      - p.75 — Runes pour dague de clan
+      - p.75 — Trésors de Saggorak
+    - p.76 — Archétype gardien des cristaux
+      - p.77 — Sorts focalisés du gardien des cristaux
+  - p.78 — Cristal carnivore
+  - p.79 — Dalos
+  - p.80 — Déculi
+  - p.81 — Dévoreur
+  - p.82 — Dragon de magma
+  - p.84 — Gashadokuro
+  - p.85 — Mort dracobalafré
+  - p.86 — Rejet de la forge
+  - p.87 — Ruine des âmes
+  - p.88 — Kelda Halrig
+    - p.89 — Rôle dans la campagne
+  - p.90 — Ilssrah Ambromel
+    - p.91 — Rôle dans la campagne
+  - p.92 — Veshumirix
+    - p.93 — Rôle dans la campagne
+    - p.94 — Dans le prochain épisode
+      - p.94 — Contre la Triade écarlate
+      - p.94 — Écologie des sorcewyrds
+      - p.94 — L’aiudara perdue
+      - p.94 — Une boîte à outils pour l’aventure et bien plus encore !
+
+## Livre 5 — Contre la Triade Écarlate  
+*Niveaux 14–17 · `pf2_cam01e_contre_la_triade_ecarlate_web_v1.pdf` · `_Sources/pf2_cam01e_contre_la_triade_ecarlate_web_v1.txt`*
+
+- p.5 — Les flammes de la cité hantée
+  - p.6 — Chapitre 1 : En quête de la Cité du commerce
+    - p.7 — La zone relais du portail du Crépuscule
+      - p.8 — A1. Galerie des artifices elfiques
+      - p.9 — A2. Art éternel
+      - p.9 — A3. Quartiers temporaires
+      - p.9 — A4. Sanctuaire de Findeladlara
+      - p.9 — A5. Salle de sortie
+      - p.10 — Un spectacle de désolation
+    - p.11 — Tempête de sable
+    - p.13 — Plaine-du-Trouveur
+      - p.13 — Opportunistes élémentaires
+      - p.14 — Rassemblement au Bassin de Bazal
+      - p.14 — Sauver les survivants dispersés
+      - p.16 — La Plainte qui érode
+    - p.17 — Après la tempête
+  - p.18 — Chapitre 2 : La triple défaite
+    - p.18 — Arrivée à Katapesh
+      - p.19 — Timing du chapitre
+    - p.20 — Intermèdes à Katapesh
+      - p.20 — Se faire des relations
+      - p.20 — Gagner de l’argent
+      - p.20 — Organiser un événement
+      - p.20 — Influencer une guilde
+      - p.21 — Enquêter sur la Triade écarlate
+      - p.21 — Lancer un défi
+      - p.22 — Rechercher des objets inhabituels
+    - p.22 — Guildes de Katapesh
+    - p.23 — Tâche 1 : Libération
+      - p.24 — Commencer cette tâche
+      - p.24 — Aperçu de l’enlèvement
+      - p.25 — Phase 1 : travail de terrain
+      - p.26 — Phase 2 : infiltration
+      - p.30 — Phase 3 : sauvetage
+      - p.31 — Phase 4 : extraction
+      - p.31 — Fin de la mission
+    - p.32 — Tâche 2. Un problème avec les caravanes
+      - p.33 — Commencer cette tâche
+      - p.33 — Un problème avec les caravanes
+    - p.34 — Tâche 3 : Du sang sur le sable
+      - p.34 — Commencer cette tâche
+      - p.34 — Phase 1 : qualification
+      - p.35 — Phase 2 : prestige
+      - p.36 — Phase 3 : duel pour le contrôle de la guilde
+    - p.37 — Tâche 4 : La romance du chameau
+      - p.37 — Commencer cette tâche
+      - p.37 — Pister Ombre des dunes
+      - p.38 — L’ombre du simurgh
+    - p.40 — Tâche 5. Métaux et malveillance
+      - p.40 — Commencer cette tâche
+      - p.41 — Parler à Mekrem
+      - p.41 — Rechercher des indices
+      - p.42 — Se confronter aux voleurs de la Triade
+      - p.43 — Restaurer la réputation de Mekrem
+    - p.44 — Tâche 6. Approbation discrète
+      - p.44 — Commencer cette tâche
+      - p.44 — Rencontre avec Spectre
+      - p.46 — La fontaine des Ibis
+    - p.47 — Tâche 7 : Relations toxiques
+      - p.47 — Commencer cette tâche
+      - p.48 — La guilde des Fabricants de poison
+      - p.48 — Confrontation avec Ishti
+      - p.49 — Trouver un remède
+    - p.49 — Le Conseil des guildes
+      - p.50 — Discutions
+      - p.50 — Débats
+      - p.50 — Vote
+  - p.52 — Chapitre 3 : Raid contre la pyramide rouge
+    - p.53 — Attaquer trop tôt
+    - p.53 — La Pyramide rouge
+      - p.54 — Programme d’évacuation
+      - p.54 — C1. La Grande galerie
+      - p.55 — C2. Salles des trésors
+      - p.55 — C3. Les chambres royales
+      - p.55 — C4. Promenade des statues
+      - p.55 — C5. Chambre des prêtres
+      - p.56 — C6. Les salles dorées
+      - p.56 — C7. Mosaïque sanglante
+      - p.57 — C8. Bureau de l’Aspis
+      - p.57 — C9. Couloir piégé
+      - p.58 — C10. Caserne
+      - p.58 — C11. Archives
+      - p.59 — C12. Fausse salle des trésors
+      - p.60 — C13. Aile inachevée
+      - p.60 — C14. Véritable chambre forte
+      - p.60 — C15. Réserve de nourriture
+      - p.60 — C16. Antichambre
+      - p.61 — C17. Chambre d’Uri
+      - p.61 — C18. Quartiers des agents d’élite
+      - p.61 — C19. Cellules
+      - p.62 — C20. Laboratoire de Téyam
+      - p.63 — C21. La forge du phénix
+      - p.64 — C22. Le hall interdit
+      - p.65 — C23. La grande bibliothèque
+    - p.65 — Conclure l’aventure
+- p.67 — Écologie des sorcewyrds
+  - p.68 — Écologie
+  - p.69 — Société
+  - p.69 — Habitat et commerce
+  - p.69 — Les consortiums sorcewyrds
+  - p.70 — Les sorcewyrds sur Golarion
+- p.73 — L’aiudara perdue
+  - p.73 — Le portail de la Brèche
+    - p.74 — Activation
+  - p.74 — Le portail des Caulbornes
+    - p.75 — Activation
+  - p.76 — Le portail de l’Eidolon
+    - p.76 — Activation
+  - p.77 — Le portail du Ver
+    - p.77 — Activation
+- p.79 — Boîte à outils de l’aventure
+  - p.79 — Objets de Katapesh
+  - p.80 — Empoisonneurs de Katapesh
+    - p.80 — Dons de classe
+    - p.80 — Poisons
+  - p.82 — Compagnons de Katapesh
+    - p.82 — Chameau
+    - p.82 — Hyène
+    - p.82 — Vautour
+  - p.83 — Archétype du Garde zéphyr
+  - p.84 — Aluum
+    - p.84 — Exécuteur aluum
+    - p.85 — Aluum lié spirituellement
+  - p.86 — Calikang
+  - p.87 — Daémon, crucidaémon (daémon tortionnaire)
+  - p.88 — Démon, nalfeshnie (démon sanglier)
+  - p.89 — Diable, cornugon (diable cornu)
+  - p.90 — Ichor immortel
+  - p.91 — Rejeton de Xotani
+  - p.92 — Solifuge
+    - p.92 — Solifuge géant
+    - p.92 — Solifuge fléau des dunes
+  - p.93 — Sorcewyrd
+  - p.94 — Uri Zandivar
+    - p.96 — Dans le prochain épisode
+      - p.96 — Promesses brisées
+      - p.96 — Herméa
+      - p.96 — Une boîte à outils pour l’aventure et bien plus encore !
+
+## Livre 6 — Promesses Brisées  
+*Niveaux 17–20 · `pf2_cam01f_promesses_brisees_web_1.pdf` · `_Sources/pf2_cam01f_promesses_brisees_web_1.txt`*
+
+- p.5 — Promesses brisées
+  - p.6 — Chapitre 1 : Les secrets des aiudaras
+    - p.8 — Lancer l’aventure
+      - p.8 — Le dernier portail
+    - p.8 — Le châtiment de Dahak
+      - p.9 — La tempête draconique
+      - p.10 — Les défenses de la citadelle
+    - p.10 — La première vague
+      - p.11 — Événement 1. Les guerrliers
+      - p.11 — Événement 2. Le siège de la tempête
+      - p.12 — Événement 3. La déchirure de la réalité
+    - p.13 — La deuxième vague
+      - p.13 — Événement 4. Le Cercle des fontaines
+      - p.13 — Événement 5. La taverne incendiée
+      - p.15 — Événement 6. La bâtisse effondrée
+      - p.15 — Événement 7. L’attaque des géants
+      - p.16 — Événement 8. La rage du balorModérée 18
+      - p.17 — Événement 9. Panique dans les rues
+    - p.17 — La troisième vague
+      - p.17 — Événement 10. La colère de DahakExtrême 18
+    - p.18 — Les conséquences
+    - p.19 — La zone relais du portail de la Vengeance
+      - p.19 — A1. La salle principaleFaible 19
+      - p.20 — A2. Les bainsFaible 19
+      - p.21 — A3. La salle de repos
+      - p.21 — A4. La salle du portail
+  - p.22 — Chapitre 2 : Le prix du paradis
+    - p.23 — L’antre de Mengkare
+      - p.23 — B1. La salle du portail
+      - p.24 — B2. La bibliothèque de Mengkare
+      - p.25 — B3. Les quartiers de Mengkare
+      - p.26 — B4. L’entrée de l’antreSérieuse 19
+      - p.27 — Un entretien avec Emaliza
+    - p.29 — L’arrivée à Promesse
+      - p.30 — Circuler dans Promesse
+      - p.30 — Obtenir des broches de visiteur
+      - p.30 — Les gardes de Promesse
+      - p.31 — Faire des achats à Promesse
+      - p.32 — L’apprentissage à Promesse
+      - p.32 — Inizra Arumélo
+      - p.33 — Attendre le retour de Mengkare
+    - p.33 — Dans la citadelle Dorée
+      - p.34 — Les caractéristiques de la citadelle
+      - p.35 — La citadelle Dorée en état alerte
+      - p.35 — Se frayer un chemin à travers la citadelle
+    - p.36 — Le rez-de-chaussée de la citadelle
+      - p.36 — C1. Salle du conseil
+      - p.37 — C2. Scriptorium
+      - p.37 — C3. Trésorerie
+      - p.37 — C4. Tour nord-ouest
+      - p.37 — C5. Archives financières
+      - p.37 — C6. Salle des coffres
+      - p.37 — C7. Bureaux des clercs
+      - p.37 — C8. Salles d’interrogatoire
+      - p.38 — C9. Armurerie
+      - p.38 — C10. Salle d’admission des prisonniers
+      - p.38 — C11. Dépôt sécurisé
+      - p.38 — C12. Accès à la prison
+      - p.38 — C13. Caserne
+      - p.38 — C14. Musée d’Herméa
+      - p.38 — C15. Salon des visiteurs
+      - p.38 — C16. Salon privé
+      - p.39 — C17. Réfectoire
+      - p.39 — C18. Cuisine
+      - p.39 — C19. Salles de réunion
+      - p.39 — C20. Salles de travail
+      - p.39 — C21. Archives de la bibliothèque
+      - p.39 — C22. Bibliothèque
+      - p.39 — C23. Accès aux archives
+      - p.39 — C24. Salles de lecture
+      - p.39 — C25. Dépôt de la bibliothèque
+    - p.39 — La prison de la citadelle
+      - p.40 — D1. Entrée de la prison
+      - p.40 — D2. Cellules
+      - p.40 — D3. Laboratoire d’Ingnovim
+      - p.42 — D4. Réserve de mutants
+      - p.43 — D5. Prison de Jonivar
+    - p.44 — Les archives de la citadelle
+      - p.45 — E1. Entrée
+      - p.45 — E2. Les salles de repos
+      - p.45 — E3. Dépôt des archives
+      - p.45 — E4. Salle de réunion
+      - p.45 — E5. Archives des citoyens
+      - p.46 — E6. Salles de lecture
+      - p.46 — E7. Archives de Mengkare
+      - p.46 — E8. Chambre forte des archives.
+    - p.47 — La rencontre avec Mengkare
+      - p.48 — Pousser Mengkare à se raviser
+      - p.48 — Les arguments contre la gloire
+      - p.50 — La réaction de Mengkare
+      - p.50 — La diplomatie sans jets de dés.
+      - p.51 — Le gambit d’Emaliza
+      - p.51 — Combattre Mengkare
+  - p.52 — Chapitre 3 : Cendres
+    - p.53 — Préparer le rituel
+      - p.54 — Modifier l’invocation
+    - p.54 — Le palier d’Alséta
+      - p.55 — À l’intérieur du réseau
+      - p.55 — Le drain d’âme
+      - p.55 — F1. Le palier d’Alséta
+      - p.57 — F2. La demeure de Candlaron
+      - p.58 — G. Le nodule du portail des Joyaux
+      - p.60 — H. Le nodule du portail du Crépuscule
+      - p.61 — I. Le nodule du portail du Chasseur
+      - p.62 — J. Le nodule du portail des Songes
+      - p.63 — K. Le nodule du portail de la Vengeance
+      - p.65 — Le plan d’Emaliza
+      - p.65 — Le marais d’Adamantium
+    - p.67 — Conclure l’aventure
+- p.69 — Herméa
+  - p.69 — Histoire
+  - p.70 — Gouvernement
+  - p.70 — Lieux importants
+    - p.70 — Les montagnes Altinar
+    - p.70 — L’antre de Mengkare
+    - p.71 — La forêt de Rortinos
+    - p.71 — L’île des Deux Arbres
+  - p.71 — Le Guide de Promesse
+    - p.71 — La vie à Promesse
+    - p.72 — Les quartiers de Promesse
+    - p.73 — Lieux notables de la cité
+- p.75 — Boîte à outils de l’aventure
+  - p.75 — Après la campagne
+  - p.75 — Historiques hérités
+    - p.76 — Que faire si les PJ échouent ?
+  - p.77 — Magie des Promesses brisées
+  - p.78 — Les parangons de Promesse
+    - p.78 — Dons de classe
+    - p.79 — Sorts focalisés
+  - p.80 — Âme-en-peine des aiudaras
+  - p.81 — Âme-en-peine draconique
+  - p.83 — Gardien d’éclat draconique
+  - p.84 — Rejeton de Rovagug
+    - p.84 — La Tarasque, le Porteur d’Armageddon
+    - p.85 — Xotani, le Saignefeu
+  - p.86 — Tzitzimitl
+  - p.87 — Vazgorlu
+  - p.88 — Emaliza Zandivar
+    - p.88 — Rôle dans la campagne
+  - p.90 — Inizra Arumélo
+    - p.91 — Rôle dans la campagne
+  - p.92 — Mengkare
+    - p.92 — Rôle dans la campagne
+    - p.94 — Dans le prochain épisode
