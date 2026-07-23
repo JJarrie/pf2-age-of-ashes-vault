@@ -26,6 +26,9 @@ faction: "[[Griffes de braise]]"
 - Sa mort **clôt la menace immédiate** mais la vraie masse des Griffes de braise est au Garund (→ [[Livre 2 — La Secte des Braises]]).
 - La **[[Pointe de flèche du chasseur]]** récupérée sur lui ouvrira le portail du Chasseur.
 
+> [!tip] Variante suggérée (Guide de fixing)
+> Retirer le combat contre Malarunk en D6 : il meurt hors-champ, tué par [[Voz Lirayne]] et ses morts-vivants avant l'arrivée des PJ, qui trouvent son corps plutôt que de l'affronter. Voz devient l'antagoniste finale à sa place. Voir [[Guide de fixing (Kalnix)]].
+
 ## Bloc de stats
 **Malarunk — Créature 5, unique, CM, Petite, charau-ka, humanoïde.** Charau-ka mâle **prêtre 5** (de Dahak). *(p. 60-61)*
 - **Perception** +13 ; odorat (imprécis) 9 m, vision dans le noir. **Langues** bourbiérin, draconique, mwangi.

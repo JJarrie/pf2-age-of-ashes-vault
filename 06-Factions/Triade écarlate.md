@@ -52,6 +52,9 @@ statut: complet
 ## Au Livre 3 — l'opération du Corbel (MJ)
 - **Adversaire frontal** pour la première fois. **[[Laslunn]]** (3ᵉ de la hiérarchie) réactive les réseaux esclavagistes chélaxiens depuis le **[[Corbel]]** : QG aux **Importations du Crépuscule** ([[Kintargo]]), cellules dispersées (Académie d'albâtre, [[Cap cyprès]]).
 - Agents rencontrés : **[[Heuberk Thropp]]** (Brèchemont), **[[Amnin le Borgne]]** (raid de Cap cyprès), **[[Tranchebœuf]]** (kalavakus). Troupes types : **[[Fureteur de la Triade écarlate|fureteurs]]**, **[[Voyou de la Triade écarlate|voyous]]** (nains), **cogneurs**, **[[Sanglier sanglant|sangliers sanglants]]**.
+
+> [!tip] Ajustement (Guide de fixing)
+> Le Livre 3 réutilise beaucoup trop les 4 mêmes statblocs Triade (Sournois/[[Fureteur de la Triade écarlate|fureteur]], Malfrat/[[Voyou de la Triade écarlate|voyou]], Brute, [[Empoisonneur de la Triade écarlate|empoisonneur]]). Guide de fixing propose de diversifier certaines rencontres avec de nouveaux PNJ (Rôdeuse, Pillarde, Démonologiste, Raja Rakshasa déguisé). Voir la table de répartition complète dans [[Guide de fixing (Kalnix)]].
 - Opposée par le **[[Réseau Campanule]]** (abolitionnistes). Laslunn poursuit **en secret** son intérêt pour l'[[Anneau d'Alséta]].
 
 ## Secrets (MJ)

@@ -35,11 +35,18 @@ Poteaux de bois de 3 m, tête de **[[Dahak]]** colorée ; **rayon oculaire** (po
 ## Exploration (hex-crawl) *(p. 29)*
 Carte d'hexagones (15 km/hex, jungle = terrain difficile). Activité d'intermède **Camper dans la jungle** (p. 71). Rivière navigable (radeau, Artisanat DD 15) → déplacement plus rapide.
 
+> [!tip] Ajustement (Guide de fixing)
+> Suggestion : autoriser 2 hexagones explorés par jour au lieu d'un, pour accélérer le rythme. Voir [[Guide de fixing (Kalnix)]].
+
 ## Zones A1–A16
+
+> [!tip] Ajustement (Guide de fixing)
+> Changement de rencontre suggéré : déplacer le Pilier noir (Racharak) en A12, le Pilier vert en A5, le Pilier jaune en A8 — pour repousser Racharak (rencontre difficile) au centre de la carte. Voir [[Guide de fixing (Kalnix)]].
+
 - **A1 [[Akrivel]]** · **A2 [[Temple de Kétéphys]]** (ch. 1).
 - **A3 Mineurs kobolds** — 8 **éclaireurs kobolds** (Créature 1) empoisonnés à l'arsenic, en fuite de la mine. Les soigner → infos (mine, [[Hezle]], nom secret *Écailles épineuses*). *(+80 PX)*
 - **A4 Le peuple des Éléphants** *(Sérieuse 6)* — village incendié ; 2 **éléphantes** (Créature 7, *Bestiaire* p.149) protègent le vieux **Edka** coincé sous une poutre. **Ne pas tuer** (−3 PI).
-- **A5 Colonne noire** *(Sérieuse 6)* — **[[Racharak]]** (charau-ka dragon « rejeton de Dahak », Créature 8).
+- **A5 Colonne noire** *(Sérieuse 6)* — **[[Racharak]]** (charau-ka dragon « rejeton de Dahak », Créature 8). *Voir ajustement dans la fiche [[Racharak]].*
 - **A6 L'ange lié à la terre** *(Modérée 6)* — le kishi **[[Itoro]]** (Créature 8) traîne l'ange **[[Chioma]]** (Créature 6) dans un sac. Sauver l'ange = allié.
 - **A7 Colonne bleue** *(Modérée 6)* — l'« archéologue » **[[Gerhard Pendergast]]** (Créature 8) a déterré la colonne.
 - **A8 Colonne verte** *(Sérieuse 6)* — 2 **drakes de la jungle** (Créature 6, *Bestiaire* p.132).
@@ -51,6 +58,9 @@ Carte d'hexagones (15 km/hex, jungle = terrain difficile). Activité d'intermèd
 - **A14 Mine des Griffes de braise** → [[Chapitre 3 — Du sang contre de l'or]].
 - **A15 Colonne orange** *(Sérieuse 6)* — 4 **vétérans bilokos** (Créature 4) dans un marais acide.
 - **A16 Colonne rouge** *(Sérieuse 6)* — temple de Dahak en ruine gardé par un **bida** (dragon mwangi, Créature 8) ; gros trésor.
+
+> [!tip] Ajustement (Guide de fixing)
+> Rééquilibrage : +20 Athlétisme pour le [[Bida]] — sa prise est trivialement facile à défaire telle quelle. Voir [[Guide de fixing (Kalnix)]].
 
 ## PNJ impliqués
 - Alliés : [[Chioma]] (ange) · [[Ifiok]] (demi-orque) · gripplis/kobolds sauvés · [[Nketiah]] (base)

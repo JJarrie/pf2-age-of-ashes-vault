@@ -14,6 +14,9 @@ niveaux: 4-5
 
 > Pages du **PDF** (imprimé −2). Partie de [[Livre 1 — La Colline du Chevalier Infernal]].
 
+> [!tip] Variante suggérée — Voz Lirayne comme antagoniste finale (Guide de fixing)
+> Le **[[Guide de fixing (Kalnix)]]** propose un changement structurel important pour ce chapitre : retirer **[[Voz Lirayne]]** du combat de C8 (déplacée en fin de donjon), affaiblir **[[Ralldar]]** (D3/D4, gabarit Affaibli + 3 squelettes soldats), puis **supprimer le combat contre [[Malarunk]] en D6** (déjà tué hors-champ par Voz) et le remplacer par un **combat final contre Voz Lirayne + 3 squelettes champions dans l'[[Anneau d'Alséta]] lui-même**. Voz devient ainsi l'antagoniste finale du Livre 1 à la place de Malarunk. Détail complet, justification et variantes narratives dans [[Guide de fixing (Kalnix)]] — RAW conservé ci-dessous, décision à prendre à la table.
+
 ## 1. L'Oreille confite & Roxie *(p. 46-48)*
 Le tunnel (B17) débouche dans la cave de l'**[[Oreille confite]]**. **[[Roxie Denn]]** (payée par Voz pour taire le tunnel) peut être amadouée (Diplomatie DD 20, ou organiser un événement) → elle révèle que **[[Voz Lirayne]]** tient la **[[Maison du bel ouvrage]]**. *Recueillir des informations* (DD 16) donne la même piste. *(+60 PX)*
 
@@ -30,14 +33,24 @@ Ancien avant-poste militaire (guerres du Sang gobelin), à ~9 km NO. Occupé par
 - **C7 Tanière du tixitog** : **[[Tixitog|Balka]]** (peut se rendre, avertit des « araignées » et de « l'étrange femme araignée » = [[Rénali]]).
 - **C8 Campement de Voz** *(Sérieuse 3)* : **combat contre [[Voz Lirayne]]** (nécromancienne, + sbires morts-vivants). Sa capture → interrogatoire (voir sa note) ; ses documents révèlent la **[[Triade écarlate]]** et « **Laslunn** ». *(+60 PX pour ses recherches)*
 
+> [!tip] Changement de rencontre (Guide de fixing)
+> Retirer le combat contre Voz de C8 — elle est déplacée en fin de donjon (D6) pour devenir l'antagoniste finale. Voir [[Guide de fixing (Kalnix)]].
+
 ## 4. Les Cavernes du Sang gobelin *(p. 53-63)*
 Réseau menant sous la [[Colline du Chevalier infernal]] jusqu'à l'Anneau.
 - **D1 Nid d'araignées** *(Modérée 4)* — 6 **[[Araignée chasseuse|araignées chasseuses]]** ; cimeterre de frappe +1. *(Présage optionnel : écaille de dragon d'or de [[Mengkare]], Arcanes DD 30.)*
 - **D2 Refuge de Rénali** — **[[Rénali]]** (anadie, **alliée potentielle** ; renseigne sur le barghest, Malarunk et l'Anneau).
 - **D3 Trône du dieu gobelin** *(Sérieuse 4)* — **[[Ralldar]]** (barghest supérieur, se croit dieu gobelin).
 - **D4 Salle des trésors** — cuirasse +1, chemise de mailles +1, objets magiques.
+
+> [!tip] Ajustement (Guide de fixing)
+> Voz a contourné D1 et conclu un marché avec Ralldar en D3/D4 : il la laisse passer, elle transforme des ossements en squelettes soldats pour son « autel ». Donner à Ralldar le gabarit Affaibli ; combat = Ralldar affaibli + 3 squelettes soldats (reste Sérieux). Voir [[Guide de fixing (Kalnix)]].
+
 - **D5 Fosse aux champignons** *(Danger 5 : champignons éclat-de-ténèbres)* — trou vers D6.
 - **D6 Zone relais du portail du Lotus** *(Sérieuse 4)* — **[[Malarunk]]** + 4 sbires (charau-kas Retchskree/Yash, bourbiérins Oobak/Yroack). **Combat final.** Malarunk porte la **[[Pointe de flèche du chasseur]]**.
+
+> [!tip] Changement de rencontre (Guide de fixing)
+> Supprimer le combat contre Malarunk en D6 (déjà tué par Voz et ses morts-vivants) ; le remplacer par Voz + 3 squelettes champions (Sérieuse 4), déplacé dans l'[[Anneau d'Alséta]] lui-même. Peut déclencher le [[Gardien des portes]] en même temps (combat à trois camps). Détail complet dans [[Guide de fixing (Kalnix)]].
 - **D7 L'[[Anneau d'Alséta]]** — les **6 aiudaras** (portails elfiques) ; examiner chacune = +30 PX (max 180). *Fil rouge de la campagne.*
 - **D8 Chambre forte d'Alséta** *(Faible 4)* — **[[Gardien des portes]]** (construction elfique ; laissé passer avec le **[[Symbole d'Alséta]]**). Contient le **[[Titre de propriété de la citadelle d'Altaérein]]**. *(+160 PX)*
 
@@ -49,7 +62,7 @@ Réseau menant sous la [[Colline du Chevalier infernal]] jusqu'à l'Anneau.
 | C8 | [[Voz Lirayne]] + morts-vivants | Sérieuse 3 |
 | D1 | 6 [[Araignée chasseuse]] | Modérée 4 |
 | D3 | [[Ralldar]] | Sérieuse 4 |
-| D6 | [[Malarunk]] + 4 sbires | Sérieuse 4 |
+| D6 | [[Malarunk]] + 4 sbires *(variante : [[Voz Lirayne]] + 3 squelettes champions, voir [[Guide de fixing (Kalnix)]])* | Sérieuse 4 |
 | D8 | [[Gardien des portes]] | Faible 4 |
 
 ## PNJ impliqués

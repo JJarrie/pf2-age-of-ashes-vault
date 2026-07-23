@@ -31,6 +31,8 @@ Ancien complexe événementiel contre le mur de **[[Saggorak]]**, repaire d'un *
 - **B2 Hall décrépit** *(Modérée 12)* — 3 gugs ; **Danger : Toile cendrée** (Danger 10, spores).
 - **B3 Ferme blême** *(Triviale 12)* — cellules ; le blême **[[Bouchemorte]]** (informateur : « roi en fusion »).
 - **B4 Cuisine « hantée »** *(Modérée 12)* — un **grikkitog** (Créature 14) déguisé en fantôme nain.
+  > [!tip] Ajustement (Guide de fixing)
+  > Monstre jugé peu amusant — suggestion : bloquer l'accès avec des Gugs et le remplacer par un Quelaunt affaibli se nourrissant des émotions d'un fantôme de nain (accroche : rapporter un objet à sa veuve à Kovlar). Voir [[Guide de fixing (Kalnix)]].
 - **B5 Grand hall** *(Sérieuse 12)* — **[[Gug|Xevalorg]]** (gug savant, Créature 13, dévot d'Azathoth) + 3 gugs. **Repos sûr** possible ici après (les morts-vivants évitent les gugs).
 
 ## 4. Rencontrer Parjil *(p. 16-17)*

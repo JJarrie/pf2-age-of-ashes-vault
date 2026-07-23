@@ -23,6 +23,9 @@ faction: "[[Triade écarlate]]"
 - **Chapitre 3 — « La visite de Voz »** *(p. 42)* : elle est venue dans les **[[Cryptes d'Altaérein]]** par le **tunnel secret** (B17) pour enquêter sur l'Anneau. Son **rituel nécromantique** (B16) lui a appris que des **cavernes de l'arrière-pays** mènent au niveau inférieur — mais il a **déclenché la protection anti-nécromancie** de l'ordre (morts-vivants B13-B15). Elle a **fui** et évite désormais ce niveau. Traces pistables en B16.
 - **Chapitre 4 — antagoniste principale** : ayant compris que [[Calmont]] attirait l'attention, elle a **fui la ville** vers les cavernes. Fouille de sa **[[Maison du bel ouvrage]]** (indices), puis **combat final en C8** (campement, avec sbires morts-vivants). Si **capturée vivante**, elle peut en dire plus (voir Boîte à outils p. 80).
 
+> [!tip] Variante suggérée (Guide de fixing)
+> Retirer Voz du combat de C8 ; elle contourne D1, passe un marché avec [[Ralldar]] en D3/D4, tue Malarunk et ses sbires hors-champ, puis devient l'**antagoniste finale** en D6/[[Anneau d'Alséta]] (Voz + 3 squelettes champions), à la place de [[Malarunk]]. Détail dans [[Guide de fixing (Kalnix)]].
+
 ## Son plan (MJ) *(p. 55)*
 - Correspondance avec la **[[Triade écarlate]]** (signée « Par la main de Norgorber ») : l'organisation **financera** sa guilde d'assassins + laboratoire de nécromancie **sous la [[Citadelle d'Altaérein]]**… **à condition** qu'elle confirme l'**[[Anneau d'Alséta]]**, en sécurise l'accès et **active un maximum de portails**.
 - Son correspondant se nomme « **Laslunn** » (un commandant de la Triade — révélé au [[Livre 3 — Brûlons Demain]]).

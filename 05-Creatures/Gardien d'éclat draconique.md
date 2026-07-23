@@ -15,6 +15,9 @@ traits: [créature-artificielle]
 ## Bloc de stats *(Créature 22)*
 - Perception +39. Attaque tout intrus non autorisé et le poursuit dans les archives, mais **ne monte pas l'escalier** (E1).
 
+> [!tip] Rééquilibrage (Guide de fixing)
+> L'Affaibli infligé par son souffle est surtuné (Affaibli 8 en échec critique). Remplacer par : critique = rien, échec = Affaibli 1, échec critique = Affaibli 2 (double échec critique cumulé = Affaibli 4). Voir [[Guide de fixing (Kalnix)]].
+
 ## Trésor
 - Détruit, il tombe en poussière et **laisse un éclat de l'[[orbe des dragons d'or]]** — un des morceaux que les PJ (ou **[[Emaliza]]**) convoitent.
 

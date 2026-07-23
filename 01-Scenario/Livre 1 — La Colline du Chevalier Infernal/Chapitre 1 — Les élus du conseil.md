@@ -30,6 +30,9 @@ Les PJ sont des aventuriers venus à l'**Appel aux héros** mensuel (coutume de 
   - **Incendie de l'hôtel de ville** (Danger environnemental **Complexe, Danger 1**) — le vrai péril. Se propage chaque tour ; **JdS Réflexes basique DD 17** (1d6 à côté / 4d6 dedans). Fumée dès le tour 4 (1d6). **Tour 5** : les spectateurs restants tombent inconscients. **Tour 7** : ils meurent. *(p. 11-12)*
 - **Sauver les 20 spectateurs en détresse** (10 de chaque côté) : un PJ en aide 2 à la fois (3 actions) ; les 5 conseillers en sauvent 4 chacun (20). Éteindre le feu : eau du [[Cercle des fontaines]] (chaîne de 15 personnes, opérationnelle au tour 3). *(p. 12)*
 
+> [!tip] Ajustement (Guide de fixing)
+> Décaler l'inconscience/mort des spectateurs pris au piège au tour 6/8 (au lieu de 5/7) pour laisser un tour de plus aux PJ ; en variante « feu adouci », la propagation passe de moitié-de-taille/tour à un tiers/tour. Voir [[Guide de fixing (Kalnix)]].
+
 ## PNJ impliqués
 - Alliés / neutres : [[Warbal]] · [[Greta Gardania]] · [[Conseil de Brèchemont]]
 - Adversaires : [[Calmont]] (a fui) · [[Méphite du feu]] · en arrière-plan [[Voz Lirayne]]
@@ -40,6 +43,9 @@ Les PJ sont des aventuriers venus à l'**Appel aux héros** mensuel (coutume de 
 - **Objets** (de Greta) : 2 **potions de guérison mineures** (si spectateurs sauvés) ; **antidote inférieur** + **antimaladie inférieur** (si feu éteint) ; les deux + **50 pa/PJ** si les deux exploits.
 - **Contrat** : **10 po** pour contacter les gobelins + **10 po** pour ramener Calmont vivant (payé à l'accomplissement).
 - **Fil d'intrigue** : la piste mène à la [[Colline du Chevalier infernal]] → [[Chapitre 2 — La citadelle en ruine]].
+
+> [!tip] Avertissement (Guide de fixing)
+> Bien vérifier que [[Voz Lirayne]] est présente dans sa boutique (**[[Maison du bel ouvrage]]**) juste après l'incendie — un oubli fréquent qui peut faire mourir un PJ par erreur sur son piège à pics. Voir [[Guide de fixing (Kalnix)]].
 
 ## Bifurcations & imprévus (MJ)
 - **Capturer le méphite vivant** : révèle vite que l'incendie est d'origine criminelle (le plan de Calmont a des failles évidentes).

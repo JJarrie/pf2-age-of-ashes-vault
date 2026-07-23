@@ -25,6 +25,9 @@ faction: Triade écarlate
 ## Bloc de stats *(Créature 20, p. 86)*
 - Incantatrice ; sépare les PJ par ses sorts. Sac sans fond contenant l'**orbe imparfait**. Peut tenter *domination*.
 
+> [!tip] Ajustements (Guide de fixing)
+> Si les PJ s'allient à elle, lui faire offrir un objet Apex niveau 17-18 à chacun (équilibre avec Inizra). Remplacer aussi *Sphère prismatique* par n'importe quel autre sort de rang 9 (règle confuse). Voir [[Guide de fixing (Kalnix)]].
+
 ## Liens
 - Frère : [[Uri Zandivar]] · Garde du corps : [[Rinnarv Bontimar]] · Rivale : [[Inizra Arumélo]]
 - Faction : [[Triade écarlate]] · Lieu : [[Herméa]] · [[Antre de Mengkare]] · [[Citadelle Dorée]]

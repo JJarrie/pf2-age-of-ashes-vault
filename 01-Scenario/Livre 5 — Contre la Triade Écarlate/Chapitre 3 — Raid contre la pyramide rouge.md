@@ -32,7 +32,11 @@ Bureaux et défenses de **Téyam** : **marilith** invoquée par le sang (C7), bu
 - **C20 Laboratoire** : **[[Téyam Ishtori]]** *(Créature 19, demi-liche)*, apathique mais mortelle.
 - **C21 La forge du phénix** *(Sérieuse 17)* : le phénix **[[Vtrik]]** *(Créature 16)* emprisonné, saboté par **[[Exavisu Kerndallion]]** ; nalfeshnies gardiens. Schémas de réparation de l'**[[orbe des dragons d'or]]**.
 - **C22 Hall interdit** : **golem d'adamantium** *(Créature 18)* + piège *Lances sismiques* (Danger 19).
+  > [!tip] Ajustement (Guide de fixing)
+  > Ce golem n'a jamais été remastérisé (statblock non conforme) et est quasi invincible sans arme frappe-vorpale ou dissipation de rang 9 — combat non obligatoire. Voir [[Guide de fixing (Kalnix)]].
 - **C23 La grande bibliothèque** *(Extrême 17)* : **BOSS FINAL** — **[[Uri Zandivar]]** *(Créature 19)* et **[[Jelek Jaziman]]** *(Créature 17)*.
+  > [!tip] Ajustement (Guide de fixing)
+  > La **[[guêpe prise dans l'ambre]]** trouvée ici est, contrairement aux clefs précédentes, sans autre utilité qu'ouvrir un portail — Kalnix propose un objet de remplacement. Voir [[Guide de fixing (Kalnix)]].
 
 ## Secrets (MJ) — la grande révélation *(p. 60, 65)*
 - Les journaux d'Uri (C17) et les lettres d'**[[Emaliza]]** (sur Uri, C23) dévoilent : **[[Mengkare]] a créé la Triade écarlate** pour sa « **Glorieuse Entreprise** » (recruter des humains pour Herméa). Uri et sa **sœur Emaliza** (restée à **Promesse**, au Conseil de l'édification) complotent pour **contrôler Mengkare** via l'**[[orbe des dragons d'or]]** reconstitué et s'emparer du pouvoir de **[[Dahak]]** enfermé dans l'**[[Anneau d'Alséta]]**.
@@ -41,6 +45,9 @@ Bureaux et défenses de **Téyam** : **marilith** invoquée par le sang (C7), bu
 
 ## Conclusion *(p. 65)*
 Tsandarkon sauvé → les maîtres du Pacte félicitent les PJ et offrent à chacun un **anneau de grâce des maîtres du Pacte**. La Triade de Katapesh est **dissoute**. Mais une menace plus grande se profile à **Herméa** → Livre 6.
+
+> [!tip] Ajustement (Guide de fixing)
+> Kalnix suggère de relier ici l'abolition de l'esclavage à Katapesh (*Lost Omens Firebrands*, 4722) : les maîtres du Pacte, choqués par les ravages de l'esclavage, annoncent vouloir l'abolir — à rappeler en épilogue de campagne. Voir [[Guide de fixing (Kalnix)]].
 
 ## Liens
 - Livre : [[Livre 5 — Contre la Triade Écarlate]] · Préc. : [[Chapitre 2 — La triple défaite]] · Suite : [[Livre 6 — Promesses Brisées]]

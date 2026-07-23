@@ -17,6 +17,9 @@ traits: [nain, humanoïde]
 - **Objets** fléau d'armes +1, javelines, menottes.
 - **CàC** fléau +18 (balayage, croc-en-jambe, désarmer) 2d6+10. **Attaque en meute** (+1d8 si ≥2 alliés à portée) ; **Bousculade de brute** (réaction) ; **Nain des roches** ; **Capture efficace**.
 
+> [!tip] Ajustement (Guide de fixing)
+> Statbloc (« Malfrat ») trop réutilisé au Livre 3 ; suggestion de remplacer certaines occurrences (Tour Tanessen H3, carrière J3) par un **Démonologiste de la Triade écarlate**, et une Brute (J4) par un **Raja Rakshasa** déguisé. Voir [[Guide de fixing (Kalnix)]].
+
 ## Liens
 - Faction : [[Triade écarlate]] · Lieux : [[Cap cyprès]], [[Kintargo]]…
 - Rencontre : [[Chapitre 1 — Sur le chemin de Kintargo]] et suivants

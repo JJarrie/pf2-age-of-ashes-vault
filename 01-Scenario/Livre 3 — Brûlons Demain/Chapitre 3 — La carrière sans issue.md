@@ -26,10 +26,20 @@ niveaux: 11
 - **J1** — gardes de Jhaltero **empalés** (mise en scène).
 - **J2 Fosse de la carrière** *(Modérée 11)* — **32 esclaves** dans 4 fosses grillagées ; le **[[Géant de l'ombre|géant de l'ombre]] Aadrushian** (Créature 13) garde. Rigole cachée → J11.
 - **J3 Poste de garde** / **J4 Baraquements** *(Modérée 11)* — cogneurs + voyous de la Triade.
+
+> [!tip] Ajustement (Guide de fixing)
+> J3 : Malfrats → **Démonologistes**. J4 : la Brute → un **Raja Rakshasa** déguisé en Brute (effet de surprise). Voir la diversification des statblocs Triade dans [[Guide de fixing (Kalnix)]].
 - **J5 Quartiers des géants** *(Modérée 11)* — 4 **géants de pierre d'élite** (Créature 9, maquillés en crânes, fidèles de Jaggaki).
 - **J6 Vestibule** *(Modérée 11)* — 4 **[[Ours blême|ours blêmes]]** (Créature 9, morts-vivants).
 - **J7 Sanctuaire de Minderhal** *(Sérieuse 11)* — **[[Jaggaki]]** (liche, Créature 13) + 2 géants ; runes jotun (portail vers Cimepierre, en réalité inactivable). *Négociable (traître).*
+
+> [!tip] Ajustement (Guide de fixing)
+> Si Jaggaki est aidée à percer le mystère de la salle, elle laisse les PJ passer sans combat. Voir [[Guide de fixing (Kalnix)]].
+
 - **J8 Chambre des empoisonneurs** *(Modérée 11)* — 4 **[[Empoisonneur de la Triade écarlate|empoisonneurs]]** + golem alchimique.
+
+> [!tip] Ajustement (Guide de fixing)
+> Remplacer le golem alchimique par un **Tireur toxique** (Remaster). Voir [[Guide de fixing (Kalnix)]].
 - **J9 Chambre de [[Vaklish]]** *(Modérée 11)* — le rakshasa **[[Vaklish]]** (Créature 12) + 2 **ombres majeures** (Créature 7).
 - **J10 Quartiers de Laslunn** — cages ; 50 % d'y trouver Laslunn au repos.
 - **J11 Salle de l'écluse** *(Extrême 11)* — **combat final : [[Laslunn]]** (Créature 13) + un **[[Velstrac|interlocuteur velstrac]]** (Créature 12) + éventuellement **[[Barushak Ik-Varashma]]** (s'il a fui du ch. 2). **Danger : les écluses** (Danger 9, noient les esclaves de J2). Table de Laslunn : ses **notes** + l'**[[Œil du sage]]**.

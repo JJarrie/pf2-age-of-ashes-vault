@@ -30,6 +30,9 @@ Souterrain plongé dans les ténèbres (plafonds 3 m couloirs / 4,5 m salles). P
 - **B4. Armurerie ouest** *(Faible 2)* — **[[Cube gélatineux]]** ; hache d'armes +1 dans ses restes. *(p. 36)*
 - **B5. Armurerie est** *(Modérée 2)* — kobolds **[[Pib et Zarf]]** (alliés potentiels). *(p. 36-37)*
 
+> [!tip] Suggestion (Guide de fixing)
+> Envisager d'épargner Pib et Zarf (les « mites-dragons ») plutôt que d'en faire un simple combat. Voir [[Guide de fixing (Kalnix)]].
+
 **Aile nord (Griffes de braise) :**
 - **B6. Maître des lames** *(Modérée 2)* — bourbiérins **Krikk et Roak** ([[Bourbiérin]]) ; interrogés → révèlent le plan (Malarunk, portail du Chasseur, Dahak). *(p. 37-38, +120 PX pour les infos)*
 - **B7. Antichambre** *(Modérée 2)* — bourbiérin **Werrt** + charau-kas **Vénak et Skorp** ([[Charau-ka]]) ; porte nord barricadée (grizzly de B8). *(p. 38-39)*
@@ -43,6 +46,9 @@ Souterrain plongé dans les ténèbres (plafonds 3 m couloirs / 4,5 m salles). P
 - **B13. Hall des tombeaux** *(Modérée 3)* — **[[Chevalier infernal squelettique]]** (unique) + 4-5 [[Garde squelette|gardes squelettes]]. *(p. 42-43)*
 - **B14. Ossuaire** *(Modérée 3)* — 4 **[[Souverain infernal|souverains infernaux]]** (casques hantés). *(p. 43)*
 - **B15. Hall des licteurs** *(Modérée 3)* — 2 **[[Nécrophage|nécrophages]]** (ex-licteurs) ; **Protection contre la nécromancie** (runes) ; armes +1 dans les gisants. *(p. 44)*
+
+> [!tip] Suggestion (Guide de fixing)
+> Verrouiller B12/B13/B15 (clé en B8/B11, DD 20 pour crocheter/forcer) pour éviter qu'un groupe niveau 2 ne tombe accidentellement dans une zone niveau 3. Voir [[Guide de fixing (Kalnix)]].
 - **B16. Caveau de la Pointe** — **[[Alak Stagram]]** retrouve son **anneau sigillaire** ; le **[[Symbole d'Alséta]]** (clef pour D8) ; 4 parchemins. *(p. 44-45, +120 PX)*
 - **B17. Remise des ornements** — **tunnel magique vers [[Brèchemont]]** (~2 km, débouche à l'**[[Oreille confite]]**). Le suivre lance le **[[Chapitre 4 — Les secrets de Brèchemont]]**. *(p. 45)*
 

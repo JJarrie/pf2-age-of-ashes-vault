@@ -19,6 +19,9 @@ traits: [géant, mort-vivant]
 
 ## Rôle & interaction
 - Cherche à convoquer des diables de **Cimepierre** (interprétation erronée des runes). **Négociable** (Religion/jotun) mais **traître** dès qu'on ne lui est plus utile.
+
+> [!tip] Ajustement (Guide de fixing)
+> Si elle est aidée à percer le mystère de la salle qu'elle étudie (portail vers Pierpic), elle laisse les PJ passer sans combat. Voir [[Guide de fixing (Kalnix)]].
 - **Phylactère** caché dans les monts de l'Esprit → si détruite, elle se reforme là-bas (son rôle dans la campagne est cependant terminé).
 
 ## Liens

@@ -18,6 +18,9 @@ traits: [humain, humanoïde]
 - **CàC** épée courte +19 (agile) 1d6+10 ; **Distance** arbalète +19 (portée 36 m) 2d8+6 + venin.
 - **Frappe empoisonnée empressée** (3/jour : Marche rapide + Frappe +2d8 poison).
 
+> [!tip] Ajustement (Guide de fixing)
+> Les golems alchimiques qui l'accompagnent (H2, et J8 à la carrière) sont proposés en remplacement par des **Tireurs toxiques** (Remaster). Voir [[Guide de fixing (Kalnix)]].
+
 ## Liens
 - Faction : [[Triade écarlate]] · Lieu : [[Tour Tanessen]] (H1, H2)
 - Rencontre : [[Chapitre 2 — Des ombres dans la Cité d'argent]]

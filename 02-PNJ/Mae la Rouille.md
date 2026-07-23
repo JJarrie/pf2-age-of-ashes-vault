@@ -20,6 +20,9 @@ faction: ""
 ## Bloc de stats (extraits, p. 14)
 **Créature 10, unique, LM, Grande, guenaude.** Perception +22. **CA** 30 ; Vig +22 ; **PV** 155 ; résistance physique 10 (sauf contondants).
 - **Griffes** +23 (agile, allonge 3 m, fer froid) 2d8+13 + **Rouille** (2d6 aux objets métalliques, ignore Solidité ; brise un bouclier métallique). **Rituels divins** (*allié planaire*) ; **Changement de forme** ; **Liens de fer**.
+
+> [!tip] Ajustement (Guide de fixing)
+> Remplacer *Rouille* par **Frappe destructrice** (sur critique, met en Brisé l'armure/le bouclier métallique de la cible au lieu d'infliger des dégâts d'objet) — évite le suivi des PV d'objet et la perte sèche d'équipement. Voir [[Guide de fixing (Kalnix)]].
 - Sorts de cercle : ajoute *cloué à terre*, *passe-muraille*, *ravages magiques*.
 
 ## Autres membres du cercle

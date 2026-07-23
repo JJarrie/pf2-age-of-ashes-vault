@@ -16,6 +16,9 @@ traits: [vase, minéral]
 - Attaquent toute créature vivante, poursuivent sans relâche, combattent à mort.
 - Milieu associé : **cristaux buveurs de vie** (Danger 11) — parcelles qui **tailladent** et drainent (Réflexes DD 28 ; échec critique = nouvelle parcelle).
 
+> [!tip] Ajustement (Guide de fixing)
+> Faille RAW dans *Cristallisation* : une créature engloutie est déjà Ralentie, donc le texte fait passer directement en Pétrifiée dès le premier échec. Correctif + trait Incapacitation à ajouter. Voir [[Guide de fixing (Kalnix)]].
+
 ## Liens
 - Lieu : [[Tunnels de cristal]] (A1) · [[Ombreterre]]
 - Rencontre : [[Chapitre 1 — Les échos des morts]] (Modérée 12)

@@ -21,6 +21,9 @@ faction:
 - La **[[Manifestation de Dahak]]** a modelé ce nodule sur les cauchemars de Mengkare esclave. La recréation d'Ilgreth règne sur un atelier de lave et **domine deux dragons rouges** (Jhalniv & Traminant, *Créature 19*).
 - Ouvert à la discussion (magie, portails) ; s'il franchit le portail (activé par les PJ), il **cesse d'exister**. Sinon, il tente de **capturer les PJ**.
 
+> [!tip] Rééquilibrage (Guide de fixing)
+> Sa CA de 28 est erronée pour une créature niveau 20 — la remonter à 45 (CA haute) ; corriger les DD de sauvegarde : Vigueur +30, Réflexes +33, Volonté +36. Voir [[Guide de fixing (Kalnix)]].
+
 ## Liens
 - Lié à : [[Mengkare]] · [[orbe des dragons d'or]] · [[Culte de Droskar]] (faille de Droskar)
 - Lieu : [[Palier d'Alséta]] · Créateur du nodule : [[Manifestation de Dahak]]

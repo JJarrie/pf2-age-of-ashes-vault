@@ -33,6 +33,8 @@ Audience au Hall des Régents (10 chefs de guilde ; porte-parole **[[Kelda Halri
 ## 4. La Forge cachée *(p. 31-35)*
 Temple secret de **Droskar** sous [[Kovlar]] (quartier de Terrefeu), dirigé par **[[Ilssrah Ambromel]]**. Localiser via les **indices** (intermède, DD 36 −2/indice).
 - **D1 Entrée** *(Faible 13)* — 2 **golems de pierre d'élite** (Créature 12 ; phrase « Professez votre foi »).
+  > [!tip] Ajustement (Guide de fixing)
+  > 2ᵉ occurrence de golems de pierre sur 4 dans l'AP — remplacer par des Golems de fer affaiblis (annonce ceux d'Embermead/Ilssrah plus loin) ou des Centurions en spirale élite, ou utiliser le Rempart de pierre (Remaster). Voir [[Guide de fixing (Kalnix)]].
 - **D2 Couloir** *(Modérée 13)* — le geôlier duergar **[[Kralgurn]]** (Créature 14) + la voleuse **[[Théa]]** (Créature 11).
 - **D3-D4** — esclaves ; **Moulin incessant** (autel de labeur inutile à Droskar) ; **Zamak** ici.
 - **D5 Forge** *(Modérée 13)* — un **rejet de la forge maudit** (Créature 15, mort-vivant, *chaîne d'âme*) ; *bouclier réparateur*.

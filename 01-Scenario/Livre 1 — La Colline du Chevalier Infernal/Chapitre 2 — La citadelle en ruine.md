@@ -25,6 +25,10 @@ Depuis [[Brèchemont]], une piste mène en ~1,5 km au sommet de la colline. **[[
 ## Déroulé — rez-de-chaussée (salles A1–A21)
 Progression salle par salle. Rencontres clés en gras.
 - **A1. Vestibule** *(Sérieuse 1)* — **3 [[Chiens gobelins]]** (amadouables avec de la viande avariée). Devise infernale de l'ordre. *(p. 17)*
+
+> [!tip] Ajustement (Guide de fixing)
+> Réduire à 2 chiens gobelins (Sérieuse → Modérée) : une rencontre Sérieuse dès la première salle est excessive pour un niveau 2. Voir [[Guide de fixing (Kalnix)]].
+
 - **A2. Couloirs** — dessert les ailes nord (justice/bureaux) et sud (quartiers/cuisines).
 - **A3. Baraquements** *(Faible 1)* — **[[Yolétcha]]** (gobelours brute) dans son fortin de lits. Trésors cachés dans les chambres sud. *(p. 18)*
 - **A4. Cuisine** *(Faible 1)* — **2 [[Nuée d'araignées|nuées d'araignées]]** sous le comptoir. *(p. 18)*

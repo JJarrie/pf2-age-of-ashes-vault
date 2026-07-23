@@ -16,6 +16,9 @@ parent: "[[Anneau d'Alséta]]"
 Chambres de pierre gravées d'étoiles et de papillons (lumière faible), son étouffé entre les pièces.
 - **B1 Tombeau d'Abelstia** — la guenaude fondatrice **Abelstia** (morte en tentant de sceller le portail) clouée au mur ; inscription détournée de Desna vers Abelstia ; *anneau de mensonges* (non magique, 200 po).
 - **B2 Des rêves effroyables** *(Faible 9)* — statue-saule = **Arbre des rêves effroyables** (Danger 10, empoigne et inflige des visions ; renfoncement pour une *pierre onirique*).
+
+> [!tip] Ajustement (Guide de fixing)
+> Statbloc à corriger : bonus d'attaque et DD trop hauts pour un danger niveau 10, agrippe automatiquement sur un coup, pas de réaction de déclenchement RAW, DD d'évasion manquant. Voir [[Guide de fixing (Kalnix)]].
 - **B3 Des rêves mensongers** *(Modérée 9)* — la guenaude **Kelleni** + le destrier noir **Broicharbon**.
 - **B4 L'arche assombrie** *(Sérieuse 9)* — la cheffe **[[Mae la Rouille]]** + **Senna** + le diable **Haznazak** ; portail de sortie (runes de scellement inachevées), **chaudron d'abondance**.
 

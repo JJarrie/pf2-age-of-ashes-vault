@@ -19,6 +19,9 @@ traits: [unique, CM, gigantesque, acide, dragon, électricité, feu, froid, pois
 - **Souffle de tempête draconique** (cône 18 m, 25d6 en 5 énergies) · **Souffle focalisé** (ligne 27 m, 12d12) · **Rediriger l'énergie** (détourne les sorts élémentaires)
 - **Emprisonnée** : ne peut sortir du marais tant que les conditions de « Dahak s'évade » ne sont pas réunies. Attaques éclair de tunnel en tunnel.
 
+> [!tip] Ajustements (Guide de fixing)
+> Combat final jugé peu menaçant tel quel (dégâts modestes, sorts surtout utilitaires, *Invocation de l'Anima* trop généreuse). Correctifs proposés : danger complexe « Puits des Venins » (zone télégraphiée, 15d6 feu + 15d6 acide), retrait de *Massacre*/*Sommation télépathique*, gabarit 6×6, nerf optionnel de l'Invocation de l'Anima. Détail dans [[Guide de fixing (Kalnix)]].
+
 ## Rôle
 - Source des **tempêtes draconiques** et de tous les nodules du palier ; sa **manifestation mineure** *(Créature 22)* est ce que les PJ affrontent au **[[Chapitre 1 — Les secrets des aiudaras]]**.
 - La **vaincre** fait imploser le marais → **fin de l'Âge des Cendres**. Ne pas agir = elle **s'évade** et déclenche un nouvel âge des cendres.

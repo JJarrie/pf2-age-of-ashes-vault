@@ -20,6 +20,12 @@ faction: ""
 ## Bloc de stats
 **Vestige de Barzillai — Créature 10** (mort-vivant). *Bloc + apparitions : Boîte à outils L3, p. 85-87 ; Init. Perception +22.*
 
+## Nodule des Songes (Livre 6)
+Un **faux Barzillai** (2 diantrefosses) garde le nodule du portail des Songes au **[[Palier d'Alséta]]** (*[[Chapitre 3 — Cendres]]*).
+
+> [!tip] Suggestion (Guide de fixing)
+> Rencontre jugée plate ; envisager de la remplacer par quelque chose de plus adapté au groupe. Voir [[Guide de fixing (Kalnix)]].
+
 ## Liens
 - Lieu : [[Kintargo]] · Réveillé par : Vaklish (rakshasa, [[Triade écarlate]])
-- Apparaît dans : [[Chapitre 2 — Des ombres dans la Cité d'argent]]
+- Apparaît dans : [[Chapitre 2 — Des ombres dans la Cité d'argent]] · [[Chapitre 3 — Cendres]] (nodule, Livre 6)

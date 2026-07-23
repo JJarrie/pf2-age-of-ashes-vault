@@ -20,11 +20,17 @@ niveaux: 10
 ## 1. Les Importations du Crépuscule *(p. 30-34)*
 Entrepôt de la famille **Vashnarstill**, pris en otage par la Triade. **[[Sedranni Vashnarstill]]** (propriétaire terrifiée) coopère si rassurée/intimidée.
 - **F1 boutique** (Sedranni) · **F4 entrepôt** *(Faible 10)* : **golem de pierre** (Créature 11 ; phrase secrète) + colonnes de caisses renversables · **F5 recoin fortifié** *(Modérée 10)* : le cogneur **Lurb** + le kalavakus **Krawn** torturant **Hundy Vosht** (Campanule).
+
+> [!tip] Ajustement (Guide de fixing)
+> F4 : remplacer le golem de pierre par un **Rempart de pierre** (version Remaster). Voir [[Guide de fixing (Kalnix)]].
 - **Hundy sauvé** révèle les **3 sites du [[Réseau Campanule]]** menacés : Colline aux cerfs-volants, Café des longues routes, École de dame Docur. *(+80 PX pour le lien Tour Tanessen)*
 
 ## 2. La Colline aux cerfs-volants *(p. 35-37)*
 Festival de **[[Nolly Peltry]]** (cheffe du Campanule à Kintargo) — les cerfs-volants servent de **messagerie codée**. Alerter le Réseau (Acrobaties DD 20).
 - **Une interruption diabolique** *(Sérieuse 10)* : Barushak invoque un **gélugon** (diable des glaces, Créature 13) qui attaque en louant le **Nidal** (fausse accusation). Nolly aide au combat.
+
+> [!tip] Ajustement (Guide de fixing)
+> Remplacer le gélugon (immunité froid/feu + vol = invalide la mêlée et le Rayon de givre) par un **Gylou affaibli** — même rôle de fausse attaque imputée au Nidal, moins frustrant à jouer. Voir [[Guide de fixing (Kalnix)]].
 - Indice (Kebb) → piste de **Barushak** vers la **[[Tour Tanessen]]** (Survie).
 
 ## 3. Le Café des longues routes *(p. 38-40)*
@@ -39,6 +45,9 @@ QG de la Triade à Kintargo (3 derniers niveaux de la tour, dans l'**Académie d
 - **H1 (6ᵉ)** *(Modérée 10)* : 3 esclavagistes (cogneuse **Ivena** + 2 **[[Empoisonneur de la Triade écarlate|empoisonneurs]]**).
 - **H2 (7ᵉ)** *(Sérieuse 10)* : 3 empoisonneurs + 2 **golems alchimiques** (Créature 9) ; labo (trésors).
 - **H3 (8ᵉ)** *(Sérieuse 10)* : cellules (prisonniers dont **Laria** et manutentionnaires), 2 voyous, et **[[Barushak Ik-Varashma]]** (Créature 11) + 3 **[[Velstrac|velstracs évangélistes]]** ; il fuit vers [[Laslunn]] (carrière) sous 25 PV. Trésor : **Le Registre extraplanaire**, notes disculpant le Nidal.
+
+> [!tip] Ajustement (Guide de fixing)
+> H2 : remplacer les golems alchimiques par des **Tireurs toxiques** (Remaster). H3 : remplacer les Malfrats/voyous par des **Démonologistes de la Triade écarlate** (cohérent avec l'invocateur Barushak) — voir la diversification des statblocs répétés de la Triade dans [[Guide de fixing (Kalnix)]].
 
 ## PNJ impliqués
 - Alliés : [[Nolly Peltry]] · [[Mialari Docur]] · Laria Longueroute · [[Sedranni Vashnarstill]] · Hundy Vosht

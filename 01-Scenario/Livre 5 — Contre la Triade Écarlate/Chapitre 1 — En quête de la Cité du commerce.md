@@ -19,6 +19,9 @@ Zone relais d'inspiration **findeladlarienne** (élégance elfique), ouverte ave
 - **Golems de pierre** sortis des fresques murales animées.
 - **[[Zaramuun]]** *(Créature 16)* — gardien élémentaire/génie du lieu.
 
+> [!tip] Ajustement (Guide de fixing)
+> Kalnix suggère de supprimer tous les combats de cette étape (dont ce 4ᵉ combat contre des Golems de pierre) : une étape vide prépare mieux la Promesse du feu qui suit. Voir [[Guide de fixing (Kalnix)]].
+
 ### Un spectacle de désolation *(Extrême 15)*
 En franchissant le seuil, les PJ sont happés par une **manifestation de [[Dahak]]** : trois **visions apocalyptiques** de destruction, dont surgit **[[La Promesse du feu]]** *(Créature 19)* — avatar de flammes. Rencontre **Extrême**, indice du plan cosmique en jeu.
 

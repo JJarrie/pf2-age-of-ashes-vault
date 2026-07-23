@@ -18,10 +18,15 @@ niveaux: 15-17
 - **Intermèdes** (DD 34-36) : *Se faire des relations*, *Organiser un événement*, *Influencer une guilde*, *Enquêter sur la Triade* (DD 35), *Lancer un défi*, *Rechercher des objets inhabituels*.
 - Récompense : 10 PX par guilde ralliée (max 140), +120 PX si la motion passe.
 
+> [!tip] Ajustement (Guide de fixing)
+> Kalnix suggère d'ajouter une activité **Enquêter sur une guilde** (mêmes DD que *Se faire des relations*) pour que les joueurs suivent leur progression réelle avec chaque guilde au lieu de découvrir leur score seulement à la révélation finale. Voir [[Guide de fixing (Kalnix)]].
+
 ## Les 7 tâches *(p. 21-46)*
 1. **Libération** *(guilde des Joailliers)* — sauver **[[Exavisu Kerndallion]]**, vendue aux **enchères** du **Domaine Bhetshamtal** le 15 Neth. Mini-jeu d'**enlèvement** en 4 phases (travail de terrain, infiltration, sauvetage, extraction) avec **points de Vigilance** et **points d'Avantage**. Organisateur : **[[Jelek Jaziman]]**.
 2. **Un problème avec les caravanes** *(syndicat des Fermiers)* — *Sérieuse 16* — tuer les **2 [[Rejetons de Xotani]]** *(Créature 17)*, monstres cracheurs de feu (rejetons de Xotani le Saignefeu, spawn de Rovagug). Récompense 3 000 po.
 3. **Du sang sur le sable** *(guilde des Gladiateurs)* — destituer **[[Bshez Shak]]** *(« Griffes de sable »)*, championne inféodée à la Triade, en duel d'arène (intermède *Lancer un défi*).
+   > [!tip] Ajustement (Guide de fixing)
+   > Phase 3 (duel du maître de guilde) : Kalnix suggère de remplacer les 4 Calikangs élite par deux adversaires niveau 15 mémorables (combattants retraités de la cité). Voir [[Guide de fixing (Kalnix)]].
 4. **La romance du chameau** *(syndicat impérial des Éleveurs)* — Repérer/Pister/Approcher le chameau légendaire **[[Ombre des dunes]]** pour le maître de guilde Aldane Zulran ; encontre *L'ombre du simurgh* (Modérée 16).
 5. **Métaux et malveillance** *(ordre fraternel de l'Enclume)* — réhabiliter le métallurgiste ruiné **[[Mekrem Oagli]]** (banqueroute orchestrée par la Triade). Lié à la cargaison disparue du [[Chapitre 1 — En quête de la Cité du commerce|Ch. 1]].
 6. **Approbation discrète** *(ligue des Marchands de pesh)*.

@@ -20,6 +20,9 @@ Tour de pierre argentée à toit conique. **5 niveaux inférieurs vides et obscu
 - **H2 — 7ᵉ niveau** *(Sérieuse 10)* : **laboratoire alchimique** ; 3 empoisonneurs + 2 **golems alchimiques** (Créature 9) ; trésors alchimiques.
 - **H3 — 8ᵉ niveau** *(Sérieuse 10)* : **cellules** (prisonniers dont **Laria Longueroute**, manutentionnaires affamés) ; 2 voyous ; **[[Barushak Ik-Varashma]]** + 3 **[[Velstrac|velstracs évangélistes]]** (H3f). Trésor : **Le Registre extraplanaire** (focaliseur, 1 500 po), notes disculpant le Nidal.
 
+> [!tip] Ajustement (Guide de fixing)
+> H2 : golems alchimiques → **Tireurs toxiques** (Remaster). H3 : voyous/Malfrats → **Démonologistes de la Triade écarlate** (cohérent avec l'invocateur Barushak). Voir [[Guide de fixing (Kalnix)]].
+
 ## Secrets (MJ)
 - **[[Barushak Ik-Varashma]]** fuit vers **[[Laslunn]]** (carrière d'Ombrété) sous 25 PV → il sera à ses côtés au [[Chapitre 3 — La carrière sans issue]].
 - Les prisonniers révèlent la piste de la **carrière de granit d'Ombrété** (via **Pierreblanche**, Ménador).

@@ -19,6 +19,9 @@ faction: "[[Triade écarlate]]"
 - **Fuit** vers le Corbel sous 30 PV ou si 2 fureteurs tombent (**antagoniste récurrent possible**).
 - **Interrogé** : révèle la **[[Triade écarlate]]** (esclavagistes), **[[Laslunn]]**, et surtout les **Importations du Crépuscule** à [[Kintargo]] (le rendez-vous). *(+80 PX)*
 
+> [!tip] Ajustement (Guide de fixing)
+> Le faire dire un mot de trop sur Laslunn et un rendez-vous à Kintargo, pour indice plus tôt que la Triade connaît la destination des portails. Voir [[Guide de fixing (Kalnix)]].
+
 ## Bloc de stats
 **Heuberk Thropp — Créature 9, unique, LM, Moyenne, humain.** *(p. 9-10)*
 - Perception +14 ; commun, nain, elfique, gnoll, halfelin. **Duperie +21**, Intimidation +19.

@@ -30,8 +30,10 @@ traits: [charau-ka, humanoïde]
 ## Variantes du Livre 2 (Mwangi, Boîte à outils L2 p. 84-85)
 - **Guerrier charau-ka** (Créature 1) — main-d'œuvre/gardes de la [[Mine des Griffes de braise|mine]] et de la forteresse.
 - **Boucher charau-ka** (Créature 6) — surveillants brutaux (fosse à feu, mine).
+  - > [!tip] Ajustement (Guide de fixing)
+    > Rééquilibrage : statbloc surtuné (B6/B11/C3) — utiliser la version mise à jour de *Lost Omens: Mwangi Expanse* ; vérifier que Rage **baisse** la CA de 21 à 20 (erreur du LO:ME). Voir [[Guide de fixing (Kalnix)]].
 - **Prêtre dragon charau-ka** (page 59) — mène les patrouilles envoyées aux colonnes détruites.
-- **Rejeton de Dahak** — charau-ka **muté** par le rituel de [[Belmazog]] (ex. **[[Racharak]]**, Créature 8).
+- **Rejeton de Dahak** — charau-ka **muté** par le rituel de [[Belmazog]] (ex. **[[Racharak]]**, Créature 8). *Voir ajustement (rééquilibrage + renommage) dans la fiche [[Racharak]].*
 
 ## Liens
 - Livre 1 : [[Cryptes d'Altaérein]] (B7, B9) · [[Cavernes du Sang gobelin]] (D6).

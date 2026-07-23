@@ -14,6 +14,9 @@ parent: "[[Corbel]]"
 
 ## Occupants (MJ)
 - **[[Triade écarlate]]** : [[Laslunn]], le rakshasa **[[Vaklish]]**, empoisonneurs, cogneurs, voyous, 2 **[[Tireur embusqué de la Triade écarlate|tireuses embusquées]]** ; 32 esclaves dans la **fosse** (J2).
+
+> [!tip] Ajustement (Guide de fixing)
+> J3/J4 : diversifier les Malfrats/Brutes en Démonologiste et Raja Rakshasa déguisé. J8 : golem alchimique → Tireur toxique. Voir [[Guide de fixing (Kalnix)]].
 - **Alliés géants** : la liche **[[Jaggaki]]** (géant de pierre) étudie le sanctuaire ; géants de pierre fanatiques + **[[Ours blême|ours blêmes]]** morts-vivants ; le **[[Géant de l'ombre|géant de l'ombre]] Aadrushian** (mercenaire).
 
 ## Zones notables (J1–J12)

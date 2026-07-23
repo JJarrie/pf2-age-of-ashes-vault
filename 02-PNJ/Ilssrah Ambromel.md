@@ -23,6 +23,9 @@ faction: "[[Triade écarlate]]"
 - **Ne meurt pas pour la cause** : grièvement blessée, elle **fuit** (mais abandonne le **[[Ciseau d'orientation]]**) — réapparition possible au [[Livre 5 — Contre la Triade Écarlate]].
 - Détient le **[[Ciseau d'orientation]]** (clef du **portail du Crépuscule**) qu'elle tentait en vain de « rediriger » vers Droskar.
 
+> [!tip] Ajustement (Guide de fixing)
+> Suggestion : si elle se trahit en combat (ou via une lettre trouvée), faire révéler explicitement aux joueurs le lien Triade/[[orbe des dragons d'or]] dès le Livre 4 plutôt qu'au Livre 5 — rend la surprise du casse de la Pyramide rouge plus percutante. Voir [[Guide de fixing (Kalnix)]].
+
 ## Bloc de stats
 **Ilssrah Ambromel — prêtresse de Droskar, Créature 15** (bloc complet : Boîte à outils L4, p. 90 ; « Rôle dans la campagne » p. 91 ; Init. Perception +29).
 

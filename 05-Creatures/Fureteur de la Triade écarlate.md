@@ -18,6 +18,9 @@ traits: [humain, humanoïde]
 - **CàC** rapière +17 (mortelle 1d8) 1d6+5. **Attaque sournoise** 2d6 ; **Attaque surprise** (1er round) ; **Esquive agile** ; **Refus d'avantage**.
 - **Capture efficace** (menotter, +16).
 
+> [!tip] Ajustement (Guide de fixing)
+> Statbloc (« Sournois ») trop réutilisé au Livre 3 ; suggestion de remplacer certaines occurrences (quai C1, cour E1) par une nouvelle **Rôdeuse de la Triade écarlate** (Chasseuse affaiblie + menottes/Capture efficace). Voir [[Guide de fixing (Kalnix)]].
+
 ## Liens
 - Faction : [[Triade écarlate]] · Lieux : [[Brèchemont]], [[Cap cyprès]], [[Kintargo]]…
 - Rencontre : [[Chapitre 1 — Sur le chemin de Kintargo]] et suivants

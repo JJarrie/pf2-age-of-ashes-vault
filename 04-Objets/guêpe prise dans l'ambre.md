@@ -15,6 +15,9 @@ categorie: clef de portail
 - Active le **portail de la Vengeance**, qui mène à **Promesse** (**[[Herméa]]**) — où se trouvent **[[Emaliza]]**, l'**[[orbe des dragons d'or]]** reconstitué et, selon Emaliza, l'**essence de [[Dahak]]** emprisonnée.
 - Uri n'a pas eu le temps de s'en servir (« la babiole d'ambre pour prendre le raccourci à travers le portail de la Vengeance »).
 
+> [!tip] Ajustement (Guide de fixing)
+> Contrairement aux clefs précédentes, cet objet n'a aucune utilité propre — Kalnix propose un objet de remplacement utile. Voir [[Guide de fixing (Kalnix)]].
+
 ## Secrets (MJ)
 - Cette clef ouvre la voie du **[[Livre 6 — Promesses Brisées]]** : les PJ franchissent le portail de la Vengeance vers **[[Herméa]]** (via la **[[Zone relais du portail de la Vengeance]]**).
 - **Attention** : activer ce **dernier** portail **déverrouille la prison** de la manifestation de **[[Dahak]]** et déclenche le **châtiment de Dahak** sur [[Brèchemont]] ([[Chapitre 1 — Les secrets des aiudaras]]).

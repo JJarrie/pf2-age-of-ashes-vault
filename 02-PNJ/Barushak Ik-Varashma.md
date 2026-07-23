@@ -16,6 +16,9 @@ faction: "[[Triade écarlate]]"
 ## Rôle dans la campagne
 - Mène la **campagne de propagande** (invoque des fiélons faisant accuser le **Nidal**) — dont le **gélugon** de la Colline aux cerfs-volants.
 - A réparé et **contrôle les golems alchimiques** de la Tour ; garde les prisonniers (H3f) avec 3 **[[Velstrac|velstracs évangélistes]]**.
+
+> [!tip] Ajustement (Guide de fixing)
+> Remplacer le gélugon invoqué (Colline aux cerfs-volants) par un **Gylou affaibli** se faisant passer pour un civil avant de changer de forme — même rôle de faux drapeau contre le Nidal. Voir [[Guide de fixing (Kalnix)]].
 - **Fuit** (porte dimensionnelle) sous 25 PV pour **rejoindre [[Laslunn]]** à la carrière → présent au combat final (zone J11, ch. 3).
 
 ## Bloc de stats
