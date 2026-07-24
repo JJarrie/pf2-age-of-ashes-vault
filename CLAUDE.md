@@ -56,6 +56,9 @@ test ou lint ne s'applique.
 08-Seances/    Journal de partie, notes de préparation par séance
 09-Systemes/   Sous-systèmes / règles alternatives (gestion de la citadelle,
                réputation des factions, mini-jeux d'intermède…)
+10-Suivi/      Notes vivantes de suivi de campagne (équipe de PJ, relations
+               avec les PNJ, influence des factions, ce que les PJ savent…),
+               distinctes des notes de règles statiques de 09-Systemes/
 99-Modeles/    Modèles de notes (templates) — voir ci-dessous
 _Sources/      Réservé aux extraits/notes brutes tirés des PDF (facultatif)
 ```
