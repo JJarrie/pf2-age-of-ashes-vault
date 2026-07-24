@@ -4,6 +4,7 @@ aliases:
   - Équipe de PJ
   - Groupe
   - Les personnages joueurs
+  - Kael Dorn
 tags:
   - suivi
   - pj

@@ -5,7 +5,7 @@ tags: [pnj, livre-6, adversaire, dragon, ilgreth]
 source: "Livre 6, p. 57-58 (PDF)"
 statut: ébauche
 role: adversaire
-lieu: "[[Le nodule du portail du Crépuscule]]"
+lieu: "[[Zone relais du portail du Crépuscule]]"
 faction: "[[Ilgreth]]"
 ---
 
@@ -28,7 +28,7 @@ faction: "[[Ilgreth]]"
 - Jhalniv n'est pas un véritable dragon : c'est une création de la manifestation de Dahak, façonnée à partir des souvenirs que Mengkare garde d'Ilgreth. Il n'a aucune existence en dehors du nodule et disparaît avec lui une fois celui-ci purifié ou Ilgreth vaincu/renvoyé par le portail.
 
 ## Liens
-- Lieu : [[Le nodule du portail du Crépuscule]]
+- Lieu : [[Zone relais du portail du Crépuscule]]
 - Lié à : [[Ilgreth]] · [[Traminant]] (dragon jumeau) · [[Mengkare]] (dont les souvenirs ont façonné le nodule)
 - Faction : sous le contrôle de la manifestation d'Ilgreth
 - Apparaît dans : Livre 6 — *Promesses Brisées*, Chapitre 3
