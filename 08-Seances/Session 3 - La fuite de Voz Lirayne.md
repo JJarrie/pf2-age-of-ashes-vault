@@ -31,7 +31,7 @@ Ramener **[[Calmont]]** à **[[Brèchemont]]** pour le livrer à **[[Greta Garda
 **Repos et ravitaillement.** Le groupe se rend à la Grande Maison des Rêves, temple de Desna, où le prêtre **Kylen Carondil** et un jeune apprenti soignent tout le monde gratuitement (dons volontaires laissés en retour). S'ensuit une longue session de courses (environ 4h en jeu) chez **Krink**, aubergiste/forgeron tenant les boutiques jumelles « Ham & Menu » : vente du butin d'armes de la séance précédente (fléau, masse d'armes, morgenstern, marteau de guerre léger → 4 PO 10 PA), achat de munitions, de potions/élixirs de soin, de matériel de voleur, de corde, de rations, d'un sifflet de signalisation, d'une lanterne et de son huile, d'un allumeur — et, sur le ton de la blague, d'un yo-yo. Alastor confirme pouvoir fabriquer lui-même des fioles de soin grâce à son nécessaire d'alchimie.
 
 **Retour à la citadelle.** Le groupe regagne la **[[Citadelle d'Altaérein]]** (environ 5h après en être reparti) et reprend l'exploration des salles du rez-de-chaussée non visitées :
-- Une **salle d'armurerie** où, en fouillant des mannequins d'entraînement en ruine, le groupe reconstitue un **arnois complet** (armure permettant de se faire passer pour un chevalier infernal) — trop lourd à porter, il est laissé à l'entrée de la citadelle pour un aller-retour ultérieur.
+- Une **salle d'armurerie** où, en fouillant des mannequins d'entraînement en ruine, le groupe reconstitue un **harnois complet** (armure permettant de se faire passer pour un chevalier infernal) — trop lourd à porter, il est laissé à l'entrée de la citadelle pour un aller-retour ultérieur.
 - Une **salle d'entraînement** aux mannequins, où une vieille tradition d'écuyers (mettre une pièce dans le mannequin en cas d'échec) rapporte 21 PA au total.
 - La découverte d'une **porte secrète** (Alexander sent un courant d'air à travers une fissure du mur) menant à une petite salle contenant du **matériel rituel lié au culte d'Asmodéus** (ustensiles en argent, une épée longue en argent, un coffret fermé). En s'approchant, Alexander déclenche un **piège à lance** dissimulé dans le mur — blessé mais pas empalé, rapidement soigné par Alastor.
 - Dans cette même salle, un **pentagramme rituel** et le cadavre d'un diablotin révèlent qu'il s'agit d'une salle utilisée par l'**Ordre de la Pointe** (chevaliers infernaux) pour le rite de passage des écuyers : invoquer un démon et le vaincre en duel. **Deux diablotins** surgissent des poutres du plafond et attaquent — combat rapide (rafale de vent d'Alastor, tirs de Fizz, hache de Kael), remporté sans grande difficulté ; Alexander est légèrement empoisonné par une piqûre, sans gravité. Ces diablotins appartiennent à la rencontre canonique d'**[[Alak Stagram]]** : le MJ a déplacé Alak lui-même ailleurs (pour éviter qu'il ne reste un PNJ statique dans une seule pièce) mais a laissé les diablotins sur place pour que le groupe touche quand même leur PX. Le groupe récupère le coffret verrouillé (crocheté par Fizz) : **31 PA** et une **main de mage** (une véritable main d'elfe tranchée montée sur une chaîne en or, servant de composante à un sort de manipulation télékinésique).
@@ -45,7 +45,7 @@ Ramener **[[Calmont]]** à **[[Brèchemont]]** pour le livrer à **[[Greta Garda
 - **[[Calmont]] livré vivant** aux autorités de Brèchemont, comme convenu avec Greta Gardania — récompense de 20 PO/personne.
 - Le groupe a choisi de **prévenir les autorités avant de confronter [[Voz Lirayne]]**, ce qui lui a coûté l'effet de surprise : elle avait déjà fui la ville au moment où ils sont arrivés à sa boutique.
 - Repos et ravitaillement complet effectués avant de redescendre dans la citadelle (soins gratuits au temple de Desna, achats d'équipement, vente du butin de la séance précédente).
-- Un **arnois de chevalier infernal** a été laissé volontairement à l'entrée de la citadelle plutôt que porté, en vue d'une récupération ultérieure.
+- Un **harnois de chevalier infernal** a été laissé volontairement à l'entrée de la citadelle plutôt que porté, en vue d'une récupération ultérieure.
 - Les gobelins ont été **retrouvés et ravitaillés** une seconde fois ; leur confiance envers le groupe semble acquise (ils guident directement vers le passage secret).
 - Le groupe a choisi de **ne pas ramener la mascotte [[Gros Bafouilleur]]** avec lui pour l'instant, sur l'avertissement des gobelins.
 
@@ -53,7 +53,7 @@ Ramener **[[Calmont]]** à **[[Brèchemont]]** pour le livrer à **[[Greta Garda
 
 - [ ] Le groupe est engagé dans le **passage secret vers les cryptes** (vers la zone B1) et s'arrête devant une porte au bout d'un couloir souterrain — reprendre directement là-dessus.
 - [ ] Rencontrer en personne **[[Alak Stagram]]** dans les cryptes (déjà croisé indirectement par les gobelins) — allié potentiel majeur.
-- [ ] Récupérer l'**arnois** laissé à l'entrée de la citadelle si utile plus tard (déguisement en chevalier infernal).
+- [ ] Récupérer l'**harnois** laissé à l'entrée de la citadelle si utile plus tard (déguisement en chevalier infernal).
 - [ ] Retrouver la trace de **[[Voz Lirayne]]**, en fuite depuis l'alerte donnée à Brèchemont — elle n'a pas été rencontrée en personne cette séance.
 - [ ] Le groupe reste proche du **niveau 2** (950 PX au moment de l'arrêt) — probablement atteint dès la reprise.
 
