@@ -17,7 +17,7 @@ Immense cité souterraine sombre (les morts-vivants haïssent la lumière), pill
 
 ## Zones notables (chapitre 3)
 - **Factions de morts-vivants** : les Liés, les Affamés, les Murmures, les Caparaçonnés, les Pions.
-- **Vieil atelier** (Triade, Zuferian, sanctuaire de **Droskar**) · **Halls Hantés** · **Sanctuaire des Affamés** (golems) · **Temple de Tous les dieux** · **Domaine de [[Veshumirix]]**.
+- **[[Vieil atelier]]** (Triade, Zuferian, sanctuaire de **Droskar**) · **[[Halls Hantés]]** · **[[Sanctuaire des Affamés]]** (golems, Falrok) · **[[Temple de Tous les dieux]]** · **[[Antre de Veshumirix]]** (domaine du dragon).
 - Détail : [[Chapitre 3 — Au cœur de la cité hantée]].
 
 ## Secrets (MJ)

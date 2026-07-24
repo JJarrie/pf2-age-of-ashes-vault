@@ -15,12 +15,13 @@ parent: "[[Saggorak]]"
 ## Zones (H1-H12)
 - Chapelles des dieux nains (Bolka, Folgrit, Magrim, Drangvitt, **Torag**, Kols/Grundinnar…) ; **Droskar** relégué.
 - Gardiens : **mukradi** (H1), **seigneurs esclavagistes duergars** d'Hagegraf (H2/H4), **glabrezus** (H6), **guerrlier** (H8), *Échos de trahison* (H10, Danger 16).
-- **H11 Forge de Droskar** (golems de fer) · **H12 Forge de Torag** — **[[Ilssrah Ambromel]]** (combat), le **[[Ciseau d'orientation]]** ; escalier → l'antre de **[[Veshumirix]]** (I).
+- **H11 Forge de Droskar** (golems de fer) · **H12 Forge de Torag** — **[[Ilssrah Ambromel]]** (combat), le **[[Ciseau d'orientation]]** ; escalier → l'**[[Antre de Veshumirix]]** (I).
 
 ## Secrets (MJ)
 - Ilssrah y **négocie l'alliance esclavagiste** avec les duergars (notes en H6).
-- Sous le temple : le **domaine du dragon** (cavernes de magma, [[Veshumirix]]).
+- Sous le temple : le **domaine du dragon** ([[Antre de Veshumirix]], cavernes de magma).
 
 ## Liens
 - Rattaché à : [[Saggorak]] · Occupants : [[Triade écarlate]] ([[Ilssrah Ambromel]]) · [[Veshumirix]]
+- Donjon lié : [[Antre de Veshumirix]]
 - Scénario : [[Chapitre 3 — Au cœur de la cité hantée]]

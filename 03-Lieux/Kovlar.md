@@ -13,9 +13,9 @@ parent: "[[Ombreterre]]"
 > Cité **naine vivante** et florissante, bâtie dans le **quartier sud** de **[[Saggorak]]** par le général **Khaddon** (qui n'en a nettoyé qu'une partie). Réputée pour ses **armes et armures** de grande qualité. Cohabite paisiblement avec les morts-vivants voisins (qui repoussent les menaces de l'Ombreterre). Cadre du chapitre 2.
 
 ## Gouvernement & culture
-- Dirigée par la **cour des Régents**. Guilde des maçons menée par le **Cœur de la montagne Kolarun Cisèlepierre** (corrompu par [[Ilssrah Ambromel]]).
+- Dirigée par la **[[Cour des Régents de Kovlar]]**, réunie au **[[Hall des Régents]]**. Guilde des maçons menée par le **Cœur de la montagne Kolarun Cisèlepierre** (corrompu par [[Ilssrah Ambromel]]).
 - Murailles protégées par de **puissants sceaux** bien entretenus (que Veshumirix ne peut forcer). Lumières aux remparts (rassurer les visiteurs, chasser les morts-vivants).
-- Habitats (guide, p. 70-73) : la **Barricade**, **Terrefeu**, le **terrier aux champignons**, **Bord-du-lac**, le **quartier des Voyageurs**.
+- Habitats (guide, p. 70-73) : la **Barricade** ([[La Sentinelle de Magrim]]) · [[Avenue de Terrefeu]] · [[Champignonnières]] (le terrier aux champignons) · [[Bord-du-lac]] · [[Quartier des Voyageurs]] ([[Auberge du Ciel Doré]]).
 
 ## Rôle dans la campagne
 - **[[Chapitre 2 — Bienvenue à Kovlar]]** : gagner la confiance de la **cour des Régents** (6 tâches), démasquer le complot de la **[[Triade écarlate]]** (Forge cachée, prison de Cisèlepierre).

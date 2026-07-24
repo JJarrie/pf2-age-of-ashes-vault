@@ -26,5 +26,5 @@ traits: [charau-ka, dragon, feu, humanoïde]
 > Rééquilibrage : bonus d'attaque mâchoires/griffes/queue +20 → +18, rocher lancé +17 → +15 (conforme GMG). Suggestion de renommer ce statbloc **Rejeton de Dahak** et de passer sa rareté d'unique à peu commune, par cohérence avec les autres rejetons du livre (ex. C4). Voir [[Guide de fixing (Kalnix)]].
 
 ## Liens
-- Lieu : [[Étendue du Mwangi]] (A5) · Faction : [[Griffes de braise]]
+- Lieu : [[Colonne noire]] ([[Étendue du Mwangi]], A5) · Faction : [[Griffes de braise]]
 - Rencontre : [[Chapitre 2 — Les colonnes de la ruine]] (Sérieuse 6)
