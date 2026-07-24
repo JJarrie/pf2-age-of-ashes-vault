@@ -6,7 +6,7 @@ date:
 numero: 3
 statut: complet
 ---
-
+Corrige 
 # Séance 3 — La fuite de Voz Lirayne
 
 ## Objectif de la séance
@@ -17,7 +17,7 @@ Ramener **[[Calmont]]** à **[[Brèchemont]]** pour le livrer à **[[Greta Garda
 ## À préparer (MJ)
 
 - [x] Rencontres : [[Yolétcha]] (gobelours, baraquements), piège lance-épieu (salle du matériel de l'Épreuve), 2 [[Diablotin|diablotins]] (+ cadavre d'un troisième) dans la salle rituelle de l'Ordre
-- [x] PNJ à jouer : [[Calmont]] (prisonnier), [[Greta Gardania]], **Kylen Carondil** (prêtre de Desna à la Grande Maison des Rêves), **Krink** (aubergiste/forgeron de « Ham & Menu »), les gobelins des [[Impétueux-bafouilleurs]]
+- [x] PNJ à jouer : [[Calmont]] (prisonnier), [[Greta Gardania]], [[Kellen Carondil]] (prêtre de Desna à la Grande Maison des Rêves), [[Crink Tripoteau]] (aubergiste/forgeron de « Ham & Menu »), les gobelins des [[Impétueux-bafouilleurs]]
 - [x] Lieux : [[Brèchemont]] (route, [[Maison du bel ouvrage]], hôtel de ville, temple de Desna, boutiques), [[Citadelle d'Altaérein]] (salles A3, A8, A9 du rez-de-chaussée), entrée du passage secret vers les [[Cryptes d'Altaérein]]
 
 ## Résumé de la partie (après coup)
@@ -28,7 +28,7 @@ Ramener **[[Calmont]]** à **[[Brèchemont]]** pour le livrer à **[[Greta Garda
 
 **Débriefing et récompense.** Greta confirme la mission de nettoyer la menace sous la citadelle, remercie le groupe et verse **20 PO par personne** en récompense pour la capture de Calmont.
 
-**Repos et ravitaillement.** Le groupe se rend à la Grande Maison des Rêves, temple de Desna, où le prêtre **Kylen Carondil** et un jeune apprenti soignent tout le monde gratuitement (dons volontaires laissés en retour). S'ensuit une longue session de courses (environ 4h en jeu) chez **Krink**, aubergiste/forgeron tenant les boutiques jumelles « Ham & Menu » : vente du butin d'armes de la séance précédente (fléau, masse d'armes, morgenstern, marteau de guerre léger → 4 PO 10 PA), achat de munitions, de potions/élixirs de soin, de matériel de voleur, de corde, de rations, d'un sifflet de signalisation, d'une lanterne et de son huile, d'un allumeur — et, sur le ton de la blague, d'un yo-yo. Alastor confirme pouvoir fabriquer lui-même des fioles de soin grâce à son nécessaire d'alchimie.
+**Repos et ravitaillement.** Le groupe se rend à la Grande Maison des Rêves, temple de Desna, où le prêtre **[[Kellen Carondil]]** et un jeune apprenti soignent tout le monde gratuitement (dons volontaires laissés en retour). S'ensuit une longue session de courses (environ 4h en jeu) chez **[[Crink Tripoteau]]**, aubergiste/forgeron tenant les boutiques jumelles « Ham & Menu » : vente du butin d'armes de la séance précédente (fléau, masse d'armes, morgenstern, marteau de guerre léger → 4 PO 10 PA), achat de munitions, de potions/élixirs de soin, de matériel de voleur, de corde, de rations, d'un sifflet de signalisation, d'une lanterne et de son huile, d'un allumeur — et, sur le ton de la blague, d'un yo-yo. Alastor confirme pouvoir fabriquer lui-même des fioles de soin grâce à son nécessaire d'alchimie.
 
 **Retour à la citadelle.** Le groupe regagne la **[[Citadelle d'Altaérein]]** (environ 5h après en être reparti) et reprend l'exploration des salles du rez-de-chaussée non visitées :
 - Une **salle d'armurerie** où, en fouillant des mannequins d'entraînement en ruine, le groupe reconstitue un **harnois complet** (armure permettant de se faire passer pour un chevalier infernal) — trop lourd à porter, il est laissé à l'entrée de la citadelle pour un aller-retour ultérieur.

@@ -85,6 +85,16 @@ Créer les notes dans le dossier correspondant à leur **type**.
 - **Info joueurs vs MJ** : marquer l'info secrète dans une section `## Secrets (MJ)`.
   En complément, on peut taguer `#pj-connu` une note (ou une info) déjà révélée aux
   joueurs, pour filtrer d'un coup ce qui est partageable.
+- **Notes agnostiques des séances** : les notes de PNJ/Lieu/Objet/Créature/Faction
+  décrivent le contenu de la campagne tel qu'écrit dans les livres — elles ne
+  doivent **pas** mentionner de séances jouées ni de notes `08-Seances/` dans leur
+  corps (`## Description`, `## Rôle dans la campagne`, `## Liens`, etc.), pour
+  rester réutilisables indépendamment du déroulé réel de la partie. Si un fait de
+  jeu concret (une rencontre effective, une coquille de transcription à noter,
+  un événement propre à cette table) mérite d'être conservé, l'ajouter dans une
+  section `## Historique de jeu` en toute fin de note, après un séparateur `---`.
+  Ne pas compter uniquement sur les backlinks Obsidian pour ce cas : le bloc dédié
+  garde un contexte lisible sans avoir à ouvrir chaque note de séance.
 
 ## Modèles
 

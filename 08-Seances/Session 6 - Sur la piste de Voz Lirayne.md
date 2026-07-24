@@ -55,7 +55,6 @@ Terminer le nettoyage des **[[Cryptes d'Altaérein]]** (zone B, [[Chapitre 3 —
 - [ ] Préparer l'expédition vers la **[[Voie du gardien]]** (~9-10 km au NO de Brèchemont), tenue par les mercenaires **[[Lames sanglantes]]** — rencontre potentiellement Extrême si les PJ affrontent les 6 d'un coup ; approche subtile recommandée par le scénario.
 - [ ] Le **titre de propriété de la citadelle d'Altaérein** n'a toujours pas été retrouvé formellement (running gag de la séance) — sa localisation réelle dans le scénario est en zone D8 (Chambre forte d'Alséta), donc logiquement encore hors de portée à ce stade.
 - [ ] **Voz Lirayne** reste introuvable ; le fil de son plan (Triade écarlate, portails elfiques, correspondant « Laslunn ») commence à se dessiner mais n'a pas encore été pleinement compris par le groupe.
-- [ ] Marchand rencontré cette séance : **[[Crink Tripoteau]]** (à documenter si son rôle se confirme récurrent).
 - [ ] Vérifier la fiche de **[[Kael Dorn]]** dans `10-Suivi/Équipe de PJ.md` et la compléter (accroche narrative, objectif de personnage) — actuellement vide.
 - [ ] Prendre en compte les achats de fin de séance (bâton de maréchal, parchemins, rune de puissance +1) pour la suite.
 
