@@ -1,8 +1,14 @@
 ---
 type: scenario
-aliases: ["Chapitre 1", "Les élus du conseil", "Ch. 1 Livre 1"]
-tags: [scenario, livre-1, chapitre-1]
-source: "Livre 1, p. 6-13 (PDF)"
+aliases:
+  - Chapitre 1
+  - Les élus du conseil
+  - Ch. 1 Livre 1
+tags:
+  - scenario
+  - livre-1
+  - chapitre-1
+source: Livre 1, p. 6-13 (PDF)
 statut: complet
 livre: 1
 niveaux: 1

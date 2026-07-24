@@ -51,6 +51,7 @@ Réseau menant sous la [[Colline du Chevalier infernal]] jusqu'à l'Anneau.
 
 > [!tip] Changement de rencontre (Guide de fixing)
 > Supprimer le combat contre Malarunk en D6 (déjà tué par Voz et ses morts-vivants) ; le remplacer par Voz + 3 squelettes champions (Sérieuse 4), déplacé dans l'[[Anneau d'Alséta]] lui-même. Peut déclencher le [[Gardien des portes]] en même temps (combat à trois camps). Détail complet dans [[Guide de fixing (Kalnix)]].
+
 - **D7 L'[[Anneau d'Alséta]]** — les **6 aiudaras** (portails elfiques) ; examiner chacune = +30 PX (max 180). *Fil rouge de la campagne.*
 - **D8 Chambre forte d'Alséta** *(Faible 4)* — **[[Gardien des portes]]** (construction elfique ; laissé passer avec le **[[Symbole d'Alséta]]**). Contient le **[[Titre de propriété de la citadelle d'Altaérein]]**. *(+160 PX)*
 

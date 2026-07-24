@@ -11,6 +11,7 @@ statut: complet
 > Sous-système d'**intermède** (débloqué au **[[Livre 2 — La Secte des Braises]]** quand les PJ revendiquent la **[[Citadelle d'Altaérein]]** comme base). Il faut **réparer** puis **améliorer** la forteresse pour en tirer des bénéfices. Tant que la citadelle n'est pas remise en état, impossible d'y faire du **repos à long terme** ni du **réapprentissage**.
 
 ## Règle d'or & séquence
+
 1. **Nettoyer** d'abord (obligatoire, 8 j).
 2. Terminer **toutes les réparations basiques**.
 3. Alors seulement débloquer les **améliorations**.
