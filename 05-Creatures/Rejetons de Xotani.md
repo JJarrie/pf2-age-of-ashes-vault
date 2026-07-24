@@ -1,6 +1,6 @@
 ---
 type: creature
-aliases: ["Rejeton de Xotani", "Xotani le Saignefeu"]
+aliases: ["Rejeton de Xotani"]
 tags: [creature, livre-5]
 source: "Livre 5, p. 30-31, 89 (PDF)"
 statut: complet
@@ -10,7 +10,7 @@ traits: [feu]
 
 # Rejetons de Xotani
 
-> Deux monstres souterrains cracheurs de feu, immenses comme des éléphants (forme de scarabée, flammes internes), qui terrorisent les routes de caravanes de **[[Katapesh]]**. Ce sont des **rejetons de Xotani le Saignefeu**, lui-même un légendaire **rejeton de Rovagug**. Cœur de la **Tâche 2 : Un problème avec les caravanes** *(Sérieuse 16)*, **[[Chapitre 2 — La triple défaite]]**.
+> Deux monstres souterrains cracheurs de feu, immenses comme des éléphants (forme de scarabée, flammes internes), qui terrorisent les routes de caravanes de **[[Katapesh]]**. Ce sont des **rejetons de [[Xotani le Saignefeu]]**, lui-même un légendaire **rejeton de Rovagug** — rencontré en personne (×3) au Livre 6. Cœur de la **Tâche 2 : Un problème avec les caravanes** *(Sérieuse 16)*, **[[Chapitre 2 — La triple défaite]]**.
 
 ## Bloc de stats *(Créature 17, ×2 — p. 89)*
 - Initiative **Discrétion +31** (ils creusent le sol et se cachent).
