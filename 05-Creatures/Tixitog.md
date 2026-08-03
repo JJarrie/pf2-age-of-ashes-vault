@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["tixitog", "Balka"]
+phonetique: "tik-si-tog"
+api: "/tik.si.tɔɡ/"
 tags: [creature, livre-1, aberration, nommee]
 source: "Livre 1, p. 51-52 (PDF) ; bloc de stats Boîte à outils p. 91"
 statut: complet

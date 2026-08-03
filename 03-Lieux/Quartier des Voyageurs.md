@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["le quartier des Voyageurs"]
+phonetique: "kar-tié dé voi-ya-jeur"
+api: "/kaʁ.tje de vwa.ja.ʒœʁ/"
 tags: [lieu, livre-4, kovlar, quartier]
 source: "Livre 4, p. 71-72 (PDF)"
 statut: complet

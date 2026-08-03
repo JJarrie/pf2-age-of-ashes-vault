@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "fu-mwar dé neu vé-ku"
+api: "/fy.mwaʁ de nœf e.ky/"
 tags: [lieu, livre-3, cap-cypres, site]
 source: "Livre 3, p. 21-22 (PDF)"
 statut: complet

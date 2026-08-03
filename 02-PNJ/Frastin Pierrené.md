@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Frastin Pierrené", "Sentinelle"]
+phonetique: "fras-tin pier-ré-né"
+api: "/fʁas.tɛ̃ pjɛʁ.ʁe.ne/"
 tags: [pnj, livre-4, kovlar, nain]
 source: "Livre 4, p. 18-21 (PDF)"
 statut: ébauche

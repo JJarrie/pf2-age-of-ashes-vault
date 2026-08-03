@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Talamira"]
+phonetique: "ta-la-mi-ra"
+api: "/ta.la.mi.ʁa/"
 tags: [pnj, livre-4, saggorak, mort-vivant, fantome, anneau-alseta]
 source: "Livre 4, p. 6 (PDF)"
 statut: ébauche

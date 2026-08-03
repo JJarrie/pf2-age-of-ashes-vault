@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Dahak", "le Père du chagrin", "dieu dragon de la destruction"]
+phonetique: "da-ak"
+api: "/da.ak/"
 tags: [pnj, divinite, fil-rouge, antagoniste-principal, boss-final]
 source: "Livre 1, p. 73 ; Livre 6, p. 6-7, 63-65 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Traminant"]
+phonetique: "tra-mi-nan"
+api: "/tʁa.mi.nɑ̃/"
 tags: [pnj, livre-6, adversaire, dragon, ilgreth]
 source: "Livre 6, p. 57-58 (PDF)"
 statut: ébauche

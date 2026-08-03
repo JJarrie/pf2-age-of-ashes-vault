@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["T. Stagram", "Chevalier infernal T. Stagram"]
+phonetique: "té sta-gram"
+api: "/te staɡʁam/"
 tags: [pnj, livre-1, chevalier-infernal, historique]
 source: "Livre 1, zone A16 (PDF)"
 statut: ébauche

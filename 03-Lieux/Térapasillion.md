@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Le Térapasillion"]
+phonetique: "té-ra-pa-si-lion"
+api: "/te.ʁa.pa.si.ljɔ̃/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 61 (PDF)"
 statut: ébauche

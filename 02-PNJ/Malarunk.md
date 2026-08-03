@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Malarunk", "le prêtre charau-ka"]
+phonetique: "ma-la-runk"
+api: "/ma.la.ʁœ̃k/"
 tags: [pnj, livre-1, adversaire, griffes-de-braise, boss]
 source: "Livre 1, p. 37-38 et 58-61 (PDF)"
 statut: complet

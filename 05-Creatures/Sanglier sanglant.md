@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["sanglier sanglant", "sangliers sanglants"]
+phonetique: "san-gli-é san-glan"
+api: "/sɑ̃.ɡli.je sɑ̃.ɡlɑ̃/"
 tags: [creature, livre-3, triade-ecarlate, bete]
 source: "Livre 3, p. 16 (PDF) ; bloc de stats p. 80"
 statut: complet

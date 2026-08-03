@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "kal-zor rou"
+api: "/kal.zɔʁ ʁu/"
 tags: [pnj, livre-5, adversaire, ghol-gan]
 source: "Livre 5, p. 74-75 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["ceinture à outils Campanule"]
+phonetique: "sin-ture a ou-ti cam-pa-nule"
+api: "/sɛ̃.tyʁ a u.ti kɑ̃.pa.nyl/"
 tags: [objet, livre-3, investi, campanule, recompense]
 source: "Livre 3, p. 71-72 (PDF)"
 statut: complet

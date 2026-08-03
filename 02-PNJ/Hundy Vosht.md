@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Hundy Vosht", "Hundy"]
+phonetique: "un-di vocht"
+api: "/œ̃.di vɔʃt/"
 tags: [pnj, livre-3, allie, reseau-campanule, kintargo]
 source: "Livre 3, p. 31-33 (PDF)"
 statut: complet

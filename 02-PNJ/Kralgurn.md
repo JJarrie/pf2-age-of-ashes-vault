@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "kral-gurn"
+api: "/kʁal.ɡyʁn/"
 tags: [pnj, livre-4, adversaire, duergar, droskar, forge-cachee]
 source: "Livre 4, p. 30-31 (PDF)"
 statut: ébauche

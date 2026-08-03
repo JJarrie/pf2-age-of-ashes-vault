@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "dwa-zo yel-si"
+api: "/dwa.zo jɛl.si/"
 tags: [pnj, livre-5, neutre, pyramide-rouge]
 source: "Livre 5, p. 52 et suivantes (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Ivena, Evnar et Adlo", "Ivena", "Evnar", "Adlo"]
+phonetique: "i-vé-na, èv-nar é ad-lo"
+api: "/i.ve.na ɛv.naʁ e ad.lo/"
 tags: [pnj, livre-3, adversaire, groupe, triade-ecarlate, kintargo]
 source: "Livre 3, p. 43 (PDF)"
 statut: complet

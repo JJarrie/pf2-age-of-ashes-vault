@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["ame-en-peine des aiudaras", "âmes-en-peine des aiudaras"]
+phonetique: "â-me-an-pè-ne dé-zai-u-da-ras"
+api: "/ɑm ɑ̃ pɛn de aj.y.da.ʁas/"
 tags: [creature, livre-6, mort-vivant, astral]
 source: "Livre 6, p. 78, 84 (PDF)"
 statut: complet

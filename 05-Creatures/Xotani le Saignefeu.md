@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Xotani"]
+phonetique: "zo-ta-ni le sè-nye-feu"
+api: "/zɔ.ta.ni lə sɛɲ.fø/"
 tags: [creature, livre-6, rejeton-de-rovagug, feu]
 source: "Livre 6, p. 82-84 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Réseau Campanule", "le réseau Campanule", "Bumblebee Network"]
+phonetique: "ré-zo kan-pa-nul"
+api: "/ʁe.zo kɑ̃.pa.nyl/"
 tags: [faction, livre-3, allie, abolitionnistes]
 source: "Livre 3, p. 7 (PDF)"
 statut: complet

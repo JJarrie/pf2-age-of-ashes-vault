@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["le terrier aux champignons", "le nichoir"]
+phonetique: "chan-pi-gno-nièr"
+api: "/ʃɑ̃.pi.ɲɔ.njɛʁ/"
 tags: [lieu, livre-4, kovlar, quartier]
 source: "Livre 4, p. 70-71 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Temple de Tous les dieux"]
+phonetique: "tan-ple de tou lé dieu"
+api: "/tɑ̃pl də tu le djø/"
 tags: [lieu, livre-4, donjon, temple]
 source: "Livre 4, p. 51-59 (PDF)"
 statut: complet

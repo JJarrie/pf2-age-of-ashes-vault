@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["colline du Chevalier infernal", "Hellknight Hill"]
+phonetique: "ko-lin du cheu-va-lié in-fèr-nal"
+api: "/kɔ.lin.dy.ʃə.va.lje.ɛ̃.fɛʁ.nal/"
 tags: [lieu, livre-1, region]
 source: "Livre 1, p. 6-7 et 14 (PDF)"
 statut: complet

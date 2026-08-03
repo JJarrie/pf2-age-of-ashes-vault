@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "ko-lin o sèr-vo-lan"
+api: "/kɔ.lin.o.sɛʁ.vɔ.lɑ̃/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 32-34 (PDF)"
 statut: complet

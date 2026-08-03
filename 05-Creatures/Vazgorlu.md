@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["vazgorlus"]
+phonetique: "vaz-gor-lu"
+api: "/vaz.ɡɔʁ.ly/"
 tags: [creature, livre-6, aberration, astral]
 source: "Livre 6, p. 85 (PDF)"
 statut: complet

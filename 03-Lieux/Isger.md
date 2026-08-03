@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Isger", "nation d'Isger"]
+phonetique: "iz-guèr"
+api: "/iz.ɡɛʁ/"
 tags: [lieu, region, nation]
 source: "Livre 1, p. 7 (PDF)"
 statut: complet

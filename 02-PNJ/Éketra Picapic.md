@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Éketra Picapic"]
+phonetique: "é-ké-tra pi-ka-pik"
+api: "/e.ke.tʁa pi.ka.pik/"
 tags: [pnj, livre-5, katapesh, guilde, naine]
 source: "Livre 5, p. 38, 47-48 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Lurb"]
+phonetique: "leurb"
+api: "/lyʁb/"
 tags: [pnj, livre-3, adversaire, triade-ecarlate, kintargo]
 source: "Livre 3, p. 31-32 (PDF)"
 statut: complet

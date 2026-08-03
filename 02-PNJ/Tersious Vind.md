@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "tèr-si-euss vinde"
+api: "/tɛʁ.sjus vɛ̃d/"
 tags: [pnj, livre-5, adversaire, katapesh, marché-aux-esclaves]
 source: "Livre 5, p. 24-25 (PDF)"
 statut: ébauche

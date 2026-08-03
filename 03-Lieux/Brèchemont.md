@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Breachill"]
+phonetique: "brèch-mon"
+api: "/bʁɛʃ.mɔ̃/"
 tags: [lieu, livre-1, ville]
 source: "Livre 1, p. 8-9 et 64-71 (PDF)"
 statut: complet

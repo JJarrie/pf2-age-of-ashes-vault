@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Jahsi", "Jahsi du clan du Léopard"]
+phonetique: "ja-si"
+api: "/ʒa.si/"
 tags: [pnj, livre-2, allie, ekujae]
 source: "Livre 2, p. 11-13 et 15 (PDF)"
 statut: complet

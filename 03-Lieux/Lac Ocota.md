@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "lac o-co-ta"
+api: "/lak ɔ.kɔ.ta/"
 tags: [lieu, livre-2]
 source: "Livre 2, p. 82 (PDF)"
 statut: ébauche

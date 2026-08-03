@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Ludika"]
+phonetique: "lu-di-ka"
+api: "/ly.di.ka/"
 tags: [pnj, livre-4, saggorak, mort-vivant, apparition, adversaire]
 source: "Livre 4, p. 52-53 (PDF)"
 statut: ébauche

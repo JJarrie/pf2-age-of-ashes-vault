@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["carapace funeste", "carapaces funestes"]
+phonetique: "ca-ra-pace fu-neste"
+api: "/ka.ʁa.pas fy.nɛst/"
 tags: [creature, livre-1, embusque]
 source: "Livre 1, p. 25-26 (PDF) ; bloc de stats Boîte à outils p. 86"
 statut: complet

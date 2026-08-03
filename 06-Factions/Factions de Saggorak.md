@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["factions de Saggorak", "les morts-vivants de Saggorak", "Les Liés", "Les Affamés", "Les Murmures", "Les Caparaçonnés", "Les Pions"]
+phonetique: "fak-syon de sa-go-rak"
+api: "/fak.sjɔ̃ də sa.ɡɔ.ʁak/"
 tags: [faction, livre-4, morts-vivants]
 source: "Livre 4, p. 36-37 (PDF)"
 statut: complet

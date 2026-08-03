@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Kradolaï"]
+phonetique: "kra-do-la-i"
+api: "/kʁa.dɔ.la.i/"
 tags: [pnj, livre-4, saggorak, feerique, neutre]
 source: "Livre 4, p. 55 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "za-mak"
+api: "/za.mak/"
 tags: [pnj, livre-4, neutre, esclave, kovlar]
 source: "Livre 4, p. 22, 32 (PDF)"
 statut: ébauche

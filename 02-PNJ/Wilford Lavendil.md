@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Commandant Lavendil"]
+phonetique: "ouil-ford la-vin-dil"
+api: "/wil.fɔʁd la.vɛ̃.dil/"
 tags: [pnj, livre-1, allie, milice]
 source: "Livre 1, p. 10-11, 64-68 (PDF)"
 statut: en cours

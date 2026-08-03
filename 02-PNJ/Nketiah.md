@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Nketiah"]
+phonetique: "n'ké-ti-a"
+api: "/nke.tja/"
 tags: [pnj, livre-2, allie, ekujae]
 source: "Livre 2, p. 13-16 et 24-25 (PDF) ; détails p. 78"
 statut: complet

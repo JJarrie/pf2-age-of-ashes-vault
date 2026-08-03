@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "é-loi-zil"
+api: "/e.lwa.zil/"
 tags: [pnj, livre-5, quête, victime]
 source: "Livre 5, p. 12-13 (PDF)"
 statut: complet

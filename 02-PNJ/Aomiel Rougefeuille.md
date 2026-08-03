@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "a-o-myèl rouj-feuille"
+api: "/a.o.mjɛl ʁuʒ.fœj/"
 tags: [pnj, livre-5, allié, kyonin]
 source: "Livre 5, p. 75 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["chaudron d'abondance"]
+phonetique: "cho-dron da-bon-danse"
+api: "/ʃo.dʁɔ̃ da.bɔ̃.dɑ̃s/"
 tags: [objet, livre-3, invocation, utilitaire]
 source: "Livre 3, p. 71 (PDF)"
 statut: complet

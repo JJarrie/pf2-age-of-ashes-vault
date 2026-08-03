@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "oua-lenn iou-fas-ti"
+api: "/wa.lɛn ju.fas.ti/"
 tags: [pnj, livre-5, allié, katapesh, marché-aux-esclaves]
 source: "Livre 5, p. 25-26 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Magnus Bravecoeur"]
+phonetique: "ma-gnuss brav-keur"
+api: "/ma.ɡnys bʁav.kœʁ/"
 tags: [pnj, livre-5, neutre, katapesh, guildes]
 source: "Livre 5, p. 18, 32 (PDF)"
 statut: ébauche

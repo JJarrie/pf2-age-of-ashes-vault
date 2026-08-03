@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Baronne Epminia Fahlspar"]
+phonetique: "ba-ron èp-mi-nia fal-spar"
+api: "/ba.ʁɔn ɛp.mi.nja fal.spaʁ/"
 tags: [pnj, livre-5, neutre, katapesh, marché-aux-esclaves]
 source: "Livre 5, p. 24-26 (PDF)"
 statut: ébauche

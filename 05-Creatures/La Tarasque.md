@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Tarasque", "Porteur d'Armageddon"]
+phonetique: "la ta-rask"
+api: "/la ta.ʁask/"
 tags: [creature, livre-6, rejeton-de-rovagug]
 source: "Livre 6, p. 82 (PDF)"
 statut: ébauche

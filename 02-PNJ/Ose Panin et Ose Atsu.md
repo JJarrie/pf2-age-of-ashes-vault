@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Ose Panin", "Ose Atsu", "les jumelles léopards", "dirigeantes du clan du Léopard"]
+phonetique: "oze pa-nin é oze at-su"
+api: "/oz pa.nɛ̃ e oz at.sy/"
 tags: [pnj, livre-2, allie, ekujae]
 source: "Livre 2, p. 22-23 (PDF)"
 statut: complet

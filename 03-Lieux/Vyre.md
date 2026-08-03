@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Île de Vyre"]
+phonetique: "vir"
+api: "/viʁ/"
 tags: [lieu, livre-3, corbel, ville]
 source: "Livre 3, p. 61-62 (PDF)"
 statut: complet

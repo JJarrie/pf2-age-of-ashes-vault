@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Gerhard Pendergast", "Gerhard Pendergrast", "Erhard"]
+phonetique: "guèr-ard pèn-deur-gast"
+api: "/ɡɛʁ.aʁd pɛn.dœʁ.ɡast/"
 tags: [pnj, livre-2, adversaire, comique]
 source: "Livre 2, p. 36-42 (PDF)"
 statut: complet

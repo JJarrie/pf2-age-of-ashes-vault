@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Stral"]
+phonetique: "stral"
+api: "/stʁal/"
 tags: [pnj, livre-5, katapesh, guilde, demi-orque]
 source: "Livre 5, p. 38, 47-48 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "le park dul-da-nos"
+api: "/lə paʁk dyl.da.nɔs/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 71 (PDF)"
 statut: complet

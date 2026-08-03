@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "tas-ti-ka"
+api: "/tas.ti.ka/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 61 (PDF)"
 statut: ébauche

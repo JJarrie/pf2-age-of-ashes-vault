@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "lé doks"
+api: "/le dɔk/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 71 (PDF)"
 statut: complet

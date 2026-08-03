@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["nuée d'araignées", "nuées d'araignées"]
+phonetique: "nu-é da-rè-nyé"
+api: "/nɥe da.ʁɛ.ɲe/"
 tags: [creature, livre-1, nuee]
 source: "Livre 1, p. 18 (PDF) ; Bestiaire Pathfinder p. 20"
 statut: complet

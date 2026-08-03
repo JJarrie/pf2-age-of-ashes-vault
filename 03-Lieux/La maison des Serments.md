@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "la mè-zon dé sèr-man"
+api: "/la mɛ.zɔ̃ de sɛʁ.mɑ̃/"
 tags: [lieu, livre-4, kovlar, commerce, temple, tribunal]
 source: "Livre 4, p. 69-70 (PDF)"
 statut: complet

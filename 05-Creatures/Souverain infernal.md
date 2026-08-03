@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["souverain infernal", "souverains infernaux", "casque hanté"]
+phonetique: "sou-ve-rin in-fer-nal"
+api: "/su.vʁɛ̃ ɛ̃.fɛʁ.nal/"
 tags: [creature, livre-1, mort-vivant]
 source: "Livre 1, p. 43 (PDF) ; bloc de stats Boîte à outils p. 90"
 statut: complet

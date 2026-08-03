@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["gardien des portes", "tutélaire d'Alséta"]
+phonetique: "gar-diin dé porte"
+api: "/ɡaʁ.djɛ̃ de pɔʁt/"
 tags: [creature, livre-1, artificiel, elfique]
 source: "Livre 1, p. 62-63 (PDF) ; bloc de stats Boîte à outils p. 87"
 statut: complet

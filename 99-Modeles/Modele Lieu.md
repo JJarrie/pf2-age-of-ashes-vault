@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: ""
+api: ""
 tags: [lieu]
 source: "Livre X, p. Y"
 statut: ébauche

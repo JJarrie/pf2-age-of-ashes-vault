@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["lac Crabebleu"]
+phonetique: "bor-du-lak"
+api: "/bɔʁ.dy.lak/"
 tags: [lieu, livre-4, kovlar, quartier]
 source: "Livre 4, p. 71 (PDF)"
 statut: complet

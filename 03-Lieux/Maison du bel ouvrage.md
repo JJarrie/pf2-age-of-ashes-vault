@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Maison du bel ouvrage", "librairie de Voz"]
+phonetique: "mè-zon du bèl ou-vraj"
+api: "/mɛ.zɔ̃ dy bɛl u.vʁaʒ/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 48-49 (PDF)"
 statut: complet

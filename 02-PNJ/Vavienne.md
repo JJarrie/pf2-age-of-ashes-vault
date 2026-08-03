@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Vavienne"]
+phonetique: "va-vienne"
+api: "/va.vjɛn/"
 tags: [pnj, livre-3, adversaire, triade-ecarlate, cap-cypres]
 source: "Livre 3, p. 17-18 (PDF)"
 statut: complet

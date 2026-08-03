@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["araignée chasseuse", "araignées chasseuses"]
+phonetique: "a-rè-gnée cha-seuse"
+api: "/a.ʁɛ.ɲe ʃa.søz/"
 tags: [creature, livre-1, animal]
 source: "Livre 1, p. 54-55 (PDF) ; Bestiaire Pathfinder p. 20"
 statut: complet

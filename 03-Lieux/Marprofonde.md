@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "mar-pro-fonde"
+api: "/maʁ.pʁɔ.fɔ̃d/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 61 (PDF)"
 statut: ébauche

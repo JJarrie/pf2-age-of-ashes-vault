@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Chevaliers infernaux", "Chevalier infernal", "ordre de la Pointe", "Hellknights"]
+phonetique: "che-va-lié in-fèr-no"
+api: "/ʃə.va.lje ɛ̃.fɛʁ.no/"
 tags: [faction, livre-1, ordre]
 source: "Livre 1, p. 7-8 et 17-27 (PDF)"
 statut: complet

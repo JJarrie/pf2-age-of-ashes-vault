@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Le peuple des Éléphants (zone A4)"]
+phonetique: "vi-laj in-san-dié"
+api: "/vi.laʒ ɛ̃.sɑ̃.dje/"
 tags: [lieu, livre-2, hex-crawl]
 source: "Livre 2, p. 32 (PDF)"
 statut: ébauche

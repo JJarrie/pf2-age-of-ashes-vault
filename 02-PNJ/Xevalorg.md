@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Xevalorg", "le gug savant"]
+phonetique: "zé-va-lorg"
+api: "/ze.va.lɔʁɡ/"
 tags: [pnj, livre-4, saggorak, aberration, adversaire]
 source: "Livre 4, p. 11-13 (PDF)"
 statut: ébauche

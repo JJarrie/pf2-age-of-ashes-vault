@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["garde squelette", "gardes squelettes"]
+phonetique: "gar-de ske-lette"
+api: "/ɡaʁd skə.lɛt/"
 tags: [creature, livre-1, mort-vivant]
 source: "Livre 1, p. 28 et 42-43 (PDF) ; Bestiaire Pathfinder p. 50"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Voz", "la libraire", "Voz la libraire"]
+phonetique: "voz li-rè-ne"
+api: "/voz li.ʁɛn/"
 tags: [pnj, livre-1, adversaire]
 source: "Livre 1, p. 7, 11, 42, 48-55 (PDF) ; bloc de stats p. 80-81"
 statut: complet

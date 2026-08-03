@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "fo-rè du kor-bèl"
+api: "/fɔ.ʁɛ dy kɔʁ.bɛl/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 60-61 (PDF)"
 statut: ébauche

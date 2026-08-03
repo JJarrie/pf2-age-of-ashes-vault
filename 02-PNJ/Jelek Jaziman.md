@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Jelek"]
+phonetique: "je-lèk ja-zi-man"
+api: "/ʒə.lɛk ʒa.zi.mɑ̃/"
 tags: [pnj, livre-5, triade-ecarlate, antagoniste]
 source: "Livre 5, p. 41, 57, 65 (PDF)"
 statut: complet

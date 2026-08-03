@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Mengkare", "Lamond Brècheton", "le dragon d'or"]
+phonetique: "meng-ka-ré"
+api: "/mɛŋ.ka.ʁe/"
 tags: [pnj, livre-1, livre-6, dragon, fil-rouge, secret, boss]
 source: "Livre 1, p. 71-74 ; Livre 6, p. 45-51, 90 (PDF)"
 statut: complet

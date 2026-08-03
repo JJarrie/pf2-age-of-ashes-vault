@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "vieil a-teu-lié"
+api: "/vjɛj a.tə.lje/"
 tags: [lieu, livre-4, saggorak, donjon, triade-ecarlate]
 source: "Livre 4, p. 35-38 (PDF)"
 statut: complet

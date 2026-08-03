@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["cryptes d'Altaérein", "donjon inférieur d'Altaérein", "niveau B"]
+phonetique: "kripte dal-ta-é-rin"
+api: "/kʁipt dal.ta.e.ʁɛ̃/"
 tags: [lieu, livre-1, donjon]
 source: "Livre 1, p. 32-45 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "ol-ga"
+api: "/ɔl.ɡa/"
 tags: [pnj, livre-4, neutre, kovlar]
 source: "Livre 4, p. 22 (PDF)"
 statut: ébauche

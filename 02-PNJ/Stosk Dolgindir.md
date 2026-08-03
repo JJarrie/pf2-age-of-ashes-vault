@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Stosk Dolgindir", "Ornementé"]
+phonetique: "stosk dol-jin-dir"
+api: "/stɔsk dɔl.ʒɛ̃.diʁ/"
 tags: [pnj, livre-4, kovlar, nain]
 source: "Livre 4, p. 18-21 (PDF)"
 statut: ébauche

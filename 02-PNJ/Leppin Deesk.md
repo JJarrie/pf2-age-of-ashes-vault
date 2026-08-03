@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Leppin Deesk", "Leppin"]
+phonetique: "lè-pin dèsk"
+api: "/lɛ.pɛ̃ dɛsk/"
 tags: [pnj, livre-3, allie, cap-cypres]
 source: "Livre 3, p. 16 (PDF)"
 statut: complet

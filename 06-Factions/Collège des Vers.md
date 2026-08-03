@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Kokori", "Collège des Vers"]
+phonetique: "ko-lèj dé vèr (ko-ko-ri)"
+api: "/kɔ.lɛʒ de vɛʁ (kɔ.kɔ.ʁi)/"
 tags: [faction, livre-5, ghol-gan, morts-vivants, lore-appendice]
 source: "Livre 5, p. 74-75 (PDF), annexe « L'aiudara perdue »"
 statut: complet

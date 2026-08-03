@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Rorsk Hachefléau"]
+phonetique: "rorsk ache-flé-o"
+api: "/ʁɔʁsk aʃ.fle.o/"
 tags: [pnj, livre-1, neutre, brechemont]
 source: "Livre 1, p. 69 (PDF)"
 statut: ébauche

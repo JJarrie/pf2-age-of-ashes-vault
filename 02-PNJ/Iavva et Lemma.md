@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Iavva et Lemma", "Iavva", "Lemma"]
+phonetique: "ya-va é lè-ma"
+api: "/ja.va e lɛ.ma/"
 tags: [pnj, livre-3, adversaire, groupe, triade-ecarlate, ombrete]
 source: "Livre 3, p. 55-56 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Le Yolubilis", "fleuve Yolubilis"]
+phonetique: "yo-lu-bi-liss"
+api: "/jɔ.ly.bi.lis/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 62 (PDF)"
 statut: complet

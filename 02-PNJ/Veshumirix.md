@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Veshumirix", "le roi en fusion", "le dragon de magma"]
+phonetique: "vé-chu-mi-riks"
+api: "/ve.ʃu.mi.ʁiks/"
 tags: [pnj, livre-4, adversaire, dragon, boss]
 source: "Livre 4, p. 7-8, 56-59 (PDF) ; bloc de stats p. 92"
 statut: complet

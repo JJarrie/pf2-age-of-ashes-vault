@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Winthrop Finney"]
+phonetique: "ouin-throp fi-ni"
+api: "/wɛ̃.tʁɔp fi.ni/"
 tags: [pnj, livre-1, neutre, brechemont]
 source: "Livre 1, p. 67-68 (PDF)"
 statut: complet

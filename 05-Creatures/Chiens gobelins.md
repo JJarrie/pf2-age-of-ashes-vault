@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["chien gobelin", "chiens gobelins"]
+phonetique: "chiin go-be-lin"
+api: "/ʃjɛ̃ ɡɔ.blɛ̃/"
 tags: [creature, livre-1, bete]
 source: "Livre 1, p. 17 (PDF) ; Bestiaire Pathfinder p. 56"
 statut: complet

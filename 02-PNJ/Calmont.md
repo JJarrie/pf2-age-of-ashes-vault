@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Calmont Trenault", "Calmont l'incendiaire"]
+phonetique: "kal-mon"
+api: "/kal.mɔ̃/"
 tags: [pnj, livre-1, adversaire]
 source: "Livre 1, p. 11-13 et 24-30 (PDF)"
 statut: complet

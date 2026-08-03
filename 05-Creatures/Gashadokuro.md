@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["gashadokuro"]
+phonetique: "ga-cha-do-kou-ro"
+api: "/ɡa.ʃa.dɔ.ku.ʁo/"
 tags: [creature, livre-4, mort-vivant, saggorak]
 source: "Livre 4, p. 82 (PDF)"
 statut: complet

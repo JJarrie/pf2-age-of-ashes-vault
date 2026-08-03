@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "lé tèr dé-ga-jé"
+api: "/le tɛʁ de.ɡa.ʒe/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 71 (PDF)"
 statut: complet

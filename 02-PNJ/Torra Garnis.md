@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Torra Garnis", "Toutemenuisière"]
+phonetique: "tor-ra gar-ni"
+api: "/tɔ.ʁa ɡaʁ.ni/"
 tags: [pnj, livre-4, kovlar, naine]
 source: "Livre 4, p. 18-21 (PDF)"
 statut: ébauche

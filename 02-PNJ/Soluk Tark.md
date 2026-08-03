@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "so-luk tark"
+api: "/sɔ.lyk taʁk/"
 tags: [pnj, livre-5, neutre]
 source: "Livre 5, p. 13 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["dévoreur", "dévoreurs"]
+phonetique: "dé-vo-reur"
+api: "/de.vɔ.ʁœʁ/"
 tags: [creature, livre-4, mort-vivant, occulte]
 source: "Livre 4, p. 79 (PDF)"
 statut: complet

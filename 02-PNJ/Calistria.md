@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Calistria", "la Douce Piqûre"]
+phonetique: "ka-lis-tri-a"
+api: "/ka.lis.tʁi.a/"
 tags: [pnj, divinite, livre-6]
 source: "Livre 6, p. 18 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Crink Tripoteau", "Krink"]
+phonetique: "krink tri-po-to"
+api: "/kʁɛ̃k tʁi.pɔ.to/"
 tags: [pnj, livre-1, neutre, brechemont, marchand]
 source: "Livre 1, p. 69 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Hall des Régents de Kovlar"]
+phonetique: "ol dé ré-jan"
+api: "/ɔl de ʁe.ʒɑ̃/"
 tags: [lieu, livre-4, kovlar, batiment]
 source: "Livre 4, p. 16, 18-21, 25, 68-69 (PDF)"
 statut: complet

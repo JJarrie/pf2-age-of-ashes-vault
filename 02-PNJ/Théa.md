@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Théa", "la fausse Chanceuse Kord"]
+phonetique: "té-a"
+api: "/te.a/"
 tags: [pnj, livre-4, adversaire, triade-ecarlate, kovlar]
 source: "Livre 4, p. 25-31 (PDF)"
 statut: en cours

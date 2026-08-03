@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Teyam Ishtori", "demi-liche de la Pyramide rouge"]
+phonetique: "té-yam ich-to-ri"
+api: "/te.jam iʃ.tɔ.ʁi/"
 tags: [creature, livre-5, mort-vivant]
 source: "Livre 5, p. 62-63 (PDF) ; Bestiaire p. 239"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["dalos"]
+phonetique: "da-loss"
+api: "/da.lɔs/"
 tags: [creature, livre-4, fee, feu, terre, saggorak]
 source: "Livre 4, p. 76 (PDF)"
 statut: complet

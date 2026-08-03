@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Huena Ilvos"]
+phonetique: "u-é-na il-vos"
+api: "/y.e.na il.vɔs/"
 tags: [pnj, livre-5, katapesh, guilde, halfeline]
 source: "Livre 5, p. 38, 47-48 (PDF)"
 statut: ébauche

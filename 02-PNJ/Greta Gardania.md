@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Présidente Gardania"]
+phonetique: "gré-ta gar-da-nia"
+api: "/ɡʁe.ta ɡaʁ.da.nja/"
 tags: [pnj, livre-1, allie]
 source: "Livre 1, p. 10-13 (PDF)"
 statut: complet

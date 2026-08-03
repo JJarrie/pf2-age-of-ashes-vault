@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Natri Dolgindir", "Haute-Médecin"]
+phonetique: "na-tri dol-jin-dir"
+api: "/na.tʁi dɔl.ʒɛ̃.diʁ/"
 tags: [pnj, livre-4, kovlar, naine]
 source: "Livre 4, p. 18-21 (PDF)"
 statut: ébauche

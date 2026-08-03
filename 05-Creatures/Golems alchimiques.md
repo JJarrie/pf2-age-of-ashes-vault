@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["golems alchimiques", "golem alchimique", "alchemical golem"]
+phonetique: "go-lèms al-chi-mik"
+api: "/ɡɔ.lɛm al.ʃi.mik/"
 tags: [creature, livre-3, golem, construct]
 source: "Livre 3, p. 41 (PDF) ; bloc de stats : Bestiaire Pathfinder p. 194"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Plaines septentrionales"]
+phonetique: "plèn sèp-tan-tri-o-nale"
+api: "/plɛn sɛp.tɑ̃.tʁi.ɔ.nal/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 61 (PDF)"
 statut: ébauche

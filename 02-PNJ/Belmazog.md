@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Belmazog", "la bourbiérine demi-dragon"]
+phonetique: "bèl-ma-zog"
+api: "/bɛl.ma.zɔɡ/"
 tags: [pnj, livre-2, adversaire, griffes-de-braise, boss]
 source: "Livre 2, p. 7-8, 27-28, 54, 62-64 (PDF) ; bloc de stats p. 76"
 statut: complet
@@ -14,7 +16,7 @@ faction: "[[Griffes de braise]]"
 > **Bourbiérine demi-dragon**, fondatrice et cheffe suprême des **[[Griffes de braise]]**, **boss final du Livre 2**. Fanatique de **[[Dahak]]** de longue date, elle a passé sa vie à comploter pour **libérer la manifestation** du dieu dragon.
 
 ## Description (MJ)
-- Cheffe charismatique et impitoyable ; commandante du **[[Malarunk]]** du Livre 1 (à qui elle parlait par *message onirique*).
+- Cheffe charismatique et impitoyable ; commandante de **[[Malarunk]]** du Livre 1 (à qui elle parlait par *message onirique*).
 - Longtemps trop faible en magie pour ses rituels — jusqu'à ce que la **[[Triade écarlate]]** lui envoie de puissants magiciens.
 
 ## Le rituel — nul-acrumi vazghul (MJ) *(L2 p. 27-28)*

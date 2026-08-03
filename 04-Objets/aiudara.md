@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["aiudara", "aiudaras", "portail elfique", "portails elfiques"]
+phonetique: "aï-ou-da-ra"
+api: "/aj.u.da.ʁa/"
 tags: [objet, fil-rouge, portail, elfique]
 source: "Livre 1, p. 6, 62, 73 (PDF)"
 statut: complet

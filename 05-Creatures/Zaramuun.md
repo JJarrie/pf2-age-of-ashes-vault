@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: []
+phonetique: "za-ra-moun"
+api: "/za.ʁa.mun/"
 tags: [creature, livre-5]
 source: "Livre 5, p. 6-11 (PDF) ; Bestiaire p. 339"
 statut: complet

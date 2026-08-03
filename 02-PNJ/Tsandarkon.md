@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "tsan-dar-kon"
+api: "/tsɑ̃.daʁ.kɔ̃/"
 tags: [pnj, livre-5, allie, sorcewyrd]
 source: "Livre 5, p. 61-62 (PDF)"
 statut: complet

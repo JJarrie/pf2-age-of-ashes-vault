@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Racharak", "rejeton de Dahak", "charau-ka dragon"]
+phonetique: "ra-cha-rak"
+api: "/ʁa.ʃa.ʁak/"
 tags: [creature, livre-2, charau-ka, dragon, nommee]
 source: "Livre 2, p. 33-34 (PDF)"
 statut: complet

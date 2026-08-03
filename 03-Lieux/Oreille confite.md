@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["l'Oreille confite"]
+phonetique: "o-rèye kon-fitte"
+api: "/ɔ.ʁɛj kɔ̃.fit/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 45 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Harriet", "la lionne"]
+phonetique: "a-ri-ette"
+api: "/a.ʁjɛt/"
 tags: [creature, livre-2, animal, nommee]
 source: "Livre 2, p. 17-20 (PDF) ; Bestiaire Pathfinder p. 164"
 statut: complet

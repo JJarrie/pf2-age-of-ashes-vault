@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Morvithis"]
+phonetique: "mor-vi-tiss"
+api: "/mɔʁ.vi.tis/"
 tags: [pnj, livre-5, katapesh, sorcewyrd]
 source: "Livre 5, p. 67-72, 91 (PDF)"
 statut: ébauche

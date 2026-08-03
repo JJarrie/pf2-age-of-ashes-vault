@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: []
+phonetique: "a-si-stan din-gno-vim"
+api: "/a.si.stɑ̃ dɛ̃ɡ.no.vim/"
 tags: [creature, livre-6, humain, mutant]
 source: "Livre 6, p. 39 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["tribu des Impétueux-bafouilleurs", "gobelins de la colline"]
+phonetique: "im-pé-tu-eu-ba-fou-yeur"
+api: "/ɛ̃.pe.tɥø.ba.fu.jœʁ/"
 tags: [faction, livre-1, gobelins]
 source: "Livre 1, p. 9-10 (PDF)"
 statut: complet

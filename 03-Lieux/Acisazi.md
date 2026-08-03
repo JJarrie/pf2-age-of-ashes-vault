@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "a-si-za-zi"
+api: "/a.si.sa.zi/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 60 (PDF)"
 statut: ébauche

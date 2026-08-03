@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["orbe des dragons d'or", "Orb of Golden Dragons"]
+phonetique: "orbe dé dra-gon dor"
+api: "/ɔʁb de dʁa.ɡɔ̃ dɔʁ/"
 tags: [objet, fil-rouge, artefact]
 source: "Livre 1, p. 71-74 ; Livres 2-6 (fil rouge) (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Cité du commerce", "Katapesh (cité)"]
+phonetique: "ka-ta-pèche"
+api: "/ka.ta.pɛʃ/"
 tags: [lieu, livre-5, ville]
 source: "Livre 5, p. 4-8, 18+ (PDF)"
 statut: complet

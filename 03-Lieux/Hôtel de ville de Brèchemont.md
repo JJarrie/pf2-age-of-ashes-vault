@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["salle du conseil de Brèchemont", "hôtel de ville"]
+phonetique: "o-tèl de ville de brèche-mon"
+api: "/o.tɛl də vil də bʁɛʃ.mɔ̃/"
 tags: [lieu, livre-1, batiment]
 source: "Livre 1, p. 10-13 (PDF)"
 statut: complet

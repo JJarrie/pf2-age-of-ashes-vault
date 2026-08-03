@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Exavisu"]
+phonetique: "èk-sa-vi-zu kèrn-da-lion"
+api: "/ɛk.sa.vi.zy kɛʁn.da.ljɔ̃/"
 tags: [pnj, livre-5, allie, victime]
 source: "Livre 5, p. 21-30, 61 (PDF)"
 statut: complet

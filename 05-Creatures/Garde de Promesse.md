@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["gardes de Promesse", "gardes de la citadelle"]
+phonetique: "gar-de de pro-mèsse"
+api: "/ɡaʁd də pʁɔ.mɛs/"
 tags: [creature, livre-6]
 source: "Livre 6, p. 30-31 (PDF)"
 statut: complet

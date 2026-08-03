@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["Éclipse", "la lamétoile Éclipse"]
+phonetique: "é-clipse"
+api: "/e.klips/"
 tags: [objet, livre-2, clef, portail, fil-rouge]
 source: "Livre 2, p. 16 (PDF)"
 statut: complet

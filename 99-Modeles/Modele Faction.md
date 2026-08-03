@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: []
+phonetique: ""
+api: ""
 tags: [faction]
 source: "Livre X, p. Y"
 statut: ébauche

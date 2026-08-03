@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "in-por-ta-sion du kré-pus-kule"
+api: "/ɛ̃.pɔʁ.ta.sjɔ̃ dy kʁe.pys.kyl/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 31-33, 64 (PDF)"
 statut: complet

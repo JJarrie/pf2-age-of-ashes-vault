@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Corbeaux d'argent", "Silver Ravens"]
+phonetique: "kor-bo dar-jan"
+api: "/kɔʁ.bo daʁ.ʒɑ̃/"
 tags: [faction, livre-3, kintargo, revolution, hells-rebels]
 source: "Livre 3, p. 58-59 (PDF)"
 statut: complet

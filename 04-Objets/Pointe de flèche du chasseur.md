@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["pointe de flèche du chasseur", "clef du portail du Chasseur"]
+phonetique: "pouin-te de flèche du cha-seur"
+api: "/pwɛ̃t də flɛʃ dy ʃa.sœʁ/"
 tags: [objet, livre-1, clef, portail, fil-rouge]
 source: "Livre 1, p. 60-62 (PDF) ; détails p. 77"
 statut: complet

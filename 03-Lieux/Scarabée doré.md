@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "ska-ra-bé do-ré"
+api: "/ska.ʁa.be dɔ.ʁe/"
 tags: [lieu, livre-5, katapesh]
 source: "Livre 5, p. 40 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Parjil Longuetresse", "Parjil"]
+phonetique: "par-jil lon-gue-tress"
+api: "/paʁ.ʒil lɔ̃ɡ.tʁɛs/"
 tags: [pnj, livre-4, allie, naine]
 source: "Livre 4, p. 16-17 (PDF)"
 statut: complet

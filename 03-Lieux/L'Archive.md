@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["l'Archive"]
+phonetique: "lar-chive"
+api: "/laʁ.ʃiv/"
 tags: [lieu, livre-4, kovlar, commerce]
 source: "Livre 4, p. 69 (PDF)"
 statut: complet

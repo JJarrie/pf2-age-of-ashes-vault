@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["conseil de l'Illumination", "Illumination Council"]
+phonetique: "kon-sèy de li-lu-mi-na-syon"
+api: "/kɔ̃.sɛj də li.ly.mi.na.sjɔ̃/"
 tags: [faction, livre-6, herméa]
 source: "Livre 6, p. 20, 66-68 (PDF) ; mentions chap. 1-3"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["rat géant", "rats géants"]
+phonetique: "ra jé-an"
+api: "/ʁa ʒe.ɑ̃/"
 tags: [creature, livre-1, animal]
 source: "Livre 1, p. 27 (PDF) ; Bestiaire Pathfinder p. 295"
 statut: complet

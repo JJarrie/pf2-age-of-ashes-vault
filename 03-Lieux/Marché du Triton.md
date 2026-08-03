@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "mar-ché du tri-ton"
+api: "/maʁ.ʃe dy tʁi.tɔ̃/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 64 (PDF)"
 statut: ébauche

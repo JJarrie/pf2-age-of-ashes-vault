@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Otto Khauf et Clavin la Matraque", "Otto Khauf", "Clavin la Matraque"]
+phonetique: "o-to kaouf é kla-vin la ma-trak"
+api: "/ɔ.to kawf e kla.vɛ̃ la ma.tʁak/"
 tags: [pnj, livre-3, adversaire, groupe, triade-ecarlate, kintargo]
 source: "Livre 3, p. 42-43 (PDF)"
 statut: ébauche

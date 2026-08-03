@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "do-mène bèt-cham-tal"
+api: "/dɔ.mɛn bɛt.ʃam.tal/"
 tags: [lieu, livre-5, katapesh]
 source: "Livre 5, p. 23-26 (PDF)"
 statut: complet

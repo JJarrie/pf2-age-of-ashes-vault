@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Laslunn", "l'esclavagiste gnolle"]
+phonetique: "las-lun"
+api: "/las.lyn/"
 tags: [pnj, livre-3, adversaire, triade-ecarlate, boss]
 source: "Livre 3, p. 6-7, 56-58 (PDF) ; bloc de stats p. 86-89"
 statut: complet

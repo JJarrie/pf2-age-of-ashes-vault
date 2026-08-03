@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["golem d'adamantium"]
+phonetique: "go-lèm da-da-man-ti-omm"
+api: "/ɡɔ.lɛm da.da.mɑ̃.tjɔm/"
 tags: [creature, livre-5, gardien, construct]
 source: "Livre 5, p. 61-62 (PDF) ; bloc de stats Bestiaire Pathfinder p. 198"
 statut: complet

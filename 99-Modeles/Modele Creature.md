@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: []
+phonetique: ""
+api: ""
 tags: [creature]
 source: "Livre X, p. Y"
 statut: ébauche

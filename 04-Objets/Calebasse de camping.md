@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["calebasse de camping"]
+phonetique: "ca-le-basse de kan-ping"
+api: "/kal.bas də kɑ̃.piŋ/"
 tags: [objet, livre-3, extradimensionnel, campanule, recompense]
 source: "Livre 3, p. 71 (PDF)"
 statut: complet

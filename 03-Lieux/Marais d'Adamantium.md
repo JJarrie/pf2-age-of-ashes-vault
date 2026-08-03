@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["marais d'Adamantium", "bourbier d'Adamantium"]
+phonetique: "ma-rè da-da-man-tyome"
+api: "/ma.ʁɛ da.da.mɑ̃.tjɔm/"
 tags: [lieu, livre-6, finale]
 source: "Livre 6, p. 63-65 (PDF)"
 statut: complet

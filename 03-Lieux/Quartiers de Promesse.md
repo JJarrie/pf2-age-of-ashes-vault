@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "kar-tié de pro-mès"
+api: "/kaʁ.tje də pʁɔ.mɛs/"
 tags: [lieu, livre-6, gazetier]
 source: "Livre 6, p. 69-70 (PDF)"
 statut: complet

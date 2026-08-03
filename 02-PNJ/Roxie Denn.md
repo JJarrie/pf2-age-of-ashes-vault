@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Roxie Denn", "Roxie"]
+phonetique: "rok-si dèn"
+api: "/ʁɔk.si dɛn/"
 tags: [pnj, livre-1, neutre, brechemont]
 source: "Livre 1, p. 46-48 (PDF)"
 statut: complet

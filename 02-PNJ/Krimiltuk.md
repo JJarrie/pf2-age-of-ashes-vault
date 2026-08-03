@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Krimiltuk"]
+phonetique: "kri-mil-tuk"
+api: "/kʁi.mil.tyk/"
 tags: [pnj, livre-5, katapesh, sorcewyrd]
 source: "Livre 5, p. 67-72 (PDF)"
 statut: ébauche

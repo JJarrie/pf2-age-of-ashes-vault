@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["le Colisée"]
+phonetique: "gran ko-li-zé"
+api: "/ɡʁɑ̃ kɔ.li.ze/"
 tags: [lieu, livre-5, katapesh]
 source: "Livre 5, p. 32-33 (PDF)"
 statut: complet

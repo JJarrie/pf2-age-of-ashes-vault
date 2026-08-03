@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Barushak Ik-Varashma", "l'invocateur"]
+phonetique: "ba-rou-chak ik-va-rach-ma"
+api: "/ba.ʁu.ʃak ik.va.ʁaʃ.ma/"
 tags: [pnj, livre-3, adversaire, triade-ecarlate]
 source: "Livre 3, p. 42-46 (PDF)"
 statut: complet

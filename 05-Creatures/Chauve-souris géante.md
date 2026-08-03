@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["chauve-souris géante"]
+phonetique: "chauve-sou-ri gé-ante"
+api: "/ʃov.su.ʁi ʒe.ɑ̃t/"
 tags: [creature, livre-1, animal]
 source: "Livre 1, p. 27-28 (PDF) ; Bestiaire Pathfinder p. 314"
 statut: complet

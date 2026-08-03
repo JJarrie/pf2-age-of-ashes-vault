@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "jé-ti-ri-anne"
+api: "/ʒe.ti.ʁi.an/"
 tags: [lieu, livre-2]
 source: "Livre 2, p. 89 (PDF)"
 statut: ébauche

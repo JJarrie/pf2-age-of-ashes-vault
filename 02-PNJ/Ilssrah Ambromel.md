@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Ilssrah Ambromel"]
+phonetique: "il-sra am-bro-mèl"
+api: "/il.sʁa ɑ̃.bʁɔ.mɛl/"
 tags: [pnj, livre-4, adversaire, triade-ecarlate, boss]
 source: "Livre 4, p. 7-8, 54-56 (PDF) ; bloc de stats p. 90"
 statut: complet

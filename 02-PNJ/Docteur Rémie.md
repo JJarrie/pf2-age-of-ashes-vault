@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Rémie"]
+phonetique: "dok-teur ré-mie"
+api: "/dɔk.tœʁ ʁe.mi/"
 tags: [pnj, livre-5, neutre, katapesh]
 source: "Livre 5, p. 44-46 (PDF)"
 statut: complet

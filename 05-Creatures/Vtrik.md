@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["le phénix de la forge"]
+phonetique: "vé-trik"
+api: "/ve.tʁik/"
 tags: [creature, livre-5, allie-potentiel]
 source: "Livre 5, p. 61-62 (PDF) ; Bestiaire p. 278"
 statut: complet

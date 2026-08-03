@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Mialari Docur", "dame Docur"]
+phonetique: "mi-a-la-ri do-cur"
+api: "/mi.a.la.ʁi dɔ.kyʁ/"
 tags: [pnj, livre-3, allie, elfe, lacunafex]
 source: "Livre 3, p. 40-41 (PDF) ; bloc de stats p. 90"
 statut: complet

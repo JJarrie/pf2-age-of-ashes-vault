@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Colonne draconique indigo", "A9"]
+phonetique: "ko-lon in-di-go"
+api: "/kɔ.lɔn.ɛ̃.di.ɡo/"
 tags: [lieu, livre-2, colonne-draconique, hex-crawl]
 source: "Livre 2, p. 37 (PDF)"
 statut: ébauche

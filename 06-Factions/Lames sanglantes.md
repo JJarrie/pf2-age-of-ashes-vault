@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Lames sanglantes", "les Lames sanglantes"]
+phonetique: "lam san-glant"
+api: "/lam sɑ̃.ɡlɑ̃t/"
 tags: [faction, livre-1, mercenaires]
 source: "Livre 1, p. 48-53 (PDF)"
 statut: complet

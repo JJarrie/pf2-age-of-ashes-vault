@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "alt-chal ga"
+api: "/alt.ʃal ɡa/"
 tags: [pnj, livre-5, adversaire, katapesh, marché-aux-esclaves]
 source: "Livre 5, p. 24-25 (PDF)"
 statut: ébauche

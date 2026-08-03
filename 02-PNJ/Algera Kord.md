@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Chanceuse Algera Kord", "la Chanceuse Kord"]
+phonetique: "al-gué-ra kord"
+api: "/al.ɡe.ʁa kɔʁd/"
 tags: [pnj, livre-4, quete, kovlar]
 source: "Livre 4, p. 19, 25-27 (PDF)"
 statut: en cours

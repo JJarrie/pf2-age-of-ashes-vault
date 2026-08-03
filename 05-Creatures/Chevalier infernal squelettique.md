@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Chevalier infernal squelettique"]
+phonetique: "che-va-lié in-fer-nal ske-lé-tique"
+api: "/ʃə.va.lje ɛ̃.fɛʁ.nal skə.le.tik/"
 tags: [creature, livre-1, mort-vivant, unique]
 source: "Livre 1, p. 42-43 (PDF)"
 statut: complet

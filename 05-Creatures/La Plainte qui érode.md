@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["wendigo des sables", "Plainte qui érode"]
+phonetique: "la plint ki é-rod"
+api: "/la plɛ̃t ki e.ʁɔd/"
 tags: [creature, livre-5, boss-mineur]
 source: "Livre 5, p. 16-17 (PDF) ; Bestiaire p. 335"
 statut: complet

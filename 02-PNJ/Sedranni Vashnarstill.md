@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Sedranni Vashnarstill"]
+phonetique: "se-dra-ni vach-nar-still"
+api: "/sə.dʁa.ni vaʃ.naʁ.stil/"
 tags: [pnj, livre-3, allie-contraint, kintargo]
 source: "Livre 3, p. 31-33 (PDF)"
 statut: complet

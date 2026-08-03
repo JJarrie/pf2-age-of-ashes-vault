@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["brouillecervelle"]
+phonetique: "brou-ye-cer-velle"
+api: "/bʁuj.sɛʁ.vɛl/"
 tags: [objet, livre-3, poison, triade-ecarlate]
 source: "Livre 3, p. 71 (PDF)"
 statut: complet

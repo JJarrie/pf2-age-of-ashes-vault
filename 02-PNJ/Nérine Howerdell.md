@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Nérine Howerdell"]
+phonetique: "né-rine ho-wer-dèll"
+api: "/ne.ʁin o.wɛʁ.dɛl/"
 tags: [pnj, livre-1, neutre, brechemont]
 source: "Livre 1, p. 67 (PDF)"
 statut: ébauche

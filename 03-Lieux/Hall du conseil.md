@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "ol du kon-sèye"
+api: "/ɔl dy kɔ̃.sɛj/"
 tags: [lieu, livre-5, katapesh]
 source: "Livre 5, p. 47-48 (PDF)"
 statut: complet

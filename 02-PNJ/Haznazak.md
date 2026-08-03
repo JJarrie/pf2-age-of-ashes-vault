@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Haznazak"]
+phonetique: "az-na-zak"
+api: "/az.na.zak/"
 tags: [pnj, livre-3, negociable, diable, guenaude]
 source: "Livre 3, p. 13-14 (PDF)"
 statut: complet

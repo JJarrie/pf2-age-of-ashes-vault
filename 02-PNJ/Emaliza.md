@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Emaliza Zandivar", "Emaliza d'Herméa", "sœur d'Uri"]
+phonetique: "é-ma-li-za"
+api: "/e.ma.li.za/"
 tags: [pnj, livre-5, livre-6, antagoniste, boss]
 source: "Livre 5, p. 92 ; Livre 6, p. 24-27, 63, 86 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Hall des géants voraces"]
+phonetique: "ol dé jé-an vo-rasse"
+api: "/ɔl de ʒe.ɑ̃ vɔ.ʁas/"
 tags: [lieu, livre-4, donjon, gugs]
 source: "Livre 4, p. 13-16 (PDF)"
 statut: complet

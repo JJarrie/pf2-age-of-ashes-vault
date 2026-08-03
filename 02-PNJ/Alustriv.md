@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Alustriv"]
+phonetique: "a-lu-striv"
+api: "/a.ly.stʁiv/"
 tags: [pnj, livre-6, allie, dragon, hermea]
 source: "Livre 6, p. 67 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["temple de Kétéphys"]
+phonetique: "tan-ple de ké-té-fiss"
+api: "/tɑ̃pl də ke.te.fis/"
 tags: [lieu, livre-2, temple, ekujae]
 source: "Livre 2, p. 12-14 (PDF)"
 statut: complet

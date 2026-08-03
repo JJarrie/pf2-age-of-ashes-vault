@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["or contaminé", "or empoisonné", "or à l'arsenic"]
+phonetique: "or con-ta-mi-né"
+api: "/ɔʁ kɔ̃.ta.mi.ne/"
 tags: [objet, livre-2, poison, intrigue]
 source: "Livre 2, p. 13-15 (PDF)"
 statut: complet

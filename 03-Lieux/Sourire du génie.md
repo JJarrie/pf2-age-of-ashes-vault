@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "sou-rir du jé-ni"
+api: "/su.ʁiʁ dy ʒe.ni/"
 tags: [lieu, livre-3, cap-cypres, site]
 source: "Livre 3, p. 17-19 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Centre administratif et civique du Corbel"]
+phonetique: "tan-ple du peu-ple"
+api: "/tɑ̃pl dy pœpl/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 63-64 (PDF)"
 statut: complet

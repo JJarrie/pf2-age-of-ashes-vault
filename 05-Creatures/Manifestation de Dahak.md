@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["la manifestation de Dahak", "avatar de Dahak"]
+phonetique: "ma-ni-fès-ta-sion de da-ak"
+api: "/ma.ni.fɛs.ta.sjɔ̃ də da.ak/"
 tags: [creature, livre-6, boss-final, dahak]
 source: "Livre 6, p. 63-65, 90 (PDF) ; Bestiaire p. 110 (variante)"
 statut: complet

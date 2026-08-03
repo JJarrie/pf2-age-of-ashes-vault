@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Colonne draconique verte", "A8"]
+phonetique: "ko-lo-ne vèrte"
+api: "/kɔ.lɔn vɛʁt/"
 tags: [lieu, livre-2, colonne-draconique, hex-crawl]
 source: "Livre 2, p. 37 (PDF)"
 statut: ébauche

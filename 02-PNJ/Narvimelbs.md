@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Haut roi Narvimelbs", "faux roi"]
+phonetique: "nar-vi-melbs"
+api: "/naʁ.vi.mɛlbs/"
 tags: [pnj, livre-5, neutre]
 source: "Livre 5, p. 13-14 (PDF)"
 statut: complet

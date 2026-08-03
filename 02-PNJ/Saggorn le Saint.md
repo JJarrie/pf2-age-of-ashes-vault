@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Saggorn le Saint", "Saggorn"]
+phonetique: "sa-gorn le sin"
+api: "/sa.ɡɔʁn lə sɛ̃/"
 tags: [pnj, livre-4, saggorak, historique, figure-legendaire]
 source: "Livre 4, p. 3, 48, 63-64, 70 (PDF)"
 statut: ébauche

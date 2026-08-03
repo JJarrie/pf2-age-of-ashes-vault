@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["écho de Candlaron"]
+phonetique: "é-cho de kan-dla-ron"
+api: "/e.ko də kɑ̃.dla.ʁɔ̃/"
 tags: [creature, livre-6, fantôme]
 source: "Livre 6, p. 55-56 (PDF) ; Bestiaire p. 159"
 statut: complet

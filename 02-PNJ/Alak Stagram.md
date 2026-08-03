@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["l'écuyer Alak Stagram", "Alak"]
+phonetique: "a-lak sta-gram"
+api: "/a.lak sta.ɡʁam/"
 tags: [pnj, livre-1, allie, chevalier-infernal]
 source: "Livre 1, p. 21-23, 26-27, 35-45 (PDF)"
 statut: complet

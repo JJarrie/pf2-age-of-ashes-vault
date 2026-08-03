@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Ytrim"]
+phonetique: "i-trim a-zass"
+api: "/i.tʁim a.zas/"
 tags: [pnj, livre-5, consortium-aspis]
 source: "Livre 5, p. 21, 25, 48-49 (PDF)"
 statut: complet

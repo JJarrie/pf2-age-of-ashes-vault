@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: []
+phonetique: "ba-lor"
+api: "/ba.lɔʁ/"
 tags: [creature, livre-6, demon]
 source: "Livre 6, p. 12 (PDF) ; Bestiaire Pathfinder p. 75"
 statut: ébauche

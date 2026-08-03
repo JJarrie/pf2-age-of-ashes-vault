@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Ifiok"]
+phonetique: "i-fi-ok"
+api: "/i.fjɔk/"
 tags: [pnj, livre-2, allie, demi-orc]
 source: "Livre 2, p. 41-42 (PDF)"
 statut: complet

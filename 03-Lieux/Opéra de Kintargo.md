@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "o-pé-ra de kin-tar-go"
+api: "/ɔ.pe.ʁa də kɛ̃.taʁ.ɡo/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 64 (PDF)"
 statut: complet

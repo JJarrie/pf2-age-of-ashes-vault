@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Helba cheffe des Impétueux-bafouilleurs"]
+phonetique: "èl-ba"
+api: "/ɛl.ba/"
 tags: [pnj, livre-1, allie, gobelin]
 source: "Livre 1, p. 24 et 28-31 (PDF)"
 statut: complet

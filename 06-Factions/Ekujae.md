@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Ekujae", "Ekujaes", "clan du Léopard", "elfes ekujaes"]
+phonetique: "é-ku-jé"
+api: "/e.ky.ʒe/"
 tags: [faction, livre-2, elfes, allie]
 source: "Livre 2, p. 6-7, 14-27, 66+ (PDF)"
 statut: complet

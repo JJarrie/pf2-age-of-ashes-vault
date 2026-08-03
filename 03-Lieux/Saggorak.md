@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Saggorak", "la cité hantée"]
+phonetique: "sa-go-rak"
+api: "/sa.ɡɔ.ʁak/"
 tags: [lieu, livre-4, ville, ruines, morts-vivants]
 source: "Livre 4, p. 6-7, 36-59 (PDF)"
 statut: complet

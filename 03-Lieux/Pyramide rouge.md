@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["La Pyramide rouge"]
+phonetique: "pi-ra-mid rouj"
+api: "/pi.ʁa.mid ʁuʒ/"
 tags: [lieu, livre-5, donjon]
 source: "Livre 5, p. 52-65 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "gre-nié nor"
+api: "/ɡʁə.nje nɔʁ/"
 tags: [lieu, livre-5]
 source: "Livre 5, p. 12 (PDF)"
 statut: complet

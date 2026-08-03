@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["mercenaire des Lames sanglantes", "demi-orc rôdeur"]
+phonetique: "mèr-se-naire dé lam san-glant"
+api: "/mɛʁ.sə.nɛʁ de lam sɑ̃.ɡlɑ̃t/"
 tags: [creature, livre-1, mercenaire]
 source: "Livre 1, p. 51 (PDF)"
 statut: complet

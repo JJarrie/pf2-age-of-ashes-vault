@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Falrok"]
+phonetique: "fal-rok"
+api: "/fal.ʁɔk/"
 tags: [pnj, livre-4, saggorak, mort-vivant, blême, adversaire]
 source: "Livre 4, p. 37, 44-49 (PDF)"
 statut: ébauche

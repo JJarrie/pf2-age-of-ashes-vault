@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "le park de meng-ka-ré"
+api: "/lə paʁk də mɛ̃ɡ.ka.ʁe/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 71 (PDF)"
 statut: complet

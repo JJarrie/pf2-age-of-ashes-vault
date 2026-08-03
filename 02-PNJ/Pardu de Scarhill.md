@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Pardu de Scarhill"]
+phonetique: "par-du de skar-ill"
+api: "/paʁ.dy də skaʁ.il/"
 tags: [pnj, livre-5, katapesh, guilde]
 source: "Livre 5, p. 38, 47-48 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Jerrina Stapwell", "Jerrina"]
+phonetique: "jè-ri-na stap-wèl"
+api: "/ʒe.ʁi.na stap.wɛl/"
 tags: [pnj, livre-3, quete, kintargo]
 source: "Livre 3, p. 44-45 (PDF)"
 statut: ébauche

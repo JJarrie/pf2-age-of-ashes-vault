@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "a-ché é me-nu"
+api: "/a.ʃe e mə.ny/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 68 (PDF)"
 statut: complet

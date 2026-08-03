@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "ès-tèl-dring"
+api: "/ɛs.tɛl.dʁiŋ/"
 tags: [pnj, livre-4, neutre, kolyarut, aeon, kovlar]
 source: "Livre 4, p. 26 (PDF)"
 statut: ébauche

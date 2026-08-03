@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "krik lu-gubre"
+api: "/kʁik ly.ɡybʁ/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 60 (PDF)"
 statut: ébauche

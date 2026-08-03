@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Ulkin Marteauvif", "Ulkin"]
+phonetique: "oul-kin mar-to-vif"
+api: "/ul.kɛ̃ maʁ.to.vif/"
 tags: [pnj, livre-3, adversaire, triade-ecarlate, cap-cypres]
 source: "Livre 3, p. 15-16 (PDF)"
 statut: complet

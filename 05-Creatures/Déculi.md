@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["déculi", "déculis"]
+phonetique: "dé-cu-li"
+api: "/de.ky.li/"
 tags: [creature, livre-4, bete, ombreterre]
 source: "Livre 4, p. 77-78 (PDF)"
 statut: complet

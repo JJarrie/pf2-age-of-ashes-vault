@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["cristal carnivore", "cristaux carnivores", "cristal buveur de vie"]
+phonetique: "cri-stal car-ni-vore"
+api: "/kʁi.stal kaʁ.ni.vɔʁ/"
 tags: [creature, livre-4, vase, ombreterre]
 source: "Livre 4, p. 12 (PDF) ; bloc de stats p. 78"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Brynne Taithe"]
+phonetique: "brine tè-te"
+api: "/bʁin tɛt/"
 tags: [pnj, livre-1, neutre, brechemont, religion]
 source: "Livre 1, p. 67 (PDF)"
 statut: complet

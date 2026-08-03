@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "ra-vin de ré-vou-za"
+api: "/ʁa.vɛ̃ də ʁe.vu.za/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 61 (PDF)"
 statut: ébauche

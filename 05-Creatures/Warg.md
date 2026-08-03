@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["warg", "chiots wargs"]
+phonetique: "wargue"
+api: "/waʁɡ/"
 tags: [creature, livre-1, canide]
 source: "Livre 1, p. 24, 26-27 (PDF) ; Bestiaire Pathfinder p. 333"
 statut: complet

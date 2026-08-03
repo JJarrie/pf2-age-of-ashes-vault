@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Xandel Rynearsohn"]
+phonetique: "zan-del ri-ni-ar-sonn"
+api: "/zɑ̃.dɛl ʁi.njaʁ.sɔn/"
 tags: [pnj, livre-1, neutre, brechemont]
 source: "Livre 1, p. 67 (PDF)"
 statut: ébauche

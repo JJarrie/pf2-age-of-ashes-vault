@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Rinnarv"]
+phonetique: "ri-narv bon-ti-mar"
+api: "/ʁi.naʁv bɔ̃.ti.maʁ/"
 tags: [pnj, livre-6, antagoniste, allie-potentiel]
 source: "Livre 6, p. 24, 26-27, 63 (PDF)"
 statut: complet

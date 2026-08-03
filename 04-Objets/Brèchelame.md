@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["breachblade"]
+phonetique: "brè-che-lame"
+api: "/bʁɛʃ.lam/"
 tags: [objet, livre-5, artefact, lore-appendice]
 source: "Livre 5, p. 71-72 (PDF), annexe « L'aiudara perdue »"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Ingnovim"]
+phonetique: "in-gno-vim tluss"
+api: "/ɛ̃.ɡnɔ.vim tlys/"
 tags: [pnj, livre-6, antagoniste]
 source: "Livre 6, p. 40-42 (PDF)"
 statut: complet

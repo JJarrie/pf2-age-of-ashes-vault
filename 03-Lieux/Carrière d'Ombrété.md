@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["carrière d'Ombrété", "carrière de granit d'Ombrété"]
+phonetique: "ka-riè-r dom-bré-té"
+api: "/ka.ʁjɛʁ d‿ɔ̃.bʁe.te/"
 tags: [lieu, livre-3, donjon, corbel]
 source: "Livre 3, p. 49-59 (PDF)"
 statut: complet

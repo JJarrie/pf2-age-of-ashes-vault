@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["ruine des âmes"]
+phonetique: "rui-ne dé-zâm"
+api: "/ʁɥin de zɑm/"
 tags: [creature, livre-4, mort-vivant, saggorak, danger]
 source: "Livre 4, p. 84-85 (PDF)"
 statut: complet

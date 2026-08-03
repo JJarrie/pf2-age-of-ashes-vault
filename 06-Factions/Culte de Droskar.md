@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["culte de Droskar", "fidèles de Droskar"]
+phonetique: "kult de dros-kar"
+api: "/kylt də dʁɔs.kaʁ/"
 tags: [faction, livre-4, culte, nains]
 source: "Livre 4, p. 31, 61-65 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Vikmanther et Zimora", "Vikmanther", "Zimora"]
+phonetique: "vik-man-ther é zi-mo-ra"
+api: "/vik.mɑ̃.tɛʁ e zi.mɔ.ʁa/"
 tags: [pnj, livre-3, adversaire, groupe, rakshasa, triade-ecarlate, kintargo]
 source: "Livre 3, p. 39-40 (PDF)"
 statut: complet

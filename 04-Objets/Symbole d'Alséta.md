@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["symbole religieux d'Alséta", "clef d'Alséta"]
+phonetique: "sin-bol dal-sé-ta"
+api: "/sɛ̃.bɔl dal.se.ta/"
 tags: [objet, livre-1, clef, intrigue]
 source: "Livre 1, p. 45 (PDF)"
 statut: complet

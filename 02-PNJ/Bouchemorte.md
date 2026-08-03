@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Bouchemorte"]
+phonetique: "bouche-morte"
+api: "/buʃ.mɔʁt/"
 tags: [pnj, livre-4, saggorak, mort-vivant, blême, quête]
 source: "Livre 4, p. 12-13 (PDF)"
 statut: ébauche

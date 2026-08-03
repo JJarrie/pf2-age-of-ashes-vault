@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["manifestation mineure de Dahak"]
+phonetique: "ma-ni-fès-ta-sion mi-neur de da-ak"
+api: "/ma.ni.fɛs.ta.sjɔ̃ mi.nœʁ də da.ak/"
 tags: [creature, livre-6, boss, dahak]
 source: "Livre 6, p. 15-16 (PDF) ; Bestiaire p. 110 (variante)"
 statut: complet

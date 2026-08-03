@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Hiruth"]
+phonetique: "i-ruth"
+api: "/i.ʁyt/"
 tags: [pnj, livre-2, mineur, defunt, lirgenie]
 source: "Livre 2, p. 22 et 78 (PDF)"
 statut: ébauche

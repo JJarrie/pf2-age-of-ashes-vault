@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Kintargo", "la Cité d'argent"]
+phonetique: "kin-tar-go"
+api: "/kɛ̃.taʁ.ɡo/"
 tags: [lieu, livre-3, ville, corbel]
 source: "Livre 3, p. 28-29, 64-65 (PDF)"
 statut: complet

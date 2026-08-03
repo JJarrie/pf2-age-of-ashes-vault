@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Jaggaki", "la liche géante"]
+phonetique: "ja-ga-ki"
+api: "/ʒa.ɡa.ki/"
 tags: [creature, livre-3, liche, geant, mort-vivant, nommee]
 source: "Livre 3, p. 52-54 (PDF)"
 statut: complet

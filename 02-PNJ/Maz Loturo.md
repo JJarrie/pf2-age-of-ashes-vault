@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Maz Loturo"]
+phonetique: "maz lo-tu-ro"
+api: "/maz lɔ.ty.ʁo/"
 tags: [pnj, livre-5, katapesh, guilde]
 source: "Livre 5, p. 38 (PDF)"
 statut: ébauche

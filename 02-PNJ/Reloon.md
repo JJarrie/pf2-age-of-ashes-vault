@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "reu-loune"
+api: "/ʁə.lun/"
 tags: [pnj, livre-5, adversaire, katapesh, marché-aux-esclaves]
 source: "Livre 5, p. 24-26 (PDF)"
 statut: complet

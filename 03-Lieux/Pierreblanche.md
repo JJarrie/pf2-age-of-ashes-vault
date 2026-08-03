@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Pierreblanche"]
+phonetique: "piè-re-blanche"
+api: "/pjɛʁ.blɑ̃ʃ/"
 tags: [lieu, livre-3, ville, corbel]
 source: "Livre 3, p. 48-49 (PDF)"
 statut: complet

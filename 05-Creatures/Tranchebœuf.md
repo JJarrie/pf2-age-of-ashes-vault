@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Tranchebœuf", "le kalavakus"]
+phonetique: "tran-che-beuf"
+api: "/tʁɑ̃ʃ.bœf/"
 tags: [creature, livre-3, demon, triade-ecarlate, nommee]
 source: "Livre 3, p. 18-20 (PDF) ; bloc de stats p. 76"
 statut: complet

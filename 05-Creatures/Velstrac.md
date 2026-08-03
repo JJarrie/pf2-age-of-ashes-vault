@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["velstrac", "velstracs", "velstrac évangéliste", "velstrac augure"]
+phonetique: "vel-strak"
+api: "/vɛl.stʁak/"
 tags: [creature, livre-3, extérieur, ombre]
 source: "Livre 3, p. 45 (PDF) ; bloc de stats p. 82-86"
 statut: complet

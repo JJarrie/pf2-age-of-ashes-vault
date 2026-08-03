@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Triade écarlate", "la Triade écarlate", "Scarlet Triad"]
+phonetique: "tri-ad é-kar-lat"
+api: "/tʁi.jad e.kaʁ.lat/"
 tags: [faction, fil-rouge, antagoniste-principal]
 source: "Livre 1, p. 7, 48-55, 73-77 ; Livre 2, p. 3, 44, 63 (PDF)"
 statut: complet

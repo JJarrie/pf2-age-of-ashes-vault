@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Pib", "Zarf", "les kobolds"]
+phonetique: "pib é zarf"
+api: "/pib e zaʁf/"
 tags: [pnj, livre-1, allie-potentiel, kobold]
 source: "Livre 1, p. 36-37 et 41 (PDF)"
 statut: complet

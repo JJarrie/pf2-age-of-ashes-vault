@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Tour Tanessen"]
+phonetique: "tour ta-nè-sèn"
+api: "/tuʁ ta.nɛ.sɛn/"
 tags: [lieu, livre-3, donjon, kintargo]
 source: "Livre 3, p. 42-47 (PDF)"
 statut: complet

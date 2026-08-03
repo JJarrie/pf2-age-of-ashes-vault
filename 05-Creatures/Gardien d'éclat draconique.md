@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["gardien d'éclat draconique"]
+phonetique: "gar-diin dé-cla dra-co-nique"
+api: "/ɡaʁ.djɛ̃ de.kla dʁa.kɔ.nik/"
 tags: [creature, livre-6]
 source: "Livre 6, p. 45, 81 (PDF)"
 statut: complet

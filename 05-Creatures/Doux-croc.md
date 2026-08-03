@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Doux-croc"]
+phonetique: "dou-kroc"
+api: "/du.kʁɔk/"
 tags: [creature, livre-2, animal, nommee]
 source: "Livre 2, p. 55-56 (PDF) ; Bestiaire Pathfinder p. 62"
 statut: complet

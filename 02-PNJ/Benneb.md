@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "bè-nèbe"
+api: "/bɛ.nɛb/"
 tags: [pnj, livre-5, victime]
 source: "Livre 5, p. 15, 24, 30 (PDF)"
 statut: complet

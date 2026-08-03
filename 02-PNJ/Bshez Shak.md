@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Bshez « Griffes de sable » Shak", "Griffes de sable"]
+phonetique: "b'chèze chak"
+api: "/bʃɛz ʃak/"
 tags: [pnj, livre-5, triade-ecarlate, antagoniste]
 source: "Livre 5, p. 32-35 (PDF)"
 statut: complet

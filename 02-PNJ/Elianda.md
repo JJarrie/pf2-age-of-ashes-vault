@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Elianda"]
+phonetique: "é-li-an-da"
+api: "/e.li.ɑ̃.da/"
 tags: [pnj, livre-3, allie, reseau-campanule, kintargo]
 source: "Livre 3, p. 39-40 (PDF)"
 statut: complet

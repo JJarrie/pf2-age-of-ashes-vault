@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Étendue du Mwangi", "jungle du Mwangi", "Mwangi Expanse"]
+phonetique: "é-tan-du du mwan-gui"
+api: "/e.tɑ̃.dy dy mwɑ̃.ɡi/"
 tags: [lieu, livre-2, region, jungle]
 source: "Livre 2, p. 6-7, 12 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "jo-ni-var"
+api: "/ʒɔ.ni.vaʁ/"
 tags: [pnj, livre-6, allie, ekujae]
 source: "Livre 6, p. 39-42 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "mè-zon de la vé-ri-té é de la klar-té"
+api: "/mɛ.zɔ̃ də la ve.ʁi.te e də la klaʁ.te/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 64 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "lé te-rin dan-trè-ne-man"
+api: "/le tɛ.ʁɛ̃ dɑ̃.tʁɛn.mɑ̃/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 71 (PDF)"
 statut: complet

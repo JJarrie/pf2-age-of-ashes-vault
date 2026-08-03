@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Fadelby Vusker", "le charron"]
+phonetique: "fa-del-bi vus-keur"
+api: "/fa.dɛl.bi vys.kœʁ/"
 tags: [pnj, livre-1, livre-3, brechemont]
 source: "Livre 1, p. 71 ; Livre 3, p. 8-11 (PDF)"
 statut: complet

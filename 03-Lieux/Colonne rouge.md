@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Colonne draconique rouge", "A16"]
+phonetique: "ko-lo-ne rouje"
+api: "/kɔ.lɔn ʁuʒ/"
 tags: [lieu, livre-2, colonne-draconique, hex-crawl]
 source: "Livre 2, p. 43 (PDF)"
 statut: ébauche

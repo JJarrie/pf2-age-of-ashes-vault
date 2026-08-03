@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["ciseau d'orientation"]
+phonetique: "si-zo do-ri-an-ta-sion"
+api: "/si.zo dɔ.ʁjɑ̃.ta.sjɔ̃/"
 tags: [objet, livre-4, clef, portail, fil-rouge]
 source: "Livre 4, p. 56 (PDF)"
 statut: complet

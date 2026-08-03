@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["forteresse du Chagrin"]
+phonetique: "for-te-rèsse du cha-grin"
+api: "/fɔʁ.tə.ʁɛs dy ʃa.ɡʁɛ̃/"
 tags: [lieu, livre-2, forteresse, donjon]
 source: "Livre 2, p. 54-63 (PDF)"
 statut: complet

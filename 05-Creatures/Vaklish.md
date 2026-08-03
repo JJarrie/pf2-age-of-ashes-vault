@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Vaklish", "le rakshasa"]
+phonetique: "vak-lich"
+api: "/vak.liʃ/"
 tags: [creature, livre-3, rakshasa, fielon, nommee]
 source: "Livre 3, p. 53-54 (PDF) ; Bestiaire Pathfinder p. 294"
 statut: complet

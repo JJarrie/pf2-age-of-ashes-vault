@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "é-tal de la nui"
+api: "/e.tal də la nɥi/"
 tags: [lieu, livre-5, katapesh]
 source: "Livre 5, p. 42-43 (PDF)"
 statut: complet

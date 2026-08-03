@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Consortium de l'Aspis", "Aspis"]
+phonetique: "kon-sor-syom de las-pis"
+api: "/kɔ̃.sɔʁ.sjɔm də las.pis/"
 tags: [faction, livre-2, esclavagistes, arriere-plan]
 source: "Livre 2, p. 15, 21 (PDF)"
 statut: complet

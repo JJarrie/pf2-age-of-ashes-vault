@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["rejet de la forge maudit", "rejet de la forge"]
+phonetique: "re-jè de la for-je mo-di"
+api: "/ʁə.ʒɛ də la fɔʁʒ mo.di/"
 tags: [creature, livre-4, mort-vivant, droskar]
 source: "Livre 4, p. 34-35 (PDF) ; bloc de stats p. 86"
 statut: complet

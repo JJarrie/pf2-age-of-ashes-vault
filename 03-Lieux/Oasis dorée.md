@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["l'Oasis dorée"]
+phonetique: "o-a-zisse do-ré"
+api: "/ɔ.a.zis dɔ.ʁe/"
 tags: [lieu, livre-5, katapesh]
 source: "Livre 5, p. 16, 46 (PDF)"
 statut: complet

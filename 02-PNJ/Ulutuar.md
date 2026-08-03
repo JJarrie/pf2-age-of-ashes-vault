@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "ou-lu-tu-ar"
+api: "/u.ly.tu.aʁ/"
 tags: [pnj, livre-5, neutre, sorcewyrd, kyonin]
 source: "Livre 5, p. 68-69 (PDF)"
 statut: ébauche

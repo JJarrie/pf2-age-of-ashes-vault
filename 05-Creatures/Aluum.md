@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["aluums", "exécuteur aluum", "aluum lié spirituellement"]
+phonetique: "a-lu-um"
+api: "/a.ly.œ̃/"
 tags: [creature, livre-5, construct, garde]
 source: "Livre 5, p. 38, 47, 67, 82-83 (PDF)"
 statut: complet

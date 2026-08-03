@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "gré-ko-pèk"
+api: "/ɡʁe.kɔ.pɛk/"
 tags: [pnj, livre-5, neutre, sorcewyrd, mwangi]
 source: "Livre 5, p. 68-69 (PDF)"
 statut: ébauche

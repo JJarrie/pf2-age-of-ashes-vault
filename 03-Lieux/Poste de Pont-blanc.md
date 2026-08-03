@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Pont-blanc"]
+phonetique: "poste de pon-blan"
+api: "/pɔst də pɔ̃.blɑ̃/"
 tags: [lieu, livre-2]
 source: "Livre 2, p. 15 (PDF)"
 statut: ébauche

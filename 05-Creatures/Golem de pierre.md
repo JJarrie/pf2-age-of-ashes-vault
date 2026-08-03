@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["golem de pierre", "stone golem"]
+phonetique: "go-lèm de pi-air"
+api: "/ɡɔ.lɛm də pjɛʁ/"
 tags: [creature, livre-3, golem, construct]
 source: "Livre 3, p. 31 (PDF) ; bloc de stats : Bestiaire Pathfinder p. 196"
 statut: complet

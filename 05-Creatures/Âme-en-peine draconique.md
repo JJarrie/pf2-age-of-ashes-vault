@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["ame-en-peine draconique", "vénérable âme-en-peine draconique"]
+phonetique: "â-me-an-pè-ne dra-ko-nik"
+api: "/ɑm ɑ̃ pɛn dʁa.kɔ.nik/"
 tags: [creature, livre-6, mort-vivant, dragon]
 source: "Livre 6, p. 62, 79-80 (PDF)"
 statut: complet

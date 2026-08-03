@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["matriarche lamie"]
+phonetique: "ich-ti"
+api: "/iʃ.ti/"
 tags: [creature, livre-5]
 source: "Livre 5, p. 48-49 (PDF) ; Bestiaire p. 232"
 statut: complet

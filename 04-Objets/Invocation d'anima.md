@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["invocation d'anima", "rituel d'anima"]
+phonetique: "in-vo-ca-sion da-ni-ma"
+api: "/ɛ̃.vɔ.ka.sjɔ̃ da.ni.ma/"
 tags: [objet, rituel, livre-6, fil-rouge]
 source: "Livre 6, p. 6-7, 51-52, 74 (PDF)"
 statut: complet

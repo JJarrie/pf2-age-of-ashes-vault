@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Edka"]
+phonetique: "èd-ka"
+api: "/ɛd.ka/"
 tags: [pnj, livre-2, quete, humain]
 source: "Livre 2, p. 32 (PDF)"
 statut: ébauche

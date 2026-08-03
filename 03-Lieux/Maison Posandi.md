@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "mè-zon po-zan-di"
+api: "/mɛ.zɔ̃ pɔ.zɑ̃.di/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 68 (PDF)"
 statut: complet

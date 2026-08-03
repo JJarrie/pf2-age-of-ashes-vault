@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["maîtres du Pacte", "Pact Wardens"]
+phonetique: "mètr du pakt"
+api: "/mɛtʁ dy pakt/"
 tags: [faction, livre-5, katapesh, gouvernement, sorcewyrd]
 source: "Livre 5, p. 67-72, 91 (PDF)"
 statut: complet

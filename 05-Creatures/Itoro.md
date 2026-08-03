@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Itoro", "le kishi"]
+phonetique: "i-to-ro"
+api: "/i.tɔ.ʁo/"
 tags: [creature, livre-2, kishi, nommee]
 source: "Livre 2, p. 36-37 (PDF) ; bloc de stats p. 88"
 statut: complet

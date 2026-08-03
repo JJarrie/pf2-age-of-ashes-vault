@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Cage d'armes"]
+phonetique: "la kaje darme"
+api: "/la kaʒ daʁm/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 64 (PDF)"
 statut: ébauche

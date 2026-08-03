@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Torbin Dooly"]
+phonetique: "tor-bin dou-li"
+api: "/tɔʁ.bɛ̃ du.li/"
 tags: [pnj, livre-5, katapesh, guilde]
 source: "Livre 5, p. 38, 47-48 (PDF)"
 statut: ébauche

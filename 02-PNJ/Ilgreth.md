@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "il-grèt"
+api: "/il.ɡʁɛt/"
 tags: [pnj, livre-6, historique, antagoniste]
 source: "Livre 6, p. 24, 57-58 ; Livre 1 (fil rouge) (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Candlaron", "Candlaron le Sculpteur"]
+phonetique: "kan-dla-ron le skul-teur"
+api: "/kɑ̃.dla.ʁɔ̃ lə skyl.tœʁ/"
 tags: [pnj, historique, elfe, aiudara]
 source: "Livre 1, p. 6 et 73 (PDF)"
 statut: complet

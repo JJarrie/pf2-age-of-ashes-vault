@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["tireur embusqué de la Triade écarlate", "tireuses embusquées de la Triade écarlate"]
+phonetique: "ti-reur an-bus-qué de la tri-a-de é-kar-la-te"
+api: "/ti.ʁœʁ ɑ̃.by.ske də la tʁi.jad e.kaʁ.lat/"
 tags: [creature, livre-3, triade-ecarlate, elfe]
 source: "Livre 3, p. 56-59 (PDF)"
 statut: complet

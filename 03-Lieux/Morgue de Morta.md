@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "morgue de mor-ta"
+api: "/mɔʁɡ də mɔʁ.ta/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 67-68 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["l'île des Deux Arbres", "Island of Two Trees"]
+phonetique: "lile dé deu-zarbre"
+api: "/lil de dø.zaʁbʁ/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 68 (PDF)"
 statut: complet

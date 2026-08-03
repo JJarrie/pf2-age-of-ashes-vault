@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["ombres majeures", "greater shadow"]
+phonetique: "om-br ma-jeur"
+api: "/ɔ̃bʁ ma.ʒœʁ/"
 tags: [creature, livre-3, morts-vivants, invocation]
 source: "Livre 3, p. 44-45, 54 (PDF) ; bloc de stats : Bestiaire Pathfinder p. 271"
 statut: complet

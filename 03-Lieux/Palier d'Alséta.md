@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["palier d'Alséta", "Alseta's Landing"]
+phonetique: "pa-lié dal-sé-ta"
+api: "/pa.lje dal.se.ta/"
 tags: [lieu, livre-6, demi-plan, finale]
 source: "Livre 6, p. 53-63 (PDF)"
 statut: complet

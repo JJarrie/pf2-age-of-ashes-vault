@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Izolith", "le molosse nessien"]
+phonetique: "i-zo-lit"
+api: "/i.zɔ.lit/"
 tags: [pnj, livre-2, allie-potentiel, fielon]
 source: "Livre 2, p. 59 (PDF)"
 statut: complet

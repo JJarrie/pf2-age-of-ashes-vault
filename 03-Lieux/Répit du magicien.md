@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["taverne du Répit du magicien"]
+phonetique: "ré-pi du ma-ji-siin"
+api: "/ʁe.pi dy ma.ʒi.sjɛ̃/"
 tags: [lieu, livre-1, taverne]
 source: "Livre 1, p. 8 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Cour des Régents", "les Régents", "les régents de Kovlar"]
+phonetique: "kour dé ré-jan"
+api: "/kuʁ de ʁe.ʒɑ̃/"
 tags: [faction, livre-4, nains, gouvernement]
 source: "Livre 4, p. 18-21 (PDF)"
 statut: complet

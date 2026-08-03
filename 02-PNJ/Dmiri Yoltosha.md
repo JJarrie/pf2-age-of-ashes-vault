@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Dmiri Yoltosha", "la commandante hobgobeline"]
+phonetique: "dmi-ri yol-to-cha"
+api: "/dmi.ʁi jɔl.tɔ.ʃa/"
 tags: [pnj, livre-1, adversaire, lames-sanglantes]
 source: "Livre 1, p. 50-53 (PDF)"
 statut: complet

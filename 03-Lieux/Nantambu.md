@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "nan-tam-bou"
+api: "/nɑ̃.tɑ̃.bu/"
 tags: [lieu, livre-2]
 source: "Livre 2, p. 66, 69 (PDF)"
 statut: ébauche

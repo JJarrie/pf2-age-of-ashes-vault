@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "red-kir o-koua"
+api: "/ʁɛd.kiʁ ɔ.kwa/"
 tags: [pnj, livre-5, quête, mendev]
 source: "Livre 5, p. 74 (PDF)"
 statut: ébauche

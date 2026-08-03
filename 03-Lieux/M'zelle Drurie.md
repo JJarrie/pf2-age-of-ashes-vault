@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Mzelle Drurie"]
+phonetique: "meu-zèl dru-ri"
+api: "/mə.zɛl dʁy.ʁi/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 64 (PDF)"
 statut: ébauche

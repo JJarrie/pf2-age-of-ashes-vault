@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["grauladon"]
+phonetique: "gro-la-don"
+api: "/ɡʁo.la.dɔ̃/"
 tags: [creature, livre-1, draconique, mwangi]
 source: "Livre 1, p. 24-25 (PDF) ; bloc de stats Boîte à outils p. 88"
 statut: complet

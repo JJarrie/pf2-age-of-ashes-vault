@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Guilde des Enclumeurs", "les Enclumeurs"]
+phonetique: "gild dé an-klu-meur de kov-lar"
+api: "/ɡild de ɑ̃.kly.mœʁ də kɔv.laʁ/"
 tags: [faction, livre-4, kovlar, nains, guilde]
 source: "Livre 4, p. 17-23, 65 (PDF)"
 statut: complet

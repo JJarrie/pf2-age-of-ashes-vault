@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["roussalka", "roussalkas"]
+phonetique: "rou-sal-ka"
+api: "/ʁu.sal.ka/"
 tags: [creature, livre-3, fee, aquatique, optionnelle]
 source: "Livre 3, p. 46, 79 (PDF)"
 statut: complet

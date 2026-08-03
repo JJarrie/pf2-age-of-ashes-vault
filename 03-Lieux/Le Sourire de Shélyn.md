@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "le sou-rir de ché-linn"
+api: "/lə su.ʁiʁ də ʃe.lin/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 69 (PDF)"
 statut: complet

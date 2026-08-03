@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Mae la Rouille", "la guenaude rouille"]
+phonetique: "mé la rouille"
+api: "/mɛ la ʁuj/"
 tags: [pnj, livre-3, adversaire, guenaude]
 source: "Livre 3, p. 14-16 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["zone relais du portail des Songes", "demi-plan de Desna"]
+phonetique: "zone re-lè du por-tail dé sonj"
+api: "/zon ʁə.lɛ dy pɔʁ.taj de sɔ̃ʒ/"
 tags: [lieu, livre-3, portail, demi-plan]
 source: "Livre 3, p. 12-16 (PDF)"
 statut: complet

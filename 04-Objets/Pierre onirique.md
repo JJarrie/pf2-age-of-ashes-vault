@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["pierre onirique", "pierre onirique maudite"]
+phonetique: "pièr o-ni-rique"
+api: "/pjɛʁ ɔ.ni.ʁik/"
 tags: [objet, livre-3, enchantement, desna, maudit]
 source: "Livre 3, p. 71-72 (PDF)"
 statut: complet

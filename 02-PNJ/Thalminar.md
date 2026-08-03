@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Thalminar"]
+phonetique: "thal-mi-nar"
+api: "/tal.mi.naʁ/"
 tags: [pnj, livre-6, allie, dragon, hermea]
 source: "Livre 6, p. 67 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "ma-so-ne-ri de sa-ille-dan"
+api: "/ma.sɔn.ʁi də saj.dɑ̃/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 69 (PDF)"
 statut: complet

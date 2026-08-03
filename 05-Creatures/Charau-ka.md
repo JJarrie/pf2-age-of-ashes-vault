@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["charau-ka", "charau-kas", "Guerrier charau-ka", "Boucher charau-ka", "Prêtre-dragon charau-ka", "rejeton de Dahak"]
+phonetique: "cha-rau-ka"
+api: "/ʃa.ʁo.ka/"
 tags: [creature, livre-1, mwangi, griffes-de-braise]
 source: "Livre 1, p. 38-40 (PDF)"
 statut: complet

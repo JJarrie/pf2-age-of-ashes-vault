@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Rollis Nenderlin", "Rollis"]
+phonetique: "ro-liss nen-der-lin"
+api: "/ʁɔ.lis nɛ̃.dɛʁ.lɛ̃/"
 tags: [pnj, livre-3, allie, cap-cypres]
 source: "Livre 3, p. 21 (PDF)"
 statut: complet

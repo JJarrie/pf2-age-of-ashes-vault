@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Rovagug", "le Dévoreur de Mondes", "le Destructeur"]
+phonetique: "ro-va-gug"
+api: "/ʁɔ.va.ɡyɡ/"
 tags: [pnj, divinite, livre-6]
 source: "Livre 6, p. 82-84 (PDF)"
 statut: ébauche

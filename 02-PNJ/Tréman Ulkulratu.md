@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Tréman Ulkulratu", "Tréman « Tête de pioche » Ulkulratu", "Tête de pioche"]
+phonetique: "tré-man oul-koul-ra-tu"
+api: "/tʁe.mɑ̃ ul.kul.ʁa.ty/"
 tags: [pnj, livre-5, katapesh, guilde, nain]
 source: "Livre 5, p. 38, 47-48 (PDF)"
 statut: ébauche

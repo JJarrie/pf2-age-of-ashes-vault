@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "brigue-vène"
+api: "/bʁiɡ.vɛn/"
 tags: [pnj, livre-4, adversaire, forgeron, kovlar, droskar]
 source: "Livre 4, p. 23-24 (PDF)"
 statut: ébauche

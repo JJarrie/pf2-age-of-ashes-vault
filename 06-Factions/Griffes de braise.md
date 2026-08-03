@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["les Griffes de braise", "culte de Dahak", "Cinder Claws"]
+phonetique: "griff de brèz"
+api: "/ɡʁif də bʁɛz/"
 tags: [faction, livre-1, culte, dahak]
 source: "Livre 1, p. 7, 24-31, 34-45 (PDF)"
 statut: complet

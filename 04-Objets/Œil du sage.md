@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["Œil du sage", "l'Œil du sage"]
+phonetique: "euil du sage"
+api: "/œj dy saʒ/"
 tags: [objet, livre-3, clef, portail, fil-rouge]
 source: "Livre 3, p. 57 (PDF)"
 statut: complet

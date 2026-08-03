@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Rénali", "l'anadie"]
+phonetique: "ré-na-li"
+api: "/ʁe.na.li/"
 tags: [pnj, livre-1, allie, anadi]
 source: "Livre 1, p. 55-56 (PDF) ; détails p. 78"
 statut: complet

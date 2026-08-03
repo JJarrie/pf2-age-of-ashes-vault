@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Zandivar", "Uri"]
+phonetique: "ou-ri zan-di-var"
+api: "/u.ʁi zɑ̃.di.vaʁ/"
 tags: [pnj, livre-5, boss, triade-ecarlate]
 source: "Livre 5, p. 92-95 (PDF)"
 statut: complet

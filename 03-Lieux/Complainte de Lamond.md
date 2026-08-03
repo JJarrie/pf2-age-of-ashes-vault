@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "kon-plinte de la-mon"
+api: "/kɔ̃.plɛ̃t də la.mɔ̃/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 67 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["écho des ancêtres"]
+phonetique: "é-ko dé an-sè-tre"
+api: "/e.ko de ɑ̃.sɛtʁ/"
 tags: [objet, livre-4, rune, saggorak, nain]
 source: "Livre 4, p. 72 (PDF)"
 statut: complet

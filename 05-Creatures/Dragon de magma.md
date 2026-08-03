@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["dragon de magma", "dragons de magma", "jeune dragon de magma", "dragon de magma adulte", "dragon de magma vénérable"]
+phonetique: "dra-gon de mag-ma"
+api: "/dʁa.ɡɔ̃ də maɡ.ma/"
 tags: [creature, livre-4, dragon, feu, primordial]
 source: "Livre 4, p. 79-82 (PDF)"
 statut: complet

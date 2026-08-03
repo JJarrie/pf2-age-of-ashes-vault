@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Broicharbon"]
+phonetique: "broi-char-bon"
+api: "/bʁwa.ʃaʁ.bɔ̃/"
 tags: [pnj, livre-3, adversaire, monture, guenaude]
 source: "Livre 3, p. 12-13 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Zuferian"]
+phonetique: "zu-fé-riane"
+api: "/zy.fe.ʁjɑ̃/"
 tags: [pnj, livre-4, saggorak, triade-ecarlate, adversaire, alchimiste]
 source: "Livre 4, p. 37-40 (PDF)"
 statut: ébauche

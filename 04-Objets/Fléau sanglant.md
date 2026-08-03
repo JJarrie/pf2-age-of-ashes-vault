@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["fléau sanglant", "fléau sanglant supérieur"]
+phonetique: "flé-o san-glan"
+api: "/fle.o sɑ̃.ɡlɑ̃/"
 tags: [objet, livre-4, rune, nain, dague-de-clan]
 source: "Livre 4, p. 72-73 (PDF)"
 statut: complet

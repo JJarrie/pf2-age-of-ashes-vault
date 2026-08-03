@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Canton Jhaltero", "Canton"]
+phonetique: "kan-ton jal-té-ro"
+api: "/kɑ̃.tɔ̃ ʒal.te.ʁo/"
 tags: [pnj, livre-3, allie, pierreblanche]
 source: "Livre 3, p. 48-49 (PDF)"
 statut: complet

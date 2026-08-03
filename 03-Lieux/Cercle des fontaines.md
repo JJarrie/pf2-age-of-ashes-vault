@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["place du Cercle des fontaines"]
+phonetique: "sèrkl dé fon-tèn"
+api: "/sɛʁkl.de.fɔ̃.tɛn/"
 tags: [lieu, livre-1]
 source: "Livre 1, p. 9 et 12 (PDF)"
 statut: complet

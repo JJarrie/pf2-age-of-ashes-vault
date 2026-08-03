@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Krawn"]
+phonetique: "kraoune"
+api: "/kʁawn/"
 tags: [pnj, livre-3, adversaire, demon, triade-ecarlate, kintargo]
 source: "Livre 3, p. 31-32 (PDF)"
 statut: complet

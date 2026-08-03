@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Cavernes du Sang gobelin", "cavernes du Sang Gobelin"]
+phonetique: "ka-vèrn du san gob-lin"
+api: "/ka.vɛʁn.dy.sɑ̃.ɡɔb.lɛ̃/"
 tags: [lieu, livre-1, cavernes]
 source: "Livre 1, p. 53-62 (PDF)"
 statut: complet

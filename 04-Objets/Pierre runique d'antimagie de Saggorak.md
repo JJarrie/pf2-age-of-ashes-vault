@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["pierre runique d'antimagie", "pierre runique d'antimagie de Saggorak"]
+phonetique: "pièr ru-nique dan-ti-ma-gi de sa-go-rak"
+api: "/pjɛʁ ʁy.nik dɑ̃.ti.ma.ʒi də sa.ɡɔ.ʁak/"
 tags: [objet, livre-4, macguffin, kovlar, triade-ecarlate]
 source: "Livre 4, p. 25-26, 31 (PDF)"
 statut: complet

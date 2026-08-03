@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Nenni et Noahn Karliss", "les Karliss", "Nenni Karliss", "Noahn Karliss"]
+phonetique: "nè-ni é no-ann kar-liss"
+api: "/nɛ.ni e no.ɑ̃ kaʁ.lis/"
 tags: [pnj, livre-3, neutre, groupe, cap-cypres]
 source: "Livre 3, p. 21 (PDF)"
 statut: complet

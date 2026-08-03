@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Heuberk Thropp"]
+phonetique: "eu-berk trop"
+api: "/ø.bɛʁk tʁɔp/"
 tags: [pnj, livre-3, adversaire, triade-ecarlate]
 source: "Livre 3, p. 8-12 (PDF)"
 statut: complet

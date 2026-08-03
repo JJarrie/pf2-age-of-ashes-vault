@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Morta Valaskin"]
+phonetique: "mor-ta va-las-kin"
+api: "/mɔʁ.ta va.las.kɛ̃/"
 tags: [pnj, livre-1, neutre, brechemont, religion]
 source: "Livre 1, p. 68-69 (PDF)"
 statut: complet

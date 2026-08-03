@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["protection des proches"]
+phonetique: "pro-tec-sion dé proches"
+api: "/pʁɔ.tɛk.sjɔ̃ de pʁɔʃ/"
 tags: [objet, livre-4, rune, nain, dague-de-clan]
 source: "Livre 4, p. 73 (PDF)"
 statut: complet

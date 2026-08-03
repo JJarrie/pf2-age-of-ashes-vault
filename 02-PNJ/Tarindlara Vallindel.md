@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Tarindlara Vallindel"]
+phonetique: "ta-rin-dla-ra va-lin-del"
+api: "/ta.ʁɛ̃.dla.ʁa va.lɛ̃.dɛl/"
 tags: [pnj, livre-1, neutre, brechemont, religion]
 source: "Livre 1, p. 69 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["babiole d'ambre", "guêpe dans l'ambre", "clef du portail de la Vengeance"]
+phonetique: "guèpe prize dan lam-bre"
+api: "/ɡɛp pʁiz dɑ̃ lɑ̃bʁ/"
 tags: [objet, livre-5, clef-de-portail]
 source: "Livre 5, p. 65, 92-93 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["bida", "dragon mwangi"]
+phonetique: "bi-da"
+api: "/bi.da/"
 tags: [creature, livre-2, dragon, nommee]
 source: "Livre 2, p. 45 (PDF) ; bloc de stats p. 81"
 statut: complet

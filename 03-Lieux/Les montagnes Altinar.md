@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "lé mon-ta-gne al-ti-nar"
+api: "/le mɔ̃.taɲ al.ti.naʁ/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 68 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["mort dracobalafré", "morts dracobalafrés"]
+phonetique: "mor dra-ko-ba-la-fré"
+api: "/mɔʁ dʁa.kɔ.ba.la.fʁe/"
 tags: [creature, livre-4, mort-vivant, feu, saggorak]
 source: "Livre 4, p. 82-83 (PDF)"
 statut: complet

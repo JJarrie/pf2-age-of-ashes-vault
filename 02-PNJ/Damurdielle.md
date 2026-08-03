@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Damurdielle", "La vengeance de Damurdielle"]
+phonetique: "da-mur-dyèle"
+api: "/da.myʁ.djɛl/"
 tags: [pnj, livre-6, danger, fantome, aiudaras]
 source: "Livre 6, p. 18 (PDF)"
 statut: complet

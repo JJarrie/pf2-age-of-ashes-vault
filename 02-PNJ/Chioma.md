@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Chioma", "l'ange du Chœur"]
+phonetique: "tchi-o-ma"
+api: "/tʃi.o.ma/"
 tags: [pnj, livre-2, allie, celeste]
 source: "Livre 2, p. 36-38 (PDF)"
 statut: complet

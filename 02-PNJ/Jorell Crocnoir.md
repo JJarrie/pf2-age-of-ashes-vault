@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Jorell Crocnoir"]
+phonetique: "jo-rèl krok-nwar"
+api: "/ʒɔ.ʁɛl kʁɔk.nwaʁ/"
 tags: [pnj, livre-1, neutre, brechemont]
 source: "Livre 1, p. 67 (PDF)"
 statut: ébauche

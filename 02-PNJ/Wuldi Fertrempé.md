@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Wuldi Fertrempé", "Maind'or"]
+phonetique: "voul-di fèr-tran-pé"
+api: "/vul.di fɛʁ.tʁɑ̃.pe/"
 tags: [pnj, livre-4, kovlar, naine]
 source: "Livre 4, p. 18-21 (PDF)"
 statut: ébauche

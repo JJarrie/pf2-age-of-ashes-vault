@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Akrivel"]
+phonetique: "a-kri-vèl"
+api: "/a.kʁi.vɛl/"
 tags: [lieu, livre-2, ekujae, ville]
 source: "Livre 2, p. 13-16 (PDF)"
 statut: complet

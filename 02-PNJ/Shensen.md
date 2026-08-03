@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Shensen"]
+phonetique: "chèn-sèn"
+api: "/ʃɛn.sɛn/"
 tags: [pnj, livre-3, corbel, kintargo, allie]
 source: "Livre 3, p. 58-59 (PDF)"
 statut: ébauche

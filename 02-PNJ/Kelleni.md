@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Kelleni"]
+phonetique: "kè-lè-ni"
+api: "/kɛ.lɛ.ni/"
 tags: [pnj, livre-3, adversaire, guenaude]
 source: "Livre 3, p. 12-13 (PDF)"
 statut: complet

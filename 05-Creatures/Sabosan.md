@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["sabosan", "sabosans"]
+phonetique: "sa-bo-zan"
+api: "/sa.bo.zɑ̃/"
 tags: [creature, livre-2, mwangi, griffes-de-braise]
 source: "Livre 2, p. 42 (PDF) ; bloc de stats p. 90"
 statut: complet

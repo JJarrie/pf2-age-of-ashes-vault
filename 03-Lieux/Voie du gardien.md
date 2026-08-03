@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Voie du gardien", "avant-poste de la Voie du gardien"]
+phonetique: "voi-a du gar-diin"
+api: "/vwa dy ɡaʁ.djɛ̃/"
 tags: [lieu, livre-1, avant-poste]
 source: "Livre 1, p. 47-53 (PDF)"
 statut: complet

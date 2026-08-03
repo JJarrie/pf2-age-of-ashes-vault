@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Hezle"]
+phonetique: "èz-le"
+api: "/ɛz.lə/"
 tags: [pnj, livre-2, adversaire, allie-potentiel, kobold]
 source: "Livre 2, p. 52-53 (PDF)"
 statut: complet

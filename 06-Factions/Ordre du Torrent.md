@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["ordre du Torrent"]
+phonetique: "ordr du to-ran"
+api: "/ɔʁdʁ dy tɔ.ʁɑ̃/"
 tags: [faction, livre-3, kintargo, chevaliers-infernaux]
 source: "Livre 3, p. 62 (PDF)"
 statut: ébauche

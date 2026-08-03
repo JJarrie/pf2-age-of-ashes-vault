@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Kelda Halrig", "la Maîtresse-Forgeronne"]
+phonetique: "kèl-da al-rig"
+api: "/kɛl.da al.ʁiɡ/"
 tags: [pnj, livre-4, allie, naine]
 source: "Livre 4, p. 19-23 (PDF) ; bloc de stats p. 88"
 statut: complet

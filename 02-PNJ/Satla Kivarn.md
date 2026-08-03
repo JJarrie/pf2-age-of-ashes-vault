@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Satla", "Maîtresse du souk"]
+phonetique: "sat-la ki-varn"
+api: "/sat.la ki.vaʁn/"
 tags: [pnj, livre-5, allie]
 source: "Livre 5, p. 11-17 (PDF)"
 statut: complet

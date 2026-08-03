@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Kyrion", "le dragon rouge"]
+phonetique: "ki-ri-on"
+api: "/ki.ʁjɔ̃/"
 tags: [pnj, livre-2, livre-6, allie, dragon]
 source: "Livre 2, p. 62-65 ; Livre 6, p. 17, 26 (PDF)"
 statut: complet

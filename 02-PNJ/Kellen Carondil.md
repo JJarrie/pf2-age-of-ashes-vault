@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Kellen Carondil"]
+phonetique: "kè-lèn ka-ron-dil"
+api: "/kɛ.lɛn ka.ʁɔ̃.dil/"
 tags: [pnj, livre-1, neutre, brechemont, religion]
 source: "Livre 1, p. 68 (PDF)"
 statut: complet

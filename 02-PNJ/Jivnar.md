@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Jivnar"]
+phonetique: "jiv-nar"
+api: "/ʒiv.naʁ/"
 tags: [pnj, livre-5, katapesh, sorcewyrd]
 source: "Livre 5, p. 67-72 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Gros Bafouilleur", "le grizzly"]
+phonetique: "gro ba-fou-yeur"
+api: "/ɡʁo ba.fu.jœʁ/"
 tags: [creature, livre-1, animal, nommee]
 source: "Livre 1, p. 39-40 (PDF) ; Bestiaire Pathfinder p. 275"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Portail du Crépuscule", "Zone relais du Crépuscule"]
+phonetique: "zone re-lè du por-tail du cré-pus-kul"
+api: "/zon ʁə.lɛ dy pɔʁ.taj dy kʁe.pys.kyl/"
 tags: [lieu, livre-5, aiudara]
 source: "Livre 5, p. 6-11 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "ba-sin deu ba-zal"
+api: "/ba.sɛ̃.də.ba.zal/"
 tags: [lieu, livre-5]
 source: "Livre 5, p. 11-15 (PDF)"
 statut: complet

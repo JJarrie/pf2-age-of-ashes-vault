@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Arlethi Soumaila", "Arlethi"]
+phonetique: "ar-lé-ti sou-ma-i-la"
+api: "/aʁ.le.ti su.ma.i.la/"
 tags: [pnj, livre-3, neutre, lacunafex, kintargo]
 source: "Livre 3, p. 40-41 (PDF)"
 statut: complet

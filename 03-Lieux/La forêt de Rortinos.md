@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "la fo-rè de ror-ti-nos"
+api: "/la fɔ.ʁɛ də ʁɔʁ.ti.nɔs/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 68 (PDF)"
 statut: complet

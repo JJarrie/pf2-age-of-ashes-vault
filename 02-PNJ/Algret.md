@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "al-grè"
+api: "/al.ɡʁɛ/"
 tags: [pnj, livre-4, neutre, espionne, kovlar]
 source: "Livre 4, p. 22, 28-29 (PDF)"
 statut: ébauche

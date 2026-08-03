@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Nidal", "la nation de Nidal"]
+phonetique: "ni-dal"
+api: "/ni.dal/"
 tags: [lieu, livre-3, region, nation]
 source: "Livre 3, p. 61 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Laria Longueroute", "Laria"]
+phonetique: "la-rya lon-ge-rout"
+api: "/la.ʁja lɔ̃ɡ.ʁut/"
 tags: [pnj, livre-3, allie, reseau-campanule, kintargo]
 source: "Livre 3, p. 6, 35-36, 38-40, 44-45 (PDF)"
 statut: complet

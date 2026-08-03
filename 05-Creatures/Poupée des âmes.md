@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["poupée des âmes"]
+phonetique: "pou-pé dé zam"
+api: "/pu.pe de zam/"
 tags: [creature, livre-1, artificiel]
 source: "Livre 1, p. 35 (PDF) ; Bestiaire Pathfinder p. 283"
 statut: complet

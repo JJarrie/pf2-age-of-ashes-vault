@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Forge cachée"]
+phonetique: "forje ka-ché"
+api: "/fɔʁʒ ka.ʃe/"
 tags: [lieu, livre-4, donjon, droskar]
 source: "Livre 4, p. 31-35 (PDF)"
 statut: complet

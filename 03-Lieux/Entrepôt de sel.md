@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["entrepôt de sel d'Ishti"]
+phonetique: "an-tre-po de sèl"
+api: "/ɑ̃.tʁə.po də sɛl/"
 tags: [lieu, livre-5, katapesh]
 source: "Livre 5, p. 42-43, 46 (PDF)"
 statut: complet

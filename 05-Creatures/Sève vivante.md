@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["sève vivante", "sèves vivantes"]
+phonetique: "sè-ve vi-van-te"
+api: "/sɛv vi.vɑ̃t/"
 tags: [creature, livre-2, mwangi, bestiaire]
 source: "Livre 2, p. 90-91 (PDF)"
 statut: complet

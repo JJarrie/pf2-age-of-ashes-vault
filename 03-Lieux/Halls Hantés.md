@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "ol an-té"
+api: "/ɔl ɑ̃.te/"
 tags: [lieu, livre-4, saggorak, donjon, morts-vivants]
 source: "Livre 4, p. 42-44 (PDF)"
 statut: complet

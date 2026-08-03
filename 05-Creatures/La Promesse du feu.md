@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["la promesse du Feu"]
+phonetique: "la pro-mèss dju feu"
+api: "/la pʁɔ.mɛs dy fø/"
 tags: [creature, livre-5, dahak]
 source: "Livre 5, p. 8-11 (PDF)"
 statut: complet

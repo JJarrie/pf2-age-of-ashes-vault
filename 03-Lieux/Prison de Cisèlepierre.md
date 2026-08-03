@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["prison de Cisèlepierre"]
+phonetique: "pri-zon de si-zèl-pièr"
+api: "/pʁi.zɔ̃ də siz.ɛl.pjɛʁ/"
 tags: [lieu, livre-4, kovlar]
 source: "Livre 4, p. 28-31 (PDF)"
 statut: complet

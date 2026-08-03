@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Grokar Chantemarteau", "Commandant"]
+phonetique: "gro-kar chant-mar-to"
+api: "/ɡʁɔ.kaʁ ʃɑ̃t.maʁ.to/"
 tags: [pnj, livre-4, kovlar, nain]
 source: "Livre 4, p. 18-21 (PDF)"
 statut: ébauche

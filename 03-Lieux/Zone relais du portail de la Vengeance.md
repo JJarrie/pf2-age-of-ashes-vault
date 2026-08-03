@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Douce chapelle", "portail de la Vengeance (zone relais)"]
+phonetique: "zone re-lè du por-tail de la van-jans"
+api: "/zon ʁə.lɛ dy pɔʁ.taj də la vɑ̃.ʒɑ̃s/"
 tags: [lieu, livre-6, aiudara]
 source: "Livre 6, p. 19-21 (PDF)"
 statut: complet

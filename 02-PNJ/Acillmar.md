@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Acillmar", "licteur Acillmar"]
+phonetique: "a-sil-mar"
+api: "/a.sil.maʁ/"
 tags: [pnj, livre-1, chevalier-infernal, historique]
 source: "Livre 1 (PDF)"
 statut: ébauche

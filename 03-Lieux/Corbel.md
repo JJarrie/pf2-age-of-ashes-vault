@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Corbel", "le Corbel", "Ravounel"]
+phonetique: "kor-bèl"
+api: "/kɔʁ.bɛl/"
 tags: [lieu, livre-3, region, nation]
 source: "Livre 3, p. 6-7, 60-63 (PDF)"
 statut: complet

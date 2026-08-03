@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "sfinks de mar-bre"
+api: "/sfɛ̃ks də maʁ.bʁ/"
 tags: [lieu, livre-5, katapesh]
 source: "Livre 5, p. 42-43 (PDF)"
 statut: complet

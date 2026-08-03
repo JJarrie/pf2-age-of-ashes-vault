@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "ar-chiv deu brèch-mon"
+api: "/aʁ.ʃiv.də.bʁɛʃ.mɔ̃/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 66 (PDF)"
 statut: complet

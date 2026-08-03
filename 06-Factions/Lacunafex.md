@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["Lacunafex", "le Lacunafex"]
+phonetique: "la-ku-na-fèks"
+api: "/la.ky.na.fɛks/"
 tags: [faction, livre-3, espionnage, allie]
 source: "Livre 3, p. 40 (PDF)"
 statut: complet

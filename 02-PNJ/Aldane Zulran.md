@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "al-dane zul-ran"
+api: "/al.dan zyl.ʁɑ̃/"
 tags: [pnj, livre-5, neutre, katapesh, guildes]
 source: "Livre 5, p. 18, 34-35, 47 (PDF)"
 statut: complet

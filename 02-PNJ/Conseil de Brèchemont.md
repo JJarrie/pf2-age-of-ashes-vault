@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Conseil municipal de Brèchemont", "membres du conseil"]
+phonetique: "kon-sèy de brèche-mon"
+api: "/kɔ̃.sɛj də bʁɛʃ.mɔ̃/"
 tags: [pnj, livre-1, allie, groupe]
 source: "Livre 1, p. 10-11 (PDF)"
 statut: complet

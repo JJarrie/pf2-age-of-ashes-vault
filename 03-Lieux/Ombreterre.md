@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Ombreterre", "Nar-Voth", "Darklands"]
+phonetique: "on-bre-tèr"
+api: "/ɔ̃.bʁə.tɛʁ/"
 tags: [lieu, livre-4, region, souterrain]
 source: "Livre 4, p. 6-12 (PDF)"
 statut: complet

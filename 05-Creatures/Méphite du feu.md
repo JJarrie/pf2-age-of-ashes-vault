@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["méphite de feu", "fire mephit"]
+phonetique: "mé-fit dju feu"
+api: "/me.fit dy fø/"
 tags: [creature, livre-1, elementaire, feu]
 source: "Livre 1, p. 11 (PDF) ; Bestiaire Pathfinder p. 146"
 statut: complet

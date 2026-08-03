@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["mariliths"]
+phonetique: "ma-ri-lith"
+api: "/ma.ʁi.lit/"
 tags: [creature, livre-6, demon]
 source: "Livre 6, p. 10 (PDF) ; Bestiaire Pathfinder p. 74"
 statut: ébauche

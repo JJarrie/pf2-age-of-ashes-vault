@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["zone relais du portail du Chasseur", "tube de lave du Chasseur"]
+phonetique: "zone re-lè du por-tail du cha-seur"
+api: "/zon ʁə.lɛ dy pɔʁ.taj dy ʃa.sœʁ/"
 tags: [lieu, livre-2, portail, demi-plan]
 source: "Livre 2, p. 10-12 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["calikangs", "Lames sanglantes de Katapesh"]
+phonetique: "ka-li-kang"
+api: "/ka.li.kɑ̃ɡ/"
 tags: [creature, livre-5, garde-elite]
 source: "Livre 5, p. 30-33, 84 (PDF)"
 statut: complet

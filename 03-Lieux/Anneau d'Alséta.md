@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Anneau d'Alséta", "l'Anneau", "Alseta's Ring"]
+phonetique: "a-no d'al-sé-ta"
+api: "/a.no d‿al.se.ta/"
 tags: [lieu, livre-1, portails, fil-rouge]
 source: "Livre 1, p. 6-7, 55, 59-63 (PDF)"
 statut: complet

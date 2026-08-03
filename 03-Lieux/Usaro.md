@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "u-za-ro"
+api: "/y.za.ʁo/"
 tags: [lieu, livre-2]
 source: "Livre 2, p. 83 (PDF)"
 statut: ébauche

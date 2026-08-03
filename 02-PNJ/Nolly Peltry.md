@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Nolly Peltry"]
+phonetique: "no-li pel-tri"
+api: "/nɔ.li pɛl.tʁi/"
 tags: [pnj, livre-3, allie, campanule, halfelin]
 source: "Livre 3, p. 35-37 (PDF) ; bloc de stats p. 90"
 statut: complet

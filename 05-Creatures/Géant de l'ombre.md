@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["géant de l'ombre", "Aadrushian"]
+phonetique: "jé-an de lom-br (a-a-dru-chien)"
+api: "/ʒe.ɑ̃ də lɔ̃bʁ (a.a.dʁu.ʃjɛ̃)/"
 tags: [creature, livre-3, geant, ombre, nommee]
 source: "Livre 3, p. 51 (PDF) ; bloc de stats p. 78"
 statut: complet

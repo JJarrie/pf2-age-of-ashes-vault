@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Senna"]
+phonetique: "sè-na"
+api: "/sɛ.na/"
 tags: [pnj, livre-3, adversaire, guenaude]
 source: "Livre 3, p. 13 (PDF)"
 statut: ébauche

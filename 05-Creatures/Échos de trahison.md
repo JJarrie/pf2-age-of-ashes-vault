@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["échos de trahison"]
+phonetique: "é-chos de tra-i-zon"
+api: "/e.ko də tʁa.i.zɔ̃/"
 tags: [creature, livre-4, danger, apparition, saggorak, unique]
 source: "Livre 4, p. 53 (PDF)"
 statut: complet

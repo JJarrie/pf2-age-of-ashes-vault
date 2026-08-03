@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "si-troul"
+api: "/si.tʁyl/"
 tags: [pnj, livre-5, neutre, sorcewyrd, numerie]
 source: "Livre 5, p. 68-69 (PDF)"
 statut: ébauche

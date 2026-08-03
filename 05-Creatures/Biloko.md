@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["biloko", "bilokos", "vétéran biloko"]
+phonetique: "bi-lo-ko"
+api: "/bi.lɔ.ko/"
 tags: [creature, livre-2, mwangi, griffes-de-braise]
 source: "Livre 2, p. 44 (PDF) ; bloc de stats p. 83"
 statut: complet

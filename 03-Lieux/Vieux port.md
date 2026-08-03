@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "vieu por"
+api: "/vjø pɔʁ/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 64 (PDF)"
 statut: ébauche

@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["gantelet de griffe de braise", "Gantelet de Griffe de braise"]
+phonetique: "gan-te-lè de griffe de brèze"
+api: "/ɡɑ̃t.lɛ də ɡʁif də bʁɛz/"
 tags: [objet, livre-1, arme, magique]
 source: "Livre 1, p. 60 et 77 (PDF)"
 statut: complet

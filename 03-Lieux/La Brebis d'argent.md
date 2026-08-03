@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Brebis d'argent", "Brebis argentée"]
+phonetique: "la bre-bi dar-jan"
+api: "/la bʁə.bi daʁ.ʒɑ̃/"
 tags: [lieu, livre-5, katapesh]
 source: "Livre 5, p. 38-39 (PDF)"
 statut: complet

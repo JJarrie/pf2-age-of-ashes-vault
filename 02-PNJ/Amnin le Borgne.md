@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Amnin le Borgne"]
+phonetique: "am-nin le bor-gne"
+api: "/am.nɛ̃ lə bɔʁɲ/"
 tags: [pnj, livre-3, adversaire, triade-ecarlate]
 source: "Livre 3, p. 16-17, 24-25 (PDF)"
 statut: complet

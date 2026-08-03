@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Grande maison des Rêves"]
+phonetique: "la grande mè-zon dé rèv"
+api: "/la ɡʁɑ̃d mɛ.zɔ̃ de ʁɛv/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 67 (PDF)"
 statut: complet

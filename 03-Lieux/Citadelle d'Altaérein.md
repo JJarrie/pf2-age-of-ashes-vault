@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Altaérein", "citadelle du Chevalier infernal", "Hellknight Hill (citadelle)"]
+phonetique: "si-ta-dèl dal-ta-é-rin"
+api: "/si.ta.dɛl d‿al.ta.e.ʁɛ̃/"
 tags: [lieu, livre-1, donjon]
 source: "Livre 1, p. 14-31 (PDF)"
 statut: complet

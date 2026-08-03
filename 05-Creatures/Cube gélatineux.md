@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["cube gélatineux"]
+phonetique: "cube jé-la-ti-neu"
+api: "/kyb ʒe.la.ti.nø/"
 tags: [creature, livre-1, vase, embusque]
 source: "Livre 1, p. 36 (PDF) ; Bestiaire Pathfinder p. 326"
 statut: complet

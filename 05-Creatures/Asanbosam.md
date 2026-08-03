@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["asanbosam", "asanbosams", "homme-arbre suceur de sang"]
+phonetique: "a-zan-bo-zam"
+api: "/a.zɑ̃.bɔ.zam/"
 tags: [creature, livre-2, mwangi, bestiaire]
 source: "Livre 2, p. 80 (PDF)"
 statut: complet

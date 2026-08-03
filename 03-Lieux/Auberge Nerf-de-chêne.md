@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "o-bèrj nèrf-deu-chèn"
+api: "/o.bɛʁʒ.nɛʁf.də.ʃɛn/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 60 (PDF)"
 statut: ébauche

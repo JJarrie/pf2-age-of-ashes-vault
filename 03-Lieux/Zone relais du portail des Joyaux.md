@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["zone relais du portail des Joyaux"]
+phonetique: "zone re-lè du por-tail dé joi-yo"
+api: "/zon ʁə.lɛ dy pɔʁ.taj de ʒwa.jo/"
 tags: [lieu, livre-4, portail, demi-plan]
 source: "Livre 4, p. 6-11 (PDF)"
 statut: complet

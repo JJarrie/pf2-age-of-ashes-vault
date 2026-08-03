@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["École pour filles de dame Docur", "école de dame Docur"]
+phonetique: "é-kol pour fi de dam do-kur"
+api: "/e.kɔl puʁ fij də dam dɔ.kyʁ/"
 tags: [lieu, livre-3, kintargo]
 source: "Livre 3, p. 40-41 (PDF)"
 statut: complet

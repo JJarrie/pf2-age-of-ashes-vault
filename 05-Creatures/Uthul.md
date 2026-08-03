@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["uthuls", "élémentaire de sable"]
+phonetique: "u-toul"
+api: "/y.tul/"
 tags: [creature, livre-5]
 source: "Livre 5, p. 11-16 (PDF) ; Bestiaire p. 321"
 statut: complet

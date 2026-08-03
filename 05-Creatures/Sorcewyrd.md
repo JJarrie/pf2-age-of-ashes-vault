@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["sorcewyrds", "sorcewyrd"]
+phonetique: "sor-se-wird"
+api: "/sɔʁ.sə.wiʁd/"
 tags: [creature, livre-5, reference]
 source: "Livre 5, p. 67-72, 91 (PDF)"
 statut: complet

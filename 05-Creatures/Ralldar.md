@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Ralldar", "le dieu gobelin", "barghest supérieur"]
+phonetique: "ral-dar"
+api: "/ʁal.daʁ/"
 tags: [creature, livre-1, barghest, nommee]
 source: "Livre 1, p. 55-56 (PDF) ; Bestiaire Pathfinder p. 38"
 statut: complet

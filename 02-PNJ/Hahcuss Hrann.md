@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "a-kuss rann"
+api: "/a.kys ʁan/"
 tags: [pnj, livre-5, allié, katapesh, guildes]
 source: "Livre 5, p. 45-47 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Kebb"]
+phonetique: "kèb"
+api: "/kɛb/"
 tags: [pnj, livre-3, allie, reseau-campanule, kintargo]
 source: "Livre 3, p. 39 (PDF)"
 statut: complet

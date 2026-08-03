@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["bouclier réparateur"]
+phonetique: "bou-cli-é ré-pa-ra-teur"
+api: "/bu.kli.je ʁe.pa.ʁa.tœʁ/"
 tags: [objet, livre-4, saggorak, bouclier]
 source: "Livre 4, p. 73 (PDF)"
 statut: complet

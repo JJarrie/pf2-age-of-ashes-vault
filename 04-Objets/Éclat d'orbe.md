@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["éclats d'orbe", "éclat de l'orbe des dragons d'or"]
+phonetique: "é-cla dorbe"
+api: "/e.kla dɔʁb/"
 tags: [objet, livre-6, fil-rouge, artefact]
 source: "Livre 6, p. 75 (PDF)"
 statut: complet

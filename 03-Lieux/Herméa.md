@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Hermea", "Promesse"]
+phonetique: "èr-mé-a"
+api: "/ɛʁ.me.a/"
 tags: [lieu, livre-5, livre-6]
 source: "Livre 5, p. 92 ; Livre 6, p. 22-51, 69-78 (PDF)"
 statut: complet

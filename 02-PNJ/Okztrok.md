@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Okztrok"]
+phonetique: "ok-strok"
+api: "/ɔk.stʁɔk/"
 tags: [pnj, livre-5, katapesh, guilde, homme-lezard]
 source: "Livre 5, p. 38, 47-48 (PDF)"
 statut: ébauche

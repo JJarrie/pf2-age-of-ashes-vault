@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Hromgar Nalvuren", "Archimage"]
+phonetique: "rom-gar nal-vu-ren"
+api: "/ʁɔm.ɡaʁ nal.vy.ʁɛn/"
 tags: [pnj, livre-4, kovlar, nain]
 source: "Livre 4, p. 18-21 (PDF)"
 statut: ébauche

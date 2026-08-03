@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["charme d'œil de dragon", "pendentif de Nketiah"]
+phonetique: "charme deuye de dra-gon"
+api: "/ʃaʁm dœj də dʁa.ɡɔ̃/"
 tags: [objet, livre-2, mwangi]
 source: "Livre 2, p. 71 (PDF)"
 statut: complet

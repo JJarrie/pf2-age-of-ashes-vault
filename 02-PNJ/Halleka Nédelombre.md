@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Halleka Nédelombre"]
+phonetique: "al-lé-ka né-de-lom-br"
+api: "/al.le.ka ne.də.lɔ̃bʁ/"
 tags: [pnj, livre-3, allie, nidal]
 source: "Livre 3, p. 26-27 (PDF)"
 statut: complet

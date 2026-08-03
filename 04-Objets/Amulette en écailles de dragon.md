@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["amulette en écailles de dragon"]
+phonetique: "a-mu-lète an é-kay de dra-gon"
+api: "/a.my.lɛt ɑ̃n e.kaj də dʁa.ɡɔ̃/"
 tags: [objet, livre-4, saggorak, resistance, dragon]
 source: "Livre 4, p. 72-73 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Barzillai Thrune", "vestige de Barzillai"]
+phonetique: "bar-zi-laï trune"
+api: "/baʁ.zi.laj tʁyn/"
 tags: [pnj, livre-3, mort-vivant, kintargo]
 source: "Livre 3, p. 28-29 (PDF) ; bloc de stats p. 85-87"
 statut: complet

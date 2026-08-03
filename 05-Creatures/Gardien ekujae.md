@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["gardien ekujae", "gardiens ekujaes"]
+phonetique: "gar-diin é-kou-jaé"
+api: "/ɡaʁ.djɛ̃ e.ku.ʒa.e/"
 tags: [creature, livre-2, elfe, ekujae]
 source: "Livre 2, p. 12-13 (PDF)"
 statut: complet

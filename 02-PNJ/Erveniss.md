@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Erveniss"]
+phonetique: "èr-ve-niss"
+api: "/ɛʁ.və.nis/"
 tags: [pnj, livre-6, defunt, aiudaras]
 source: "Livre 6, p. 18 (PDF)"
 statut: ébauche

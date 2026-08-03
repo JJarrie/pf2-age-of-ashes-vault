@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["tempêtes draconiques animées"]
+phonetique: "tan-pê-te dra-ko-nik a-ni-mée"
+api: "/tɑ̃.pɛt dʁa.kɔ.nik a.ni.me/"
 tags: [creature, livre-6]
 source: "Livre 6, p. 10, 12 (PDF)"
 statut: complet

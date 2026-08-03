@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "rin zèl-vèr"
+api: "/ʁɛ̃ zɛl.vɛʁ/"
 tags: [pnj, livre-5, neutre, katapesh, guildes]
 source: "Livre 5, p. 19, 47 (PDF)"
 statut: ébauche

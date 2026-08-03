@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "passe de mé-na-dor"
+api: "/pas də me.na.dɔʁ/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 61, 63 (PDF)"
 statut: complet

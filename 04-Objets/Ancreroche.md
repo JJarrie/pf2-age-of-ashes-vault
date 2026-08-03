@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: ["ancreroche"]
+phonetique: "an-cre-roche"
+api: "/ɑ̃.kʁə.ʁɔʃ/"
 tags: [objet, livre-4, rune, saggorak, nain]
 source: "Livre 4, p. 72 (PDF)"
 statut: complet

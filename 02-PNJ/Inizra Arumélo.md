@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Inizra"]
+phonetique: "i-niz-ra a-ru-mé-lo"
+api: "/i.niz.ʁa a.ʁy.me.lo/"
 tags: [pnj, livre-6, allie]
 source: "Livre 6, p. 32-33 (PDF)"
 statut: complet

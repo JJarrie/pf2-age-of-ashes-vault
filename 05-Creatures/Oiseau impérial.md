@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["oiseau impérial", "oiseaux impériaux"]
+phonetique: "wa-zo in-pé-rial"
+api: "/wa.zo ɛ̃.pe.ʁjal/"
 tags: [creature, livre-1, mwangi, sentinelle]
 source: "Livre 1, p. 33 (PDF) ; bloc de stats Boîte à outils p. 89"
 statut: complet

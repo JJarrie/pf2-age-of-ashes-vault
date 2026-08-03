@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["chameau légendaire", "L'ombre du simurgh", "Prihayn Ti Huet"]
+phonetique: "om-br dé dune"
+api: "/ɔ̃bʁ de dyn/"
 tags: [creature, livre-5]
 source: "Livre 5, p. 35-38 (PDF)"
 statut: complet

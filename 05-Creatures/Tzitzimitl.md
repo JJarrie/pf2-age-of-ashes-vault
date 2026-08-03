@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["tzitzimitls"]
+phonetique: "tsi-tsi-mitl"
+api: "/tsi.tsi.mitl/"
 tags: [creature, livre-6, mort-vivant, elemental]
 source: "Livre 6, p. 82-84 (PDF)"
 statut: complet

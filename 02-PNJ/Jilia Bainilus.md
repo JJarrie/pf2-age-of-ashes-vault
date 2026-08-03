@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Jilia Bainilus", "domina Jilia Bainilus"]
+phonetique: "ji-lya bè-ni-luss"
+api: "/ʒi.lja be.ni.lys/"
 tags: [pnj, livre-3, corbel, kintargo, gouvernement]
 source: "Livre 3, p. 58-59 (PDF)"
 statut: ébauche

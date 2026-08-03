@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Akosa"]
+phonetique: "a-ko-za"
+api: "/a.kɔ.za/"
 tags: [pnj, livre-2, allie, ekujae]
 source: "Livre 2, p. 15 et 18-21 (PDF)"
 statut: complet

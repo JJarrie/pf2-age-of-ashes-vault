@@ -1,6 +1,8 @@
 ---
 type: faction
 aliases: ["conseil d'Argent", "Silver Council"]
+phonetique: "kon-sèy dar-jan"
+api: "/kɔ̃.sɛj daʁ.ʒɑ̃/"
 tags: [faction, livre-3, kintargo, corbel, gouvernement]
 source: "Livre 3, p. 58-59 (PDF)"
 statut: complet

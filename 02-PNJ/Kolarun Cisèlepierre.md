@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Kolarun Cisèlepierre", "le Cœur de la montagne", "Cisèlepierre"]
+phonetique: "ko-la-run si-zèl-pyèr"
+api: "/kɔ.la.ʁœ̃ si.zɛl.pjɛʁ/"
 tags: [pnj, livre-4, adversaire, naine, triade-ecarlate]
 source: "Livre 4, p. 21, 27-31 (PDF)"
 statut: complet

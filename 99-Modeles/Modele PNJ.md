@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: ""
+api: ""
 tags: [pnj]
 source: "Livre X, p. Y"
 statut: ébauche

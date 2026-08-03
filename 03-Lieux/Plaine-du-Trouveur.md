@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Plaine du Trouveur"]
+phonetique: "plèn du trou-veur"
+api: "/plɛn dy tʁu.vœʁ/"
 tags: [lieu, livre-5, ville]
 source: "Livre 5, p. 11-17 (PDF)"
 statut: complet

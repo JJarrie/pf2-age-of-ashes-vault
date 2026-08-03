@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "la banque da-ba-dar"
+api: "/la bɑ̃k da.ba.daʁ/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 71 (PDF)"
 statut: complet

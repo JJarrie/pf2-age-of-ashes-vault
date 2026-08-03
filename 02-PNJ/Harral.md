@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Harral", "le roi de Saggorak", "le vieux roi"]
+phonetique: "ar-ral"
+api: "/aʁ.al/"
 tags: [pnj, livre-4, mort-vivant, allie-potentiel]
 source: "Livre 4, p. 6-7, 42 (PDF)"
 statut: complet

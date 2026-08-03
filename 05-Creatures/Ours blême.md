@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["ours blême", "ours blêmes"]
+phonetique: "ours blème"
+api: "/uʁs blɛm/"
 tags: [creature, livre-3, mort-vivant]
 source: "Livre 3, p. 52-53 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Améra Lang"]
+phonetique: "a-mé-ra lang"
+api: "/a.me.ʁa lɑ̃ɡ/"
 tags: [pnj, livre-1, neutre, brechemont]
 source: "Livre 1, p. 69 (PDF)"
 statut: ébauche

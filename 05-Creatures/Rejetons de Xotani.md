@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Rejeton de Xotani"]
+phonetique: "re-je-ton de zo-ta-ni"
+api: "/ʁə.ʒə.tɔ̃ də zɔ.ta.ni/"
 tags: [creature, livre-5]
 source: "Livre 5, p. 30-31, 89 (PDF)"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Rénatta Gilroy"]
+phonetique: "ré-na-ta jil-roa"
+api: "/ʁe.na.ta ʒil.ʁwa/"
 tags: [pnj, livre-1, allié, brechemont]
 source: "Livre 1, p. 68 (PDF)"
 statut: complet

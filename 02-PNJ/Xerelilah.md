@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Xerelilah"]
+phonetique: "zé-ré-li-la"
+api: "/ze.ʁe.li.la/"
 tags: [pnj, livre-3, allie, corbel]
 source: "Livre 3, p. 21, 24-26 (PDF)"
 statut: complet

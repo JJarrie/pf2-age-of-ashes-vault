@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "la san-ti-nèl de ma-grim"
+api: "/la sɑ̃.ti.nɛl də ma.ɡʁim/"
 tags: [lieu, livre-4, kovlar, barricade, temple]
 source: "Livre 4, p. 68-69 (PDF)"
 statut: complet

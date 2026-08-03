@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["mokélé-mbembé", "mokélé-mbembés"]
+phonetique: "mo-ké-lé mbem-bé"
+api: "/mɔ.ke.le mbɛ̃.be/"
 tags: [creature, livre-2, mwangi]
 source: "Livre 2, p. 89-90 (PDF)"
 statut: complet

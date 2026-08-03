@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["gug", "gugs", "Xevalorg", "gug savant"]
+phonetique: "gueugue"
+api: "/ɡœɡ/"
 tags: [creature, livre-4, aberration]
 source: "Livre 4, p. 13-16 (PDF) ; Bestiaire Pathfinder p. 212"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["nécrophage", "nécrophages", "goule"]
+phonetique: "né-kro-faje"
+api: "/ne.kʁɔ.faʒ/"
 tags: [creature, livre-1, mort-vivant]
 source: "Livre 1, p. 44 (PDF) ; Bestiaire Pathfinder p. 260"
 statut: complet

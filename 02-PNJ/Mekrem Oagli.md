@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Mekrem"]
+phonetique: "mè-krèm o-a-gli"
+api: "/mɛ.kʁɛm ɔ.a.ɡli/"
 tags: [pnj, livre-5, allie, victime]
 source: "Livre 5, p. 38-42 (PDF)"
 statut: complet

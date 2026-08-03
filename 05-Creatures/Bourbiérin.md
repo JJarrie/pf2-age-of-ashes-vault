@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["bourbiérin", "bourbiérins", "Oracle du marais bourbiérin", "oracle du marais"]
+phonetique: "bour-bié-rin"
+api: "/buʁ.bje.ʁɛ̃/"
 tags: [creature, livre-1, livre-2, mwangi, griffes-de-braise]
 source: "Livre 1, p. 35-41 (PDF) ; Bestiaire Pathfinder p. 41"
 statut: complet

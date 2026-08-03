@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Kovlar"]
+phonetique: "kov-lar"
+api: "/kɔv.laʁ/"
 tags: [lieu, livre-4, ville, nains]
 source: "Livre 4, p. 7, 18-35, 66-73 (PDF)"
 statut: complet

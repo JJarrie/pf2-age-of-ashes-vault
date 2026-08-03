@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Warbal Chaîne-brisée", "ambassadrice gobeline", "ambassadrice des Impétueux-bafouilleurs"]
+phonetique: "ouar-bal"
+api: "/waʁ.bal/"
 tags: [pnj, livre-1, allie]
 source: "Livre 1, p. 9-11 (PDF)"
 statut: complet

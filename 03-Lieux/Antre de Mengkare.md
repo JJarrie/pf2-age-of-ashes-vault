@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["antre de Mengkare", "tanière de Mengkare"]
+phonetique: "antr deu man-ka-reu"
+api: "/ɑ̃tʁ.də.mɑ̃.ka.ʁe/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 22-27 (PDF)"
 statut: complet

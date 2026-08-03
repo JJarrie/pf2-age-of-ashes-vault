@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "sie-ri de la brèch"
+api: "/sjə.ʁi də la bʁɛʃ/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 66 (PDF)"
 statut: complet

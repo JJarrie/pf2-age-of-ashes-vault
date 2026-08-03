@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["Yolétcha", "la gobelours"]
+phonetique: "yo-lé-tcha"
+api: "/jɔ.le.tʃa/"
 tags: [creature, livre-1, gobelours, nommee]
 source: "Livre 1, p. 18 (PDF) ; Bestiaire Pathfinder p. 191"
 statut: complet

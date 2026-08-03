@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "fon-tène dé zi-bisse"
+api: "/fɔ̃.tɛn de zi.bis/"
 tags: [lieu, livre-5, katapesh]
 source: "Livre 5, p. 43-44 (PDF)"
 statut: complet

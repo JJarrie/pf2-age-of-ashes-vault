@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["tunnels de cristal"]
+phonetique: "tu-nèl de kris-tal"
+api: "/ty.nɛl də kʁis.tal/"
 tags: [lieu, livre-4, cavernes, ombreterre]
 source: "Livre 4, p. 12-13 (PDF)"
 statut: complet

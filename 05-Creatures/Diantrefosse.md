@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["diantrefosses", "pit fiend"]
+phonetique: "dian-tre-fosse"
+api: "/djɑ̃.tʁə.fɔs/"
 tags: [creature, livre-6, diable]
 source: "Livre 6, p. 60 (PDF) ; Bestiaire Pathfinder p. 88"
 statut: complet

@@ -1,6 +1,8 @@
 ---
 type: objet
 aliases: []
+phonetique: ""
+api: ""
 tags: [objet]
 source: "Livre X, p. Y"
 statut: ébauche

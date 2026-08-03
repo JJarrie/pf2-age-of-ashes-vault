@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: ["Hangar à bateaux de Cap cyprès"]
+phonetique: "an-gar a ba-to"
+api: "/ɑ̃.ɡaʁ a ba.to/"
 tags: [lieu, livre-3, cap-cypres, site]
 source: "Livre 3, p. 20-21 (PDF)"
 statut: complet

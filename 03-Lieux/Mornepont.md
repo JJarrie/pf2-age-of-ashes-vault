@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "morn-pon"
+api: "/mɔʁn.pɔ̃/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 64 (PDF)"
 statut: ébauche

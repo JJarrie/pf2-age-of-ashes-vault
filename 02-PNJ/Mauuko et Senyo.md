@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Mauuko", "Senyo"]
+phonetique: "ma-ou-ko é sé-nyo"
+api: "/ma.u.ko e se.njo/"
 tags: [pnj, livre-2, mineur, ekujae]
 source: "Livre 2, p. 16 (PDF)"
 statut: ébauche

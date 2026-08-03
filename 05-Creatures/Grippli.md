@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["grippli", "gripplis", "archer grippli", "orateur végétal grippli"]
+phonetique: "gri-pli"
+api: "/ɡʁi.pli/"
 tags: [creature, livre-2, mwangi]
 source: "Livre 2, p. 38 (PDF) ; bloc de stats p. 86-87"
 statut: complet

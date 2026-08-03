@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: []
+phonetique: "sèt-ba al-i-zo-ra"
+api: "/sɛt.ba al.i.zɔ.ʁa/"
 tags: [pnj, livre-5, neutre, katapesh, marché-aux-esclaves]
 source: "Livre 5, p. 24, 47 (PDF)"
 statut: ébauche

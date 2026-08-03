@@ -1,6 +1,8 @@
 ---
 type: pnj
 aliases: ["Abelstia"]
+phonetique: "a-bèl-stya"
+api: "/a.bɛl.stja/"
 tags: [pnj, livre-3, guenaude, defunte]
 source: "Livre 3, p. 9-10 (PDF)"
 statut: complet

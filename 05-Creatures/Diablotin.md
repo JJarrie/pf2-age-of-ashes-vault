@@ -1,6 +1,8 @@
 ---
 type: creature
 aliases: ["diablotin", "diablotins"]
+phonetique: "dia-blo-tin"
+api: "/dja.blɔ.tɛ̃/"
 tags: [creature, livre-1, diable]
 source: "Livre 1, p. 21 (PDF) ; Bestiaire Pathfinder p. 83"
 statut: complet

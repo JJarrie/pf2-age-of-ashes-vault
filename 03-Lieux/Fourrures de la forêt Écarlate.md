@@ -1,6 +1,8 @@
 ---
 type: lieu
 aliases: []
+phonetique: "fou-rure de la fo-rè é-kar-late"
+api: "/fu.ʁyʁ də la fɔ.ʁɛ e.kaʁ.lat/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 66-67 (PDF)"
 statut: complet
