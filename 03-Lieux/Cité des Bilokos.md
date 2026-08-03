@@ -2,7 +2,7 @@
 type: lieu
 aliases: []
 phonetique: "si-té dé bi-lo-kos"
-api: "/si.te.de.bi.lɔ.kos/"
+api: "/si.te de bi.lɔ.kos/"
 tags: [lieu, livre-2, rumeur]
 source: "Livre 2, p. 82 (PDF)"
 statut: ébauche

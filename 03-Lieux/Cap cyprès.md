@@ -2,7 +2,7 @@
 type: lieu
 aliases: ["Cap cyprès"]
 phonetique: "kap si-prè"
-api: "/kap.si.pʁɛ/"
+api: "/kap si.pʁɛ/"
 tags: [lieu, livre-3, ville, corbel]
 source: "Livre 3, p. 16-27 (PDF)"
 statut: complet

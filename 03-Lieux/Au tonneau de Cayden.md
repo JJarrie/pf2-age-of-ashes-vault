@@ -1,8 +1,8 @@
 ---
 type: lieu
 aliases: []
-phonetique: "o to-no deu kè-dèn"
-api: "/o.tɔ.no.də.kɛ.dɛn/"
+phonetique: "o to-no de kè-dèn"
+api: "/o tɔ.no də kɛ.dɛn/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 66 (PDF)"
 statut: complet

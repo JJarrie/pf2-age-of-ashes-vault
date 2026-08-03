@@ -1,8 +1,8 @@
 ---
 type: lieu
 aliases: ["Terrefeu"]
-phonetique: "av-nu deu tèr-feu"
-api: "/av.ny.də.tɛʁ.fø/"
+phonetique: "av-nu de tèr-feu"
+api: "/av.ny də tɛʁ.fø/"
 tags: [lieu, livre-4, kovlar, quartier, industrie]
 source: "Livre 4, p. 70 (PDF)"
 statut: complet

@@ -2,7 +2,7 @@
 type: lieu
 aliases: ["Colonne draconique bleue", "A7"]
 phonetique: "ko-lon bleu"
-api: "/kɔ.lɔn.blø/"
+api: "/kɔ.lɔn blø/"
 tags: [lieu, livre-2, colonne-draconique, hex-crawl]
 source: "Livre 2, p. 36 (PDF)"
 statut: ébauche

@@ -1,8 +1,8 @@
 ---
 type: lieu
 aliases: []
-phonetique: "cha-rio é rou deu vus-kèr"
-api: "/ʃa.ʁjo.e.ʁu.də.vys.kɛʁ/"
+phonetique: "cha-rio é rou de vus-kèr"
+api: "/ʃa.ʁjo e ʁu də vys.kɛʁ/"
 tags: [lieu, livre-1, brechemont]
 source: "Livre 1, p. 69 (PDF)"
 statut: complet

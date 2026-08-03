@@ -1,7 +1,7 @@
 ---
 type: pnj
 aliases: ["Conseil des guildes de Katapesh", "maîtres de guilde"]
-phonetique: "mètr de guild de ka-ta-pèch"
+phonetique: "mètr de guild de ka-ta-pèche"
 api: "/mɛtʁ(ə) də ɡild də ka.ta.pɛʃ/"
 tags: [pnj, livre-5, groupe, katapesh, guildes]
 source: "Livre 5, p. 38, 47-48 (PDF)"

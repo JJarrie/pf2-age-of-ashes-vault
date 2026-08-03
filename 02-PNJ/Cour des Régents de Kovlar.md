@@ -1,7 +1,7 @@
 ---
 type: pnj
 aliases: ["cour des Régents", "les dix régents", "Régents de Kovlar"]
-phonetique: "kour dé ré-jan de ko-vlar"
+phonetique: "kour dé ré-jan de kov-lar"
 api: "/kuʁ de ʁe.ʒɑ̃ də kɔ.vlaʁ/"
 tags: [pnj, livre-4, groupe, kovlar]
 source: "Livre 4, p. 18-21 (PDF)"

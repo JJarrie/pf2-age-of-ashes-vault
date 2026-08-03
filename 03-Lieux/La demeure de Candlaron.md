@@ -1,7 +1,7 @@
 ---
 type: lieu
 aliases: []
-phonetique: "la de-meur de can-dla-ron"
+phonetique: "la de-meur de kan-dla-ron"
 api: "/la də.mœʁ də kɑ̃.dla.ʁɔ̃/"
 tags: [lieu, livre-6]
 source: "Livre 6, p. 54 (PDF)"

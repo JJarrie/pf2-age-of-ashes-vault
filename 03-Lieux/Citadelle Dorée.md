@@ -2,7 +2,7 @@
 type: lieu
 aliases: ["citadelle Dorée", "capitole de Promesse"]
 phonetique: "si-ta-dèl do-ré"
-api: "/si.ta.dɛl.dɔ.ʁe/"
+api: "/si.ta.dɛl dɔ.ʁe/"
 tags: [lieu, livre-6, donjon]
 source: "Livre 6, p. 33-46 (PDF)"
 statut: complet

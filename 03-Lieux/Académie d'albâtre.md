@@ -1,8 +1,8 @@
 ---
 type: lieu
 aliases: ["Académie d'albâtre"]
-phonetique: "a-ka-dé-mi d'al-bâtr"
-api: "/a.ka.de.mi d‿al.bɑtʁ/"
+phonetique: "a-ka-dé-mi dal-bâtr"
+api: "/a.ka.de.mi dal.bɑtʁ/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 34, 39, 59, 64 (PDF)"
 statut: complet

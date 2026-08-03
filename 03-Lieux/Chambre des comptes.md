@@ -2,7 +2,7 @@
 type: lieu
 aliases: []
 phonetique: "chanbr dé kont"
-api: "/ʃɑ̃bʁ.de.kɔ̃t/"
+api: "/ʃɑ̃bʁ de kɔ̃t/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 64 (PDF)"
 statut: ébauche

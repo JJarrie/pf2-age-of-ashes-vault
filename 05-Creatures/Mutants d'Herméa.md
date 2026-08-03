@@ -1,7 +1,7 @@
 ---
 type: creature
 aliases: []
-phonetique: "mu-tan der-mé-a"
+phonetique: "mu-tan dèr-mé-a"
 api: "/my.tɑ̃ dɛʁ.me.a/"
 tags: [creature, livre-6, aberration, mutant]
 source: "Livre 6, p. 39-40 (PDF)"

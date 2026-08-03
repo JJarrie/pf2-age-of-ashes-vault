@@ -1,8 +1,8 @@
 ---
 type: objet
 aliases: ["robe du roi Harral", "robe d'archimage grise"]
-phonetique: "robe du roi a-ral"
-api: "/ʁɔb dy ʁwa a.ʁal/"
+phonetique: "robe du roi ar-ral"
+api: "/ʁɔb dy ʁwa aʁ.al/"
 tags: [objet, livre-4, saggorak, unique, robe]
 source: "Livre 4, p. 43-44 (PDF)"
 statut: complet

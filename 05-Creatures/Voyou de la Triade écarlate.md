@@ -1,7 +1,7 @@
 ---
 type: creature
 aliases: ["voyou de la Triade écarlate", "voyous de la Triade écarlate"]
-phonetique: "vo-you de la tri-a-de é-kar-la-te"
+phonetique: "vo-you de la tri-ad é-kar-lat"
 api: "/vwa.ju də la tʁi.jad e.kaʁ.lat/"
 tags: [creature, livre-3, triade-ecarlate, nain]
 source: "Livre 3, p. 16 (PDF)"

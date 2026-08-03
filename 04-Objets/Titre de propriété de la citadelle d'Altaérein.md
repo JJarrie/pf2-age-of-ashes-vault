@@ -1,7 +1,7 @@
 ---
 type: objet
 aliases: ["titre de propriété d'Altaérein", "titre de propriété de la citadelle"]
-phonetique: "ti-tre de pro-pri-é-té de la ci-ta-dèle dal-ta-é-rin"
+phonetique: "ti-tre de pro-pri-é-té de la si-ta-dèl dal-ta-é-rin"
 api: "/titʁ də pʁɔ.pʁi.je.te də la si.ta.dɛl dal.ta.e.ʁɛ̃/"
 tags: [objet, livre-1, document, intrigue, base]
 source: "Livre 1, p. 63 (PDF)"

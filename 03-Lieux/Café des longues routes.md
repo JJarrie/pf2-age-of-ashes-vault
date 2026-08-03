@@ -2,7 +2,7 @@
 type: lieu
 aliases: []
 phonetique: "ka-fé dé lon-gu rut"
-api: "/ka.fe.de.lɔ̃ɡ.ʁut/"
+api: "/ka.fe de lɔ̃ɡ.ʁut/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 35-37 (PDF)"
 statut: complet

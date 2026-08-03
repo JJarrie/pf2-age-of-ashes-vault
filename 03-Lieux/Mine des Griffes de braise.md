@@ -1,7 +1,7 @@
 ---
 type: lieu
 aliases: ["mine des Griffes de braise", "mine d'or du Mwangi"]
-phonetique: "mine dé grif de brèz"
+phonetique: "mine dé griff de brèz"
 api: "/min de ɡʁif də bʁɛz/"
 tags: [lieu, livre-2, mine]
 source: "Livre 2, p. 46-55 (PDF)"

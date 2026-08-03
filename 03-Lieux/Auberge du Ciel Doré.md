@@ -2,7 +2,7 @@
 type: lieu
 aliases: ["le Ciel Doré", "auberge du Ciel doré"]
 phonetique: "o-bèrj du siel do-ré"
-api: "/o.bɛʁʒ.dy.sjɛl.dɔ.ʁe/"
+api: "/o.bɛʁʒ dy sjɛl dɔ.ʁe/"
 tags: [lieu, livre-4, kovlar, voyageurs, auberge]
 source: "Livre 4, p. 22, 71-72 (PDF)"
 statut: complet

@@ -2,7 +2,7 @@
 type: lieu
 aliases: []
 phonetique: "chan-tié na-val vach-nars-til"
-api: "/ʃɑ̃.tje.na.val.vaʃ.naʁs.til/"
+api: "/ʃɑ̃.tje na.val vaʃ.naʁs.til/"
 tags: [lieu, livre-3, kintargo, site]
 source: "Livre 3, p. 64 (PDF)"
 statut: ébauche

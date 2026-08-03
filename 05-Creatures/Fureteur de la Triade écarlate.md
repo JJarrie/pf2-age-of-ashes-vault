@@ -1,7 +1,7 @@
 ---
 type: creature
 aliases: ["fureteur de la Triade écarlate", "fureteurs de la Triade écarlate"]
-phonetique: "fu-re-teur de la tri-ade é-car-late"
+phonetique: "fu-re-teur de la tri-ad é-kar-lat"
 api: "/fyʁ.tœʁ də la tʁi.jad e.kaʁ.lat/"
 tags: [creature, livre-3, triade-ecarlate, humanoide]
 source: "Livre 3, p. 8-9 (PDF)"

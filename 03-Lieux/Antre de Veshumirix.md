@@ -1,8 +1,8 @@
 ---
 type: lieu
 aliases: ["domaine du dragon"]
-phonetique: "antr deu vé-chu-mi-riks"
-api: "/ɑ̃tʁ.də.ve.ʃy.mi.ʁiks/"
+phonetique: "antr de vé-chu-mi-riks"
+api: "/ɑ̃tʁ də ve.ʃy.mi.ʁiks/"
 tags: [lieu, livre-4, saggorak, donjon, dragon]
 source: "Livre 4, p. 54-59 (PDF)"
 statut: complet

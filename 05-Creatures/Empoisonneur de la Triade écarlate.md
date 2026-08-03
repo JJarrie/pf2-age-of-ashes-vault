@@ -1,7 +1,7 @@
 ---
 type: creature
 aliases: ["empoisonneur de la Triade écarlate", "empoisonneurs de la Triade écarlate"]
-phonetique: "an-poi-zo-neur de la tri-ade é-car-late"
+phonetique: "an-poi-zo-neur de la tri-ad é-kar-lat"
 api: "/ɑ̃.pwa.zɔ.nœʁ də la tʁi.jad e.kaʁ.lat/"
 tags: [creature, livre-3, triade-ecarlate, gnoll]
 source: "Livre 3, p. 41 (PDF)"

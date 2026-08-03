@@ -2,7 +2,7 @@
 type: lieu
 aliases: ["Colonne draconique noire", "A5"]
 phonetique: "ko-lon nwar"
-api: "/kɔ.lɔn.nwaʁ/"
+api: "/kɔ.lɔn nwaʁ/"
 tags: [lieu, livre-2, colonne-draconique, hex-crawl]
 source: "Livre 2, p. 33 (PDF)"
 statut: ébauche

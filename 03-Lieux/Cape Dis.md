@@ -2,7 +2,7 @@
 type: lieu
 aliases: []
 phonetique: "kap diss"
-api: "/kap.dis/"
+api: "/kap dis/"
 tags: [lieu, livre-3, corbel, site]
 source: "Livre 3, p. 60 (PDF)"
 statut: ébauche
