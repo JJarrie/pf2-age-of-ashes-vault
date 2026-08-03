@@ -24,6 +24,11 @@ parent:
 - **[[Chapitre 1 — En quête de la Cité du commerce]]** : les PJ suivent la piste de l'antiquaire enlevé **[[Benneb]]** vers Katapesh.
 - **[[Chapitre 2 — La triple défaite]]** : enquête en ville, contacts de **[[Satla Kivarn]]**, puis assaut de la Cité du commerce de la Triade (7 tâches, trois chefs).
 
+## Lieux notables
+- **[[Oasis dorée]]** — auberge de la Ville intérieure où [[Satla Kivarn]] loge les PJ.
+- **[[Scarabée doré]]** — maison de jeu des docks, repaire de sbires de la Triade écarlate.
+- **[[La Brebis d'argent]]** — fonderie de [[Mekrem Oagli]], ruinée par la Triade écarlate.
+
 ## Secrets (MJ)
 - La véritable tête de la Triade, **[[Uri Zandivar]]**, n'est lui-même qu'un **pion de [[Mengkare]]** ([[Le secret de Mengkare]]).
 

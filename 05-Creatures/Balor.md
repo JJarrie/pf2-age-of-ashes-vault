@@ -10,7 +10,7 @@ traits: [démon, chaotique, mauvais]
 
 # Balor
 
-> Démon envoyé par la **[[Manifestation de Dahak]]** — son sbire le plus puissant — pour intercepter les habitants de **[[Brèchemont]]** qui tentent de fuir la ville durant la troisième vague de la tempête draconique (**Événement 8 — La rage du balor**). **Créature 20.** *(Bloc : Bestiaire p. 75 ; Init. Perception +36.)*
+> Démon envoyé par la **[[Manifestation de Dahak]]** — son sbire le plus puissant — pour intercepter les habitants de **[[Brèchemont]]** qui tentent de fuir la ville durant la deuxième vague de la tempête draconique (**Événement 8 — La rage du balor**). **Créature 20.** *(Bloc : Bestiaire p. 75 ; Init. Perception +36.)*
 
 ## Bloc de stats
 - **Niveau** : 20
@@ -24,5 +24,5 @@ traits: [démon, chaotique, mauvais]
 
 ## Apparaît dans
 - Lieu : [[Brèchemont]]
-- Rencontre : assaut de la tempête draconique — Événement 8 (troisième vague), [[Chapitre 3 — Cendres]]
+- Rencontre : assaut de la tempête draconique — Événement 8 « La rage du balor » (Vague 2, Modérée 18), [[Chapitre 1 — Les secrets des aiudaras]]
 - Fil rouge : [[Manifestation de Dahak]] · [[Dahak]]

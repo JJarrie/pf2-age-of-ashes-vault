@@ -14,7 +14,7 @@ faction: "[[Triade écarlate]]"
 > **Seconde de la [[Triade écarlate]]** (sous Uri Zandivar) et **prêtresse naine de Droskar**. Cerveau des complots du Livre 4 : elle a quitté Katapesh pour l'**[[Ombreterre]]**, forgé une alliance avec les **duergars** et le **dragon [[Veshumirix]]**, et sape **[[Kovlar]]** de l'intérieur.
 
 ## Rôle dans la campagne (MJ)
-- **A récupéré l'éclat de l'[[orbe des dragons d'or]]** auprès de [[Veshumirix]] (envoyé à Katapesh) en lui promettant esclaves, richesses **et des indices pour libérer une manifestation de [[Dahak]]**.
+- **A récupéré l'[[Éclat d'orbe|éclat de l'orbe des dragons d'or]]** auprès de [[Veshumirix]] (envoyé à Katapesh) en lui promettant esclaves, richesses **et des indices pour libérer une manifestation de [[Dahak]]**.
 - **Sabote Kovlar** : elle a **corrompu le maçon Kolarun Cisèlepierre** (« Cœur de la montagne ») en lui promettant de le faire passer pour un **roi-héros** — sans lui dire qu'elle laissera Veshumirix ravager la ville.
 - Tient une **Forge cachée** (Triade) et complote depuis Saggorak (Vieil atelier). Détenait la **clef du portail du Crépuscule** (Livre 3).
 

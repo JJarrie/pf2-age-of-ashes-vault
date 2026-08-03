@@ -16,7 +16,7 @@ faction: ordre fraternel de l'Enclume
 ## La machination (MJ)
 - **[[Jelek Jaziman]]** lui a commandé (petit acompte) des échantillons de **djezet** — un métal céleste **requis pour réparer l'[[orbe des dragons d'or]]** — puis a exigé de l'acheter à **vil prix**. Mekrem, insulté, a **refusé**.
 - Par vengeance, Jelek a lancé deux sbires, **Weyir** et **Aanam al-Jebir**, pour le **ruiner** : clients effrayés, livraisons volées/sabotées, puis **fausses accusations** (marché noir de minerais toxiques, extorsion de la guilde). L'**ordre fraternel de l'Enclume** l'a alors lâché.
-- Au début du chapitre, la **Garde zéphyr** vient saisir sa boutique (**La Brebis d'argent**) pour dettes. Honteux, il n'ose demander de l'aide — mais sa fille de 10 ans, **Ansa**, alerte Satla.
+- Au début du chapitre, la **Garde zéphyr** vient saisir sa boutique (**[[La Brebis d'argent]]**) pour dettes. Honteux, il n'ose demander de l'aide — mais sa fille de 10 ans, **Ansa**, alerte Satla.
 
 ## La tâche des PJ
 - **Prouver son innocence** en réunissant des indices sur les agents de la Triade (**≥ 9 indices = succès automatique**), fouille de la boutique (Artisanat DD 30), etc. Sa déchéance a commencé le lendemain de son refus face à Jelek.

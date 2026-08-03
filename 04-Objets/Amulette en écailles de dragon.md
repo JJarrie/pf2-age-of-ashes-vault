@@ -23,8 +23,8 @@ Objet rare, enchantement investi, porté (encombrement —).
 - **Activation** sur ordre ; 1/jour ; dégage une aura de présence terrifiante (rayon 18 m, Volonté DD 34) contre tous les ennemis alentour.
 
 ## Où le trouver
-- Lieu : [[Saggorak]] (trésors des ruines)
-- Détenu par : [[ ]]
+- Lieu : [[Saggorak]] (trésors des ruines) — objet de la liste des « Trésors de Saggorak » de la boîte à outils du livre, sans salle ni gardien précis assigné dans le texte source
+- Détenu par : aucun porteur nommé — à placer librement par le MJ (ex. parmi le butin de l'un des repaires de Saggorak, voir [[Chapitre 3 — Au cœur de la cité hantée]])
 
 ## Secrets (MJ)
 

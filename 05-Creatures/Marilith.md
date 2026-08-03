@@ -10,7 +10,7 @@ traits: [démon, chaotique, mauvais]
 
 # Marilith
 
-> Démone à torse humanoïde et corps de serpent multi-bras invoquée par la **[[Manifestation de Dahak]]** lors de l'**Événement 3 — La déchirure de la réalité**, pendant l'assaut de la **[[Citadelle d'Altaérein]]** (première vague de la tempête draconique). **Créature 17.** *(Bloc : Bestiaire p. 74 ; Init. Perception +30.)*
+> Démone à torse humanoïde et corps de serpent multi-bras invoquée par la **[[Manifestation de Dahak]]** lors de l'**Événement 3 — La déchirure de la réalité**, pendant l'assaut de la **[[Citadelle d'Altaérein]]** (première vague de la tempête draconique, **Chapitre 1 — Les secrets des aiudaras**). **Créature 17.** *(Bloc : Bestiaire p. 74 ; Init. Perception +30.)*
 
 ## Bloc de stats
 - **Niveau** : 17
@@ -23,5 +23,5 @@ traits: [démon, chaotique, mauvais]
 
 ## Apparaît dans
 - Lieu : [[Citadelle d'Altaérein]]
-- Rencontre : assaut de la tempête draconique — Événement 3, [[Chapitre 3 — Cendres]]
+- Rencontre : assaut de la tempête draconique — Événement 3 « La déchirure de la réalité » (Vague 1, Faible 18), [[Chapitre 1 — Les secrets des aiudaras]]
 - Fil rouge : [[Manifestation de Dahak]] · [[Dahak]]

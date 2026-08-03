@@ -18,7 +18,7 @@ parent: Anneau d'Alséta
 
 ## Topologie
 - **F1** — plate-forme centrale à **5 arches** (une par portail survivant) ; sortie par imagination. **3 vazgorlus** *(Créature 20)*.
-- **F2 La demeure de Candlaron** — clairière + maison ; l'**[[Écho de Candlaron]]** *(Créature 21)*, hôte amical devenu hostile après 3 nodules purifiés.
+- **F2 [[La demeure de Candlaron]]** — clairière + maison ; l'**[[Écho de Candlaron]]** *(Créature 21)*, hôte amical devenu hostile après 3 nodules purifiés.
 - **5 nodules** (G-K), chacun rejouant un **livre** de la campagne. Les **purifier** confère des **bonus permanents** :
   - **G Joyaux** [L4] — **[[Ilgreth]]** *(Cr 20)* → anti-contrôle mental.
   - **H Crépuscule** [L5] — 3 Xotanis *(Cr 20)* → résistance feu.

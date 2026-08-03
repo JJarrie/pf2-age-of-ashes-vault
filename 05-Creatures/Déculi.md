@@ -24,5 +24,5 @@ traits: [peu courant, nm, bête]
 Se cache dans son sanctuaire des ombres pour observer sans être vu, puis en jaillit pour une attaque des ombres surprise. Évite la lumière magique, qui lui bloque l'accès à son refuge extradimensionnel.
 
 ## Apparaît dans
-- Lieu : [[Ombreterre]] (fissures et cavernes)
-- Rencontre : [[ ]]
+- Lieu : [[Ombreterre]] (habitat naturel, fissures et cavernes) — rencontré en jeu au **Hall des géants voraces**, le complexe d'entrée de **[[Saggorak]]** depuis les tunnels de [[Kovlar]]
+- Rencontre : embusqué aux côtés d'une paire de **[[Gug|gugs]]** au Hall des géants voraces (zones B1-B5, pas encore détaillées individuellement dans ce vault) ; fuit se réfugier dans son sanctuaire d'ombre s'il tombe sous le quart de ses PV — voir [[Chapitre 3 — Au cœur de la cité hantée]]

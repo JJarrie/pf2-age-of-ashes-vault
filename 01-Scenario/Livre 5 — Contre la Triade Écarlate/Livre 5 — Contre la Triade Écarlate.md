@@ -27,7 +27,7 @@ Après l'Ombreterre, les PJ activent le **portail du Crépuscule** de l'[[Anneau
 2. **[[Chapitre 2 — La triple défaite]]** — *PDF p. 18-51* — À **[[Katapesh]]**, mini-jeu politique : rallier **10 des 14 guildes** (via **7 tâches**) pour faire **condamner la Triade** au Conseil des guildes. (niv. 15→17)
 3. **[[Chapitre 3 — Raid contre la pyramide rouge]]** — *PDF p. 52-65* — Assaut de la **pyramide rouge** (salles C1–C23), affrontement final contre **[[Uri Zandivar]]** et découverte du plan de Mengkare. (niv. 17)
 
-**Annexes** : *Écologie des sorcewyrds* (p. 67-72) · *L'aiudara perdue* (p. 73-78, 4 portails supplémentaires de l'[[aiudara]]) · Boîte à outils (stat blocks, [[Uri Zandivar]] p. 94 ; p. 79+).
+**Annexes** : *Écologie des sorcewyrds* (p. 67-72, dont [[Ulutuar]]) · *L'aiudara perdue* (p. 73-78, 4 portails supplémentaires de l'[[aiudara]], dont [[Redkir Hoqua]] à Timal) · Boîte à outils (stat blocks, [[Uri Zandivar]] p. 94 ; p. 79+).
 
 ## Progression *(p. 3)*
 - Début **niveau 15** · montée en puissance au fil de la triple défaite · fin **niveau 17**. Pour **4 personnages**.
@@ -73,4 +73,5 @@ views:
 
 ## Liens
 - Précédent : [[Livre 4 — Les Flammes de la Cité Hantée]] · Suivant : [[Livre 6 — Promesses Brisées]]
+- Boîte à outils : [[Boîte à outils du Livre 5]]
 - Campagne : [[Âge des Cendres — Tableau de bord]] · Sommaire : [[Sommaires des livres]]

@@ -14,7 +14,7 @@ parent: "[[Kovlar]]"
 
 ## Zones & rôle
 C1 entrée · C2 bureau (**preuves** contre Cisèlepierre) · C3 baraquements · C4 cellules · C5 réserve. *(Sérieuse 13)*
-- Prisonnière : **Algret** (espionne de la guilde des armes) → libérée, elle **démasque Cisèlepierre**.
+- Prisonnière : **[[Algret]]** (espionne de la guilde des armes) → libérée, elle **démasque Cisèlepierre**.
 - Si les PJ deviennent hors-la-loi, Cisèlepierre les y fait envoyer (scénario d'évasion).
 
 ## Liens

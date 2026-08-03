@@ -39,15 +39,15 @@ Ancien complexe événementiel contre le mur de **[[Saggorak]]**, repaire d'un *
 En sortant, les PJ entrent dans **[[Saggorak]]** (ville sombre, morts-vivants). L'éclaireuse **[[Parjil Longuetresse]]** (naine, prêtresse de **Magrim**) les hèle : si héros, elle les guide vers **[[Kovlar]]** (~1 h) pour alerter la **cour des Régents**. Elle est **surprise** par l'existence de l'aiudara et par la rumeur d'un **roi-dragon** / de la [[Triade écarlate]].
 
 ## Rencontres (récap)
-| Lieu | Rencontre | Diff. |
-|---|---|---|
-| Relais | [[Talamira]] + Cristaux gémissants | Sérieuse 12 + Danger 13 |
-| A1 | 2 [[Cristal carnivore]] | Modérée 12 |
-| A2 | Ver pourpre d'élite | Modérée 12 |
-| B1 | 2 [[Gug]] + déculi | Modérée 12 |
-| B2 | 3 [[Gug]] + Toile cendrée | Modérée 12 |
-| B4 | Grikkitog | Modérée 12 |
-| B5 | [[Gug|Xevalorg]] + 3 [[Gug]] | Sérieuse 12 |
+| Lieu   | Rencontre                          | Diff.                   |             |
+| ------ | ---------------------------------- | ----------------------- | ----------- |
+| Relais | [[Talamira]] + Cristaux gémissants | Sérieuse 12 + Danger 13 |             |
+| A1     | 2 [[Cristal carnivore]]            | Modérée 12              |             |
+| A2     | Ver pourpre d'élite                | Modérée 12              |             |
+| B1     | 2 [[Gug]] + déculi                 | Modérée 12              |             |
+| B2     | 3 [[Gug]] + Toile cendrée          | Modérée 12              |             |
+| B4     | Grikkitog                          | Modérée 12              |             |
+| B5     | [[Gug\|Xevalorg]] + 3 [[Gug]]      | Sérieuse 12              |             |
 
 ## PNJ impliqués
 - Alliés/neutres : [[Talamira]] (repos) · [[Parjil Longuetresse]] (guide) · [[Bouchemorte]] (info)

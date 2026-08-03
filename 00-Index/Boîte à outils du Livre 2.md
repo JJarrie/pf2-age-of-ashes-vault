@@ -23,11 +23,11 @@ statut: complet
 - **[[Gestion de la citadelle d'Altaérein]]** (p. 72-75) — réparations basiques et améliorations de la [[Citadelle d'Altaérein]].
 
 ## Trésors propres au livre (p. 71)
-- Charme d'œil de dragon — objet 7, divination, 360 po.
+- [[Charme d'œil de dragon]] — objet 7, divination, 360 po.
 - **[[Éclipse]]** — objet 8, unique, clef du portail des Songes de l'[[Anneau d'Alséta]].
 
 ## Blocs de stats propres au livre (pages citées dans les notes créatures/PNJ)
-- [[Belmazog]] p. 76 · [[Nketiah]] p. 78 · Asanbosam p. 80 · [[Bida]] p. 81 · [[Biloko]] p. 82 · [[Charau-ka]] p. 84 · [[Grippli]] p. 86 · Kishi p. 88 · Mokélé-mbembé p. 90 · [[Sabosan]] p. 91 · Sève vivante p. 91.
+- [[Belmazog]] p. 76 · [[Nketiah]] p. 78 · [[Asanbosam]] p. 80 · [[Bida]] p. 81 · [[Biloko]] p. 82 · [[Charau-ka]] p. 84 · [[Grippli]] p. 86 · Kishi p. 88 · [[Mokélé-mbembé]] p. 90 · [[Sabosan]] p. 91 · [[Sève vivante]] p. 91.
 
 ## Liens
 - Livre : [[Livre 2 — La Secte des Braises]] · Accueil : [[Âge des Cendres — Tableau de bord]]

@@ -18,7 +18,7 @@ statut: complet
 ## Membres notables
 - **Angruul** et **Morvithis** — rencontrent personnellement les PJ après le Conseil des guildes pour leur demander secrètement d'attaquer la **[[Pyramide rouge]]**, de neutraliser la **[[Triade écarlate]]** et de sauver leur collègue enlevé.
 - **[[Tsandarkon]]** — membre mineur des maîtres du Pacte, enlevé par la Triade écarlate pour couvrir sa fuite ; sa libération est l'objectif du **[[Chapitre 3 — Raid contre la pyramide rouge]]**.
-- **Jivnar**, **Krimiltuk** — cités comme co-fondateurs, non développés davantage dans le texte.
+- **[[Jivnar]]**, **[[Krimiltuk]]** — cités comme co-fondateurs, non développés davantage dans le texte.
 
 ## Ressources & influence
 - Créateurs des **[[Aluum|aluums]]**, imposantes créatures artificielles servant de gardes du corps et de force de l'ordre à Katapesh, contrôlées par des **charmes d'aluum**.

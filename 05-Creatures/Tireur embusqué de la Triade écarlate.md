@@ -10,7 +10,7 @@ traits: [elfe, humain, humanoïde]
 
 # Tireur embusqué de la Triade écarlate
 
-> **Archers d'élite** de la **[[Triade écarlate]]**. Au **poste de guet (J12)** de la [[Carrière d'Ombrété]] : deux sœurs demi-elfes, **Iavva et Lemma**, dévouées à [[Laslunn]]. **Créature 11.** *(Bloc imprimé p. 56-59 ; Init. via Perception +23.)*
+> **Archers d'élite** de la **[[Triade écarlate]]**. Au **poste de guet (J12)** de la [[Carrière d'Ombrété]] : deux sœurs demi-elfes, **[[Iavva et Lemma|Iavva et Lemma]]**, dévouées à [[Laslunn]]. **Créature 11.** *(Bloc imprimé p. 56-59 ; Init. via Perception +23.)*
 
 ## Bloc (extraits)
 - NM, Moyenne, elfe/humain. Discrétion +23, Vol +21. **CA** 32 ; **PV** 195.

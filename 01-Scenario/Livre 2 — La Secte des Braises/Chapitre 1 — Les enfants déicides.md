@@ -28,7 +28,7 @@ niveaux: 5-6
 Marche de 15 km jusqu'à **[[Akrivel]]** ; accueil par **[[Nketiah]]** (linguiste, fille de Jahsi). Les elfes préparent un **festin d'hospitalité**.
 - **Système de points d'influence (PI)** sur le **clan du Léopard** (max 25 → *anneau de résistance au feu* léopard). PNJ clés à rallier : **[[Jahsi]]** (amical), **[[Nketiah]]** (indifférente), **[[Akosa]]** (inamical). *(voir [[Ekujae]] pour le détail du système)*
 - **Événements** (avant/pendant le festin) :
-  1. *Jeu dansant (daikada)* — Mauuko & Senyo, puis Kadija & Kuakae.
+  1. *Jeu dansant (daikada)* — [[Mauuko et Senyo]], puis Kadija & Kuakae.
   2. *L'approbation d'[[Harriet]]* — la lionne qui se prend pour un léopard (Nature DD 15/20/25).
   3. *Chasser pour manger* — avec **[[Akosa]]** (chasse en 3 phases).
   4. *Les jumelles léopards* — audience avec **[[Ose Panin et Ose Atsu]]** (démonstration de talent ; *dague en fer froid de frappe changeante +1*).

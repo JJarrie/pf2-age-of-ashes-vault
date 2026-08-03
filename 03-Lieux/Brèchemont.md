@@ -26,11 +26,11 @@ Ville prospère et amicale (majorité d'humains, avec nains, demi-elfes et gnome
 - **Milice** (~50 gardes), commandée par **Wilford Lavendil** (demi-elfe, LB).
 
 ## Religion
-Peu prégnante ; congrégations de **Cayden Cailéan** (*Au tonneau de Cayden*), **Desna** (*Grande maison des Rêves*), **Shélyn** (*Sourire de Shélyn* / guilde des artisans). **Asmodeus** discret (héritage des Chevaliers infernaux ; **secret de la [[Conseil de Brèchemont|Maison Posandi]]**). Tolérance générale envers les aventuriers de tout culte.
+Peu prégnante ; congrégations de **Cayden Cailéan** (*Au tonneau de Cayden*), **Desna** (**[[La grande maison des Rêves|Grande maison des Rêves]]**), **Shélyn** (**[[Le Sourire de Shélyn|Sourire de Shélyn]]** / guilde des artisans). **Asmodeus** discret (héritage des Chevaliers infernaux ; **secret de la [[Conseil de Brèchemont|Maison Posandi]]**). Tolérance générale envers les aventuriers de tout culte.
 
 ## Lieux notables (carte, p. 64-71)
 - **Déjà documentés** : [[Hôtel de ville de Brèchemont]] (3) · [[Cercle des fontaines]] (8) · [[Oreille confite]] (10) · [[Maison du bel ouvrage]] (13, boutique de [[Voz Lirayne]]) · [[Répit du magicien]] (17).
-- **Autres** : (1) Archives de Brèchemont — archiviste *Jorell Crocnoir* · (2) Scierie de la Brèche · (4) Au tonneau de Cayden (temple/taverne) · (5) Fourrures de la forêt Écarlate (tailleur) · (6) Grande maison des Rêves (temple de Desna) · (7) Complainte de Lamond (soupe populaire) · (9) Morgue de Morta — *Morta Valaskin*, colporteuse de rumeurs · (11) Maison Posandi (briqueterie — **adeptes secrets d'Asmodeus**) · (12) Hacher et Menu (bazar/forge) · (14) Le Sourire de Shélyn (guilde des artisans) · (15) Maçonnerie de Sailledent · (16) Chariots et roues de Vusker (charron).
+- **Autres** : (1) [[Archives de Brèchemont]] — archiviste *Jorell Crocnoir* · (2) [[Scierie de la Brèche]] · (4) [[Au tonneau de Cayden]] (temple/taverne) · (5) [[Fourrures de la forêt Écarlate]] (tailleur) · (6) [[La grande maison des Rêves|Grande maison des Rêves]] (temple de Desna) · (7) [[Complainte de Lamond]] (soupe populaire) · (9) [[Morgue de Morta]] — *Morta Valaskin*, colporteuse de rumeurs · (11) Maison Posandi (briqueterie — **adeptes secrets d'Asmodeus**) · (12) [[Hacher et Menu]] (bazar/forge) · (14) [[Le Sourire de Shélyn]] (guilde des artisans) · (15) Maçonnerie de Sailledent · (16) [[Chariots et roues de Vusker]] (charron).
 
 ## Rencontres & dangers
 - **Chapitre 1** : incendie criminel de l'[[Hôtel de ville de Brèchemont|hôtel de ville]] (voir [[Chapitre 1 — Les élus du conseil]]).

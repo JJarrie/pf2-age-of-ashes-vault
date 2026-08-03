@@ -15,7 +15,7 @@ niveaux: 12-15
 > Pages du **PDF** (imprimé −2). Suite de [[Livre 3 — Brûlons Demain]].
 
 ## Contexte (MJ) *(p. 6-8)*
-- **[[Saggorak]]** : royaume nain fondé en 1559 AR (Saggorn le Saint), assiégé et affamé par les orcs ; ses morts se sont **relevés** et défendent la cité sous le roi mort-vivant **[[Harral]]**. Le général **Khaddon** en a nettoyé le quartier sud pour fonder **[[Kovlar]]** (nains vivants, cohabitation paisible avec les morts).
+- **[[Saggorak]]** : royaume nain fondé en 1559 AR ([[Saggorn le Saint]]), assiégé et affamé par les orcs ; ses morts se sont **relevés** et défendent la cité sous le roi mort-vivant **[[Harral]]**. Le général **Khaddon** en a nettoyé le quartier sud pour fonder **[[Kovlar]]** (nains vivants, cohabitation paisible avec les morts).
 - **[[Veshumirix]]** (dragon de magma, frère envieux de Moschabbatt) a récupéré un **éclat de l'orbe** lors de l'éruption de la faille de **Droskar**, eu une **vision de [[Dahak]]**, puis conquis Saggorak : il a **tué Harral**, volé sa **couronne** (qui commande les morts-vivants) et veut conquérir Kovlar.
 - **[[Ilssrah Ambromel]]** (2ᵉ de la Triade, **prêtresse de Droskar**) a **négocié l'éclat** (déjà envoyé à Katapesh) en promettant à Veshumirix des esclaves, des richesses et… des indices pour **libérer une manifestation de Dahak**. Elle s'allie aux **duergars** et sabote Kovlar (corrompt le maçon **Kolarun Cisèlepierre**).
 
@@ -73,4 +73,5 @@ views:
 
 ## Liens
 - Précédent : [[Livre 3 — Brûlons Demain]] · Suivant : [[Livre 5 — Contre la Triade Écarlate]]
+- Boîte à outils : [[Boîte à outils du Livre 4]]
 - Campagne : [[Âge des Cendres — Tableau de bord]] · Sommaire : [[Sommaires des livres]]

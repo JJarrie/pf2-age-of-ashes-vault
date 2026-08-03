@@ -13,10 +13,10 @@ statut: complet
 ## Description & objectifs
 - Formé pendant la rébellion qui a donné naissance au Corbel indépendant, il **remplace l'ancienne Cour de la Monnaie** de la ville.
 - Se réunit actuellement à la Chambre des comptes en attendant la fin des rénovations du **Temple du Peuple** (siège prévu du gouvernement, sur la Colline du Temple).
-- A voté la réouverture de la **Maison de la Vérité et de la Clarté**, geste symbolique marquant la fin de la justice thrunite à Kintargo.
+- A voté la réouverture de la **[[Maison de la Vérité et de la Clarté]]**, geste symbolique marquant la fin de la justice thrunite à Kintargo.
 
 ## Membres notables
-- **Jilia Bainilus** — domina du Corbel, ancienne seigneur-maire de Kintargo, épaulée par le conseil.
+- **[[Jilia Bainilus]]** — domina du Corbel, ancienne seigneur-maire de Kintargo, épaulée par le conseil.
 
 ## Ressources & influence
 Rassemble la noblesse et les grandes fortunes du Corbel ; autorité politique et symbolique majeure sur Kintargo et la nation.
@@ -28,5 +28,5 @@ Rassemble la noblesse et les grandes fortunes du Corbel ; autorité politique et
 
 ## Liens
 - Lieux : [[Kintargo]] · [[Corbel]]
-- Dirigeante : Jilia Bainilus · Adversaire de : [[Triade écarlate]]
+- Dirigeante : [[Jilia Bainilus]] · Adversaire de : [[Triade écarlate]]
 - Apparaît dans : [[Chapitre 3 — La carrière sans issue]]

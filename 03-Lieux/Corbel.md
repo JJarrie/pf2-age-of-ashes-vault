@@ -15,7 +15,7 @@ parent: ""
 ## Repères (MJ)
 - Capitale : **[[Kintargo]]** (la « Cité d'argent »), dirigée par le **conseil d'Argent**.
 - Coincée entre le **Nidal** (nord-est) et le **Chéliax** (sud) ; tensions politiques.
-- Villes : **[[Cap cyprès]]** (nord, près de la frontière nidalaise), Vyre, Pierreblanche. Montagnes de **Ménador** au sud (carrière d'Ombrété, ch. 3).
+- Villes : **[[Cap cyprès]]** (nord, près de la frontière nidalaise), **[[Vyre]]**, Pierreblanche. Autres lieux du gazetier : **[[Marprofonde]]** (île-prison désaffectée) et les **[[Plaines Septentrionales]]** (fermes frontalières du Nidal). Montagnes de **Ménador** au sud (carrière d'Ombrété, ch. 3).
 - Base du **[[Réseau Campanule]]** (abolitionnistes halfelins).
 
 ## Rôle dans la campagne

@@ -16,7 +16,7 @@ statut: complet
 - Aujourd'hui menés par **Shensen**, la plus célèbre vedette de l'**Opéra de Kintargo**, qui leur sert de base d'opérations.
 
 ## Membres notables
-- **Shensen** — vedette de l'[[Opéra de Kintargo]], cheffe actuelle des Corbeaux d'argent.
+- **[[Shensen]]** — vedette de l'[[Opéra de Kintargo]], cheffe actuelle des Corbeaux d'argent.
 
 ## Ressources & influence
 Base opérationnelle à l'Opéra de Kintargo ; réseau de résistants aguerris, héros de l'indépendance du Corbel.

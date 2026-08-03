@@ -23,7 +23,7 @@ faction: "[[Ekujae]]"
 - Sa romance avec **[[Akosa]]** est le cœur de l'*Événement 5* (les entremetteurs).
 
 ## Secrets (MJ)
-- Veuf de **Hiruth** (mère de Nketiah, clan de la Rivière) ; se sent « déloyal » à l'idée d'aimer Akosa.
+- Veuf de **[[Hiruth]]** (mère de Nketiah, clan de la Rivière) ; se sent « déloyal » à l'idée d'aimer Akosa.
 
 ## Bloc de stats
 **Jahsi — Créature 8, unique, NB, Moyenne, elfe, humanoïde.** Héros elfe, champion de Yuelral. *(p. 11)*

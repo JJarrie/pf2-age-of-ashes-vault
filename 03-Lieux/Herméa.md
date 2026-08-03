@@ -14,7 +14,7 @@ parent:
 
 ## Présentation
 - Île isolée de la **mer de Vapeur**, richissime, où **[[Mengkare]]** sélectionne et éduque des humains de génération en génération (Uri et **[[Emaliza]]** en sont issus).
-- **Promesse** : capitale-utopie, régie par le **contrat de citoyenneté** (compulsion magique qui donne à Mengkare autorité sur chaque habitant). Gouvernée par le **conseil de l'Illumination** (13 membres, dont **[[Emaliza]]** présidente et **[[Inizra Arumélo]]** capitaine des gardes). Cœur politique : la **[[Citadelle Dorée]]**.
+- **Promesse** : capitale-utopie, régie par le **contrat de citoyenneté** (compulsion magique qui donne à Mengkare autorité sur chaque habitant). Gouvernée par le **[[Conseil de l'Illumination]]** (13 membres, dont **[[Emaliza]]** présidente et **[[Inizra Arumélo]]** capitaine des gardes). Cœur politique : la **[[Citadelle Dorée]]**.
 - **[[Mengkare]] a fondé la [[Triade écarlate]]** comme antenne de recrutement de la Glorieuse Entreprise ; l'organisation a dégénéré en réseau esclavagiste sous **[[Uri Zandivar]]**.
 
 ## Promesse au Livre 6 (MJ) *(p. 22-51)*
@@ -23,7 +23,7 @@ parent:
 
 ## Lieux importants *(gazetier p. 69-78)*
 - **Montagnes Altinar** — chaîne abritant l'**[[Antre de Mengkare]]** (et le portail de la Vengeance).
-- **Île des Deux Arbres**, **forêt de Rortinos** — sites de l'île.
+- **[[L'île des Deux Arbres|Île des Deux Arbres]]**, **forêt de Rortinos** — sites de l'île.
 
 ## Secrets (MJ)
 - L'antre de Mengkare recèle le **portail de la Vengeance** (aiudara où est emprisonnée la manifestation de **[[Dahak]]**).

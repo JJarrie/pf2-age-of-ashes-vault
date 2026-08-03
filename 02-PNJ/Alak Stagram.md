@@ -25,7 +25,7 @@ faction: "[[Chevaliers infernaux]]"
 
 ## Améliorer son attitude (départ : indifférent) *(p. 22)*
 - Lui donner les **insignes de l'ordre de la Pointe** (A6) → amicale.
-- Lui donner le **livre de son père** (*Chevalier infernal T. Stagram*, trouvé en A16) → serviable.
+- Lui donner le **livre de son père** (*[[T. Stagram|Chevalier infernal T. Stagram]]*, trouvé en A16) → serviable.
 - Lui rendre/signaler le **tableau signé R. Stagram** (son arrière-grand-oncle, en B3) → +1 échelon. *(+80 PX)*
 - Lui rendre son **anneau sigillaire** → serviable / +1 échelon.
 - **3 blagues/sarcasmes** appropriés (sans irrespect envers l'ordre) → amicale sans test.

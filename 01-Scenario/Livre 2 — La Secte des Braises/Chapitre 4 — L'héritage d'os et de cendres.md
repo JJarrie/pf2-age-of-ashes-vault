@@ -18,7 +18,7 @@ niveaux: 8
 Dôme prismatique protégeant la forteresse, alimenté par les **8 colonnes** (voir [[Chapitre 2 — Les colonnes de la ruine]]). Chaque colonne détruite **retire une couleur**. **Traverser physiquement** l'enveloppe encore active = subir toutes les couleurs restantes (DD 32). Téléportation OK. *(+120 PX à la 1ʳᵉ traversée.)* [[Belmazog]] peut la lever/rétablir depuis C9.
 
 ## Zones C1–C9
-- **C1 L'approche** *(Sérieuse 8)* — marais ; le deinosuchus **Doux-croc** (Créature 9) ; 6 **oracles du marais bourbiérins d'élite** (Créature 4) sur les palissades. *(épargner Doux-croc : +1 PI)*
+- **C1 L'approche** *(Sérieuse 8)* — marais ; le deinosuchus **[[Doux-croc]]** (Créature 9) ; 6 **oracles du marais bourbiérins d'élite** (Créature 4) sur les palissades. *(épargner Doux-croc : +1 PI)*
 - **C2 Entrée principale** *(Modérée 8)* — **golem d'argile** (Créature 10, don de la [[Triade écarlate]]) ; Duperie pour se déguiser en cultiste.
 
 > [!tip] Ajustement (Guide de fixing)

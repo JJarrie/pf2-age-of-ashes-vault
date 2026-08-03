@@ -45,19 +45,19 @@ Carte d'hexagones (15 km/hex, jungle = terrain difficile). Activité d'intermèd
 
 - **A1 [[Akrivel]]** · **A2 [[Temple de Kétéphys]]** (ch. 1).
 - **A3 Mineurs kobolds** — 8 **éclaireurs kobolds** (Créature 1) empoisonnés à l'arsenic, en fuite de la mine. Les soigner → infos (mine, [[Hezle]], nom secret *Écailles épineuses*). *(+80 PX)*
-- **A4 Le peuple des Éléphants** *(Sérieuse 6)* — village incendié ; 2 **éléphantes** (Créature 7, *Bestiaire* p.149) protègent le vieux **Edka** coincé sous une poutre. **Ne pas tuer** (−3 PI).
-- **A5 Colonne noire** *(Sérieuse 6)* — **[[Racharak]]** (charau-ka dragon « rejeton de Dahak », Créature 8). *Voir ajustement dans la fiche [[Racharak]].*
+- **A4 Le peuple des Éléphants** *(Sérieuse 6)* — village incendié ; 2 **éléphantes** (Créature 7, *Bestiaire* p.149) protègent le vieux **[[Edka]]** coincé sous une poutre. **Ne pas tuer** (−3 PI).
+- **A5 [[Colonne noire]]** *(Sérieuse 6)* — **[[Racharak]]** (charau-ka dragon « rejeton de Dahak », Créature 8). *Voir ajustement dans la fiche [[Racharak]].*
 - **A6 L'ange lié à la terre** *(Modérée 6)* — le kishi **[[Itoro]]** (Créature 8) traîne l'ange **[[Chioma]]** (Créature 6) dans un sac. Sauver l'ange = allié.
-- **A7 Colonne bleue** *(Modérée 6)* — l'« archéologue » **[[Gerhard Pendergast]]** (Créature 8) a déterré la colonne.
-- **A8 Colonne verte** *(Sérieuse 6)* — 2 **drakes de la jungle** (Créature 6, *Bestiaire* p.132).
-- **A9 Colonne indigo** *(Sérieuse 6)* — 4 **gripplis** (archers Créature 3, orateur végétal Créature 5) **contrôlés** par la colonne (Deviner DD 10) ; la détruire les libère.
+- **A7 [[Colonne bleue]]** *(Modérée 6)* — l'« archéologue » **[[Gerhard Pendergast]]** (Créature 8) a déterré la colonne.
+- **A8 [[Colonne verte]]** *(Sérieuse 6)* — 2 **drakes de la jungle** (Créature 6, *Bestiaire* p.132).
+- **A9 [[Colonne indigo]]** *(Sérieuse 6)* — 4 **gripplis** (archers Créature 3, orateur végétal Créature 5) **contrôlés** par la colonne (Deviner DD 10) ; la détruire les libère.
 - **A10 Une ruine gênante** *(Sérieuse 6)* — **[[Gerhard Pendergast]]** veut **dynamiter** un temple **Shimye-Magalla** (Desna/Gozreh) avec 3 **bombes de poudre noire** (danger 6). L'empêcher / percer l'histoire (Société DD 22-24).
 - **A11 Chasseurs de démons** *(Sérieuse 6)* — la demi-orque **[[Ifiok]]** traque [[Itoro]] ; 2 **quetzalcoatlus** affamés (Créature 7, *Bestiaire* p.272).
-- **A12 Colonne jaune** *(Sérieuse 6)* — 3 **sabosans** (Créature 5) sous un orage perpétuel.
+- **A12 [[Colonne jaune]]** *(Sérieuse 6)* — 3 **sabosans** (Créature 5) sous un orage perpétuel.
 - **A13 Forteresse du Chagrin** → [[Chapitre 4 — L'héritage d'os et de cendres]].
 - **A14 Mine des Griffes de braise** → [[Chapitre 3 — Du sang contre de l'or]].
-- **A15 Colonne orange** *(Sérieuse 6)* — 4 **vétérans bilokos** (Créature 4) dans un marais acide.
-- **A16 Colonne rouge** *(Sérieuse 6)* — temple de Dahak en ruine gardé par un **bida** (dragon mwangi, Créature 8) ; gros trésor.
+- **A15 [[Colonne orange]]** *(Sérieuse 6)* — 4 **vétérans bilokos** (Créature 4) dans un marais acide.
+- **A16 [[Colonne rouge]]** *(Sérieuse 6)* — temple de Dahak en ruine gardé par un **bida** (dragon mwangi, Créature 8) ; gros trésor.
 
 > [!tip] Ajustement (Guide de fixing)
 > Rééquilibrage : +20 Athlétisme pour le [[Bida]] — sa prise est trivialement facile à défaire telle quelle. Voir [[Guide de fixing (Kalnix)]].

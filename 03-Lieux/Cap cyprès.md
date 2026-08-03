@@ -17,7 +17,7 @@ Ville côtière tranquille, parsemée de cyprès. Dirigée par **[[Xerelilah]]**
 
 ## Lieux (théâtres du raid)
 - **Le Sourire du génie** — navire esclavagiste au port (cale = 38 esclaves) ; gardé par **[[Tranchebœuf]]** (kalavakus). Capitaine : [[Amnin le Borgne]].
-- **Hangar à bateaux** — réserve de bois (cible d'incendie) ; envahi par 3 **krooths**.
+- **[[Hangar à bateaux]]** — réserve de bois (cible d'incendie) ; envahi par 3 **krooths**.
 - **Fumoir des Neuf écus** — bâtiment octogonal le plus solide, transformé en **prison** (16 otages dont Xerelilah et [[Halleka Nédelombre]]) ; **[[Amnin le Borgne]]** sur le toit.
 - **Boutique du charron [[Fadelby Vusker]]** — à [[Brèchemont]] (lieu de l'embuscade initiale, hors Corbel).
 

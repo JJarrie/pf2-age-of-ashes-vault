@@ -22,7 +22,7 @@ statut: complet
 
 ## Membres notables
 - **[[Alak Stagram]]** — écuyer en « permission », allié potentiel des PJ (cherche l'anneau familial des Stagram).
-- *Historiques* : licteur **Acillmar** ; **Chevalier infernal T. Stagram** (père d'Alak, auteur d'un traité juridique en A16).
+- *Historiques* : licteur **[[Acillmar]]** ; **[[T. Stagram|Chevalier infernal T. Stagram]]** (père d'Alak, auteur d'un traité juridique en A16).
 
 ## Rôle dans la campagne
 - Toile de fond de la [[Citadelle d'Altaérein]] ; via Alak, allié utile aux chapitres 3-4.
@@ -33,5 +33,5 @@ statut: complet
 
 ## Liens
 - Lieux : [[Citadelle d'Altaérein]] · [[Colline du Chevalier infernal]] · citadelle Vraid (Varisie)
-- Membre : [[Alak Stagram]]
+- Membre : [[Alak Stagram]] · [[T. Stagram]]
 - Apparaît dans : [[Chapitre 2 — La citadelle en ruine]]

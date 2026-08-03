@@ -16,7 +16,7 @@ niveaux: 11
 
 ## En direction du sud *(p. 48-49)*
 - Via **[[Pierreblanche]]** (baron **Canton Jhaltero**, propriétaire de la carrière fermée) : il révèle les « chambres hantées » (sanctuaire de Minderhal) et s'inquiète de ses gardes disparus.
-- Rencontres de route optionnelles : **roussalka**, **cauthooj**.
+- Rencontres de route optionnelles : **[[Roussalka]]**, **cauthooj**.
 
 ## Contexte de la carrière (MJ) *(p. 49)*
 - La Triade y détient des prisonniers ; **[[Laslunn]]** apprécie le **système d'écluses** (noyer les esclaves pour effacer ses traces).
@@ -36,14 +36,14 @@ niveaux: 11
 > [!tip] Ajustement (Guide de fixing)
 > Si Jaggaki est aidée à percer le mystère de la salle, elle laisse les PJ passer sans combat. Voir [[Guide de fixing (Kalnix)]].
 
-- **J8 Chambre des empoisonneurs** *(Modérée 11)* — 4 **[[Empoisonneur de la Triade écarlate|empoisonneurs]]** + golem alchimique.
+- **J8 Chambre des empoisonneurs** *(Modérée 11)* — 4 **[[Empoisonneur de la Triade écarlate|empoisonneurs]]** + **[[Golems alchimiques|golem alchimique]]**. Trésor : 2 doses de **[[Brouillecervelle]]**.
 
 > [!tip] Ajustement (Guide de fixing)
 > Remplacer le golem alchimique par un **Tireur toxique** (Remaster). Voir [[Guide de fixing (Kalnix)]].
-- **J9 Chambre de [[Vaklish]]** *(Modérée 11)* — le rakshasa **[[Vaklish]]** (Créature 12) + 2 **ombres majeures** (Créature 7).
+- **J9 Chambre de [[Vaklish]]** *(Modérée 11)* — le rakshasa **[[Vaklish]]** (Créature 12) + 2 **[[Ombres majeures]]** (Créature 7).
 - **J10 Quartiers de Laslunn** — cages ; 50 % d'y trouver Laslunn au repos.
 - **J11 Salle de l'écluse** *(Extrême 11)* — **combat final : [[Laslunn]]** (Créature 13) + un **[[Velstrac|interlocuteur velstrac]]** (Créature 12) + éventuellement **[[Barushak Ik-Varashma]]** (s'il a fui du ch. 2). **Danger : les écluses** (Danger 9, noient les esclaves de J2). Table de Laslunn : ses **notes** + l'**[[Œil du sage]]**.
-- **J12 Poste de guet** *(Modérée 11)* — 2 **[[Tireur embusqué de la Triade écarlate|tireuses embusquées]]** (Iavva & Lemma, Créature 11).
+- **J12 Poste de guet** *(Modérée 11)* — 2 **[[Tireur embusqué de la Triade écarlate|tireuses embusquées]]** ([[Iavva et Lemma|Iavva & Lemma]], Créature 11).
 
 ## Le combat final (J11) *(p. 56-58)*
 - Laslunn **ouvre les écluses** dès le combat (dilemme : sauver les esclaves de J2 ou la poursuivre). Fuit sous 30 PV si elle le peut, sinon combat à mort.

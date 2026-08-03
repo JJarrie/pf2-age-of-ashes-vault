@@ -21,7 +21,7 @@ Après le [[Chapitre 2 — La triple défaite|Conseil des guildes]], les maître
 Pyramide millénaire de la magicienne **[[Téyam Ishtori]]** (devenue **demi-liche**), dont la Triade n'occupe officiellement que le rez-de-chaussée.
 
 ### Rez-de-chaussée (C1-C6) *(p. 53-55)*
-Musée-façade guidé par **Dwazo Yelsi** (concierge, ralliable). **C4 Promenade des statues** : 5 statues (faucon, **grenouille**, babouin, lion, scarabée) ; la **grenouille** cache le **passage secret** vers le sous-sol (Perception DD 38). Gardiens : **4 crucidaémons** invisibles *(Créature 15)*, **cornugon** *(Créature 16)*, piège *Lanceur d'aiguilles acides* (Danger 16).
+Musée-façade guidé par **[[Dwazo Yelsi]]** (concierge, ralliable). **C4 Promenade des statues** : 5 statues (faucon, **grenouille**, babouin, lion, scarabée) ; la **grenouille** cache le **passage secret** vers le sous-sol (Perception DD 38). Gardiens : **4 crucidaémons** invisibles *(Créature 15)*, **cornugon** *(Créature 16)*, piège *Lanceur d'aiguilles acides* (Danger 16).
 
 ### 2ᵉ niveau & sous-sol (C7-C16) *(p. 55-59)*
 Bureaux et défenses de **Téyam** : **marilith** invoquée par le sang (C7), bureau du **[[Consortium de l'Aspis]]** (C8, vide s'il a été rallié), couloir piégé *Hurlement mental* (Danger 19, C9), **archives** (C11) gardées par un **Boss de la Triade** *(Créature 17)* + 2 magiciens, **fausse chambre forte** aux **ichors immortels** (C12), **vraie chambre forte** (C14, piège *Protection lumineuse* Danger 18), **astradaémons** acheteurs d'esclaves (C16).
@@ -31,7 +31,7 @@ Bureaux et défenses de **Téyam** : **marilith** invoquée par le sang (C7), bu
 - **C19 Cellules** : **[[Tsandarkon]]** (sorcewyrd) prisonnier — il exige des vêtements avant d'être sauvé.
 - **C20 Laboratoire** : **[[Téyam Ishtori]]** *(Créature 19, demi-liche)*, apathique mais mortelle.
 - **C21 La forge du phénix** *(Sérieuse 17)* : le phénix **[[Vtrik]]** *(Créature 16)* emprisonné, saboté par **[[Exavisu Kerndallion]]** ; nalfeshnies gardiens. Schémas de réparation de l'**[[orbe des dragons d'or]]**.
-- **C22 Hall interdit** : **golem d'adamantium** *(Créature 18)* + piège *Lances sismiques* (Danger 19).
+- **C22 Hall interdit** : **[[Golem d'adamantium]]** *(Créature 18)* + piège *Lances sismiques* (Danger 19).
   > [!tip] Ajustement (Guide de fixing)
   > Ce golem n'a jamais été remastérisé (statblock non conforme) et est quasi invincible sans arme frappe-vorpale ou dissipation de rang 9 — combat non obligatoire. Voir [[Guide de fixing (Kalnix)]].
 - **C23 La grande bibliothèque** *(Extrême 17)* : **BOSS FINAL** — **[[Uri Zandivar]]** *(Créature 19)* et **[[Jelek Jaziman]]** *(Créature 17)*.

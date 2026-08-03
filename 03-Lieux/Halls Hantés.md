@@ -24,7 +24,7 @@ De l'extérieur, un hall en ruine dont le toit s'est en partie effondré. F2 (le
 - **Créatures** : un petit groupe d'antiques **poltergeists** (créature 12), rendus particulièrement dangereux par les énergies nécromantiques de Saggorak — invisibles, Frappe d'objet télékinésique à distance, capacité Effrayer et Tempête télékinésique. Ils se reforment en 2d4 jours tant que le roi Harral existe. Combattent jusqu'à destruction ; s'ils survivent en F2, ils surgissent aussi en F3 (bonus de statut +2 tant qu'ils défendent la chambre du roi).
 
 ## Trésors
-- **Robe du roi Harral** (F3) — robe d'archimage grise. Harral, devenu mauvais, refuse de la reprendre : rappel douloureux de son passé. Un PJ qui la porte est ignoré par les attaques d'initiative des morts-vivants intangibles de la ville dans un rayon de 18 m.
+- **[[Robe du roi Harral]]** (F3) — robe d'archimage grise. Harral, devenu mauvais, refuse de la reprendre : rappel douloureux de son passé. Un PJ qui la porte est ignoré par les attaques d'initiative des morts-vivants intangibles de la ville dans un rayon de 18 m.
 
 ## Secrets (MJ)
 - Harral ne réclame pas sa robe mais peut orienter les PJ vers les Halls Hantés s'ils cherchent à comprendre son passé de roi-archimage avant sa déchéance.

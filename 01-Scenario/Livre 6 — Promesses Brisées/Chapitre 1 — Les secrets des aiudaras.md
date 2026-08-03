@@ -18,7 +18,7 @@ Activer le dernier portail libère l'énergie de la manifestation, qui déchaîn
 ### Vague 1 — la citadelle *(simultané)*
 1. **Les guerrliers** *(Faible 18)* — 2 guerrliers d'élite (répliques de morts de la citadelle).
 2. **Le siège de la tempête** *(Modérée 18)* — 2 **[[Tempête draconique animée|tempêtes draconiques animées]]** *(Créature 18)* démolissent les remparts.
-3. **La déchirure de la réalité** *(Faible 18)* — 2 **mariliths** surgies du voile (au 4ᵉ round).
+3. **La déchirure de la réalité** *(Faible 18)* — 2 **[[Marilith|mariliths]]** surgies du voile (au 4ᵉ round).
 
 > [!tip] Ajustement (Guide de fixing)
 > Ne plus faire apparaître de nouvelles mariliths après le round 10 ; victoire si tous les événements sont vaincus avant le round 14 (la Vague 1 peut sinon traîner 5-6 h de jeu réel). Voir [[Guide de fixing (Kalnix)]].
@@ -40,7 +40,7 @@ Activer le dernier portail libère l'énergie de la manifestation, qui déchaîn
 > [!tip] Changement de rencontre (Guide de fixing)
 > Remplacer les 3 géants du feu par trois **Ximtal élite** (alternative : 2 Guthallath, plus dangereux). Voir [[Guide de fixing (Kalnix)]].
 
-8. **La rage du balor** *(Modérée 18)* — un **balor** *(Créature 20)* intercepte les fuyards (revient au n°10 si ignoré).
+8. **La rage du balor** *(Modérée 18)* — un **[[Balor]]** *(Créature 20)* intercepte les fuyards (revient au n°10 si ignoré).
 
 > [!warning] Avertissement (Guide de fixing)
 > Une arme de mêlée qui touche le balor risque la mise en Brisé (fonte) — prévoir une arme de secours en adamantine. Alternative : remplacer le balor par un autre démon niveau 20 (ex. Vrolikai). Voir [[Guide de fixing (Kalnix)]].

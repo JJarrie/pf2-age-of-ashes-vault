@@ -22,17 +22,17 @@ niveaux: 15-17
 > Kalnix suggère d'ajouter une activité **Enquêter sur une guilde** (mêmes DD que *Se faire des relations*) pour que les joueurs suivent leur progression réelle avec chaque guilde au lieu de découvrir leur score seulement à la révélation finale. Voir [[Guide de fixing (Kalnix)]].
 
 ## Les 7 tâches *(p. 21-46)*
-1. **Libération** *(guilde des Joailliers)* — sauver **[[Exavisu Kerndallion]]**, vendue aux **enchères** du **Domaine Bhetshamtal** le 15 Neth. Mini-jeu d'**enlèvement** en 4 phases (travail de terrain, infiltration, sauvetage, extraction) avec **points de Vigilance** et **points d'Avantage**. Organisateur : **[[Jelek Jaziman]]**.
+1. **Libération** *(guilde des Joailliers)* — sauver **[[Exavisu Kerndallion]]**, vendue aux **enchères** du **[[Domaine Bhetshamtal]]** le 15 Neth. Mini-jeu d'**enlèvement** en 4 phases (travail de terrain, infiltration, sauvetage, extraction) avec **points de Vigilance** et **points d'Avantage**. Organisateur : **[[Jelek Jaziman]]**.
 2. **Un problème avec les caravanes** *(syndicat des Fermiers)* — *Sérieuse 16* — tuer les **2 [[Rejetons de Xotani]]** *(Créature 17)*, monstres cracheurs de feu (rejetons de Xotani le Saignefeu, spawn de Rovagug). Récompense 3 000 po.
-3. **Du sang sur le sable** *(guilde des Gladiateurs)* — destituer **[[Bshez Shak]]** *(« Griffes de sable »)*, championne inféodée à la Triade, en duel d'arène (intermède *Lancer un défi*).
+3. **Du sang sur le sable** *(guilde des Gladiateurs)* — destituer **[[Bshez Shak]]** *(« Griffes de sable »)*, championne inféodée à la Triade qui a évincé l'ancien maître de guilde **[[Magnus Bravecœur]]** via un duel truqué, en duel au **[[Grand Colisée]]** (intermède *Lancer un défi*).
    > [!tip] Ajustement (Guide de fixing)
    > Phase 3 (duel du maître de guilde) : Kalnix suggère de remplacer les 4 Calikangs élite par deux adversaires niveau 15 mémorables (combattants retraités de la cité). Voir [[Guide de fixing (Kalnix)]].
 4. **La romance du chameau** *(syndicat impérial des Éleveurs)* — Repérer/Pister/Approcher le chameau légendaire **[[Ombre des dunes]]** pour le maître de guilde Aldane Zulran ; encontre *L'ombre du simurgh* (Modérée 16).
 5. **Métaux et malveillance** *(ordre fraternel de l'Enclume)* — réhabiliter le métallurgiste ruiné **[[Mekrem Oagli]]** (banqueroute orchestrée par la Triade). Lié à la cargaison disparue du [[Chapitre 1 — En quête de la Cité du commerce|Ch. 1]].
 6. **Approbation discrète** *(ligue des Marchands de pesh)*.
-7. **Relations toxiques** *(guilde des Fabricants de poison)* — démasquer l'empoisonneuse **Ishti** *(Créature 18, matriarche lamie)* et concocter un antidote pour sauver un maître de guilde.
+7. **Relations toxiques** *(guilde des Fabricants de poison)* — démasquer l'empoisonneuse **Ishti** *(Créature 18, matriarche lamie)*, confrontée dans son **[[Entrepôt de sel]]**, et concocter un antidote pour sauver un maître de guilde.
 
-## Le Conseil des guildes *(p. 47-49)*
+## Le Conseil des guildes *(p. 47-49, [[Hall du conseil]])*
 Réunion en 3 temps (**discussions, débats, vote**) sous le courtier du Pacte **Hashim ibn Sayyid**. Débat : test DD 36 (Duperie/Diplomatie/Intimidation/Représentation) pour rallier une guilde de dernière minute. **[[Uri Zandivar]]** et **[[Jelek Jaziman]]** défendent la Triade. Motion adoptée aux **2/3**.
 - **Motion adoptée** → les maîtres du Pacte retirent leur protection. Uri révèle qu'il détient un **maître du Pacte en otage** (**[[Tsandarkon]]**) et annonce quitter Katapesh sous 3 jours → **[[Chapitre 3 — Raid contre la pyramide rouge]]**.
 - Si les PJ ont retourné le **[[Consortium de l'Aspis]]** (via **[[Ytrim Azas]]**), elle leur souffle un indice : *« guettez la grenouille… elle sait comment aller en bas ! »* → passage secret de la **[[Pyramide rouge]]** (zone C4).
@@ -44,5 +44,5 @@ Réunion en 3 temps (**discussions, débats, vote**) sous le courtier du Pacte *
 ## Liens
 - Livre : [[Livre 5 — Contre la Triade Écarlate]] · Préc. : [[Chapitre 1 — En quête de la Cité du commerce]] · Suiv. : [[Chapitre 3 — Raid contre la pyramide rouge]]
 - Lieu : [[Katapesh]] · [[Pyramide rouge]] · Faction : [[Triade écarlate]] · [[Consortium de l'Aspis]]
-- PNJ : [[Exavisu Kerndallion]] · [[Jelek Jaziman]] · [[Bshez Shak]] · [[Mekrem Oagli]] · [[Ytrim Azas]] · [[Uri Zandivar]]
+- PNJ : [[Exavisu Kerndallion]] · [[Jelek Jaziman]] · [[Bshez Shak]] · [[Magnus Bravecœur]] · [[Mekrem Oagli]] · [[Ytrim Azas]] · [[Uri Zandivar]] · [[Tersious Vind]] · [[Wallen Iuphasti]]
 - Créatures : [[Rejetons de Xotani]] · [[Ombre des dunes]] · [[Ishti]]

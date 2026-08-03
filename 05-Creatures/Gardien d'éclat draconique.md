@@ -19,7 +19,7 @@ traits: [créature-artificielle]
 > L'Affaibli infligé par son souffle est surtuné (Affaibli 8 en échec critique). Remplacer par : critique = rien, échec = Affaibli 1, échec critique = Affaibli 2 (double échec critique cumulé = Affaibli 4). Voir [[Guide de fixing (Kalnix)]].
 
 ## Trésor
-- Détruit, il tombe en poussière et **laisse un éclat de l'[[orbe des dragons d'or]]** — un des morceaux que les PJ (ou **[[Emaliza]]**) convoitent.
+- Détruit, il tombe en poussière et **laisse un [[Éclat d'orbe|éclat de l'orbe des dragons d'or]]** — un des morceaux que les PJ (ou **[[Emaliza]]**) convoitent.
 
 ## Liens
 - Créateur : [[Mengkare]] · Cœur : [[orbe des dragons d'or]]

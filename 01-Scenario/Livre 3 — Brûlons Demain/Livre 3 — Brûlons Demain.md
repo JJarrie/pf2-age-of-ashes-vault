@@ -73,4 +73,5 @@ views:
 
 ## Liens
 - Précédent : [[Livre 2 — La Secte des Braises]] · Suivant : [[Livre 4 — Les Flammes de la Cité Hantée]]
+- Boîte à outils : [[Boîte à outils du Livre 3]]
 - Campagne : [[Âge des Cendres — Tableau de bord]] · Sommaire : [[Sommaires des livres]]

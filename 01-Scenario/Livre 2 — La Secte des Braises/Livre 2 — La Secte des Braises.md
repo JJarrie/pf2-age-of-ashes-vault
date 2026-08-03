@@ -74,4 +74,5 @@ views:
 
 ## Liens
 - Précédent : [[Livre 1 — La Colline du Chevalier Infernal]] · Suivant : [[Livre 3 — Brûlons Demain]]
+- Boîte à outils : [[Boîte à outils du Livre 2]]
 - Campagne : [[Âge des Cendres — Tableau de bord]] · Sommaire : [[Sommaires des livres]]

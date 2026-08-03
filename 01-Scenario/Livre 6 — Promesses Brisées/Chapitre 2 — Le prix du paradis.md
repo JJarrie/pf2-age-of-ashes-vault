@@ -23,7 +23,7 @@ Emaliza **ment habilement** : elle prétend ignorer les agissements de Mengkare 
 
 ## Promesse *(p. 28-35)*
 Cité-utopie de **[[Mengkare]]** régie par le **contrat de citoyenneté** (compulsion magique). Circulation avec **broches de visiteur** ; les **[[Garde de Promesse|gardes de Promesse]]** *(Créature 17)* traquent les intrus (arrestation → cellules D2).
-- **[[Inizra Arumélo]]** — conseillère de l'Illumination & capitaine des gardes, **alliée secrète** : elle soupçonne Emaliza et Mengkare, et charge les PJ de fouiller les archives et de retrouver son ami **[[Jonivar]]** (disparu).
+- **[[Inizra Arumélo]]** — conseillère du **[[Conseil de l'Illumination]]** & capitaine des gardes, **alliée secrète** : elle soupçonne Emaliza et Mengkare, et charge les PJ de fouiller les archives et de retrouver son ami **[[Jonivar]]** (disparu).
 
 ## La [[Citadelle Dorée]] *(p. 33-46)*
 Capitole de Promesse ; trois complexes autour d'une salle centrale (gardes triés par Mengkare). Objectifs : **libérer les prisonniers**, **fouiller les archives**, **saisir les éclats**.

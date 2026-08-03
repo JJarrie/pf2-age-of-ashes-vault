@@ -10,7 +10,7 @@ parent: "[[Ombreterre]]"
 
 # Saggorak
 
-> Ancien **royaume nain** (fondé en **1559 AR** par Saggorn le Saint, le « Pieux Royaume »), aujourd'hui **ruine hantée** peuplée de **morts-vivants**. Assiégé et affamé par les orcs, ses habitants se sont relevés et défendent la cité sous le roi mort-vivant **[[Harral]]** — jusqu'à ce que le dragon **[[Veshumirix]]** le tue et prenne sa **couronne** (qui commande les morts).
+> Ancien **royaume nain** (fondé en **1559 AR** par **[[Saggorn le Saint]]**, le « Pieux Royaume »), aujourd'hui **ruine hantée** peuplée de **morts-vivants**. Assiégé et affamé par les orcs, ses habitants se sont relevés et défendent la cité sous le roi mort-vivant **[[Harral]]** — jusqu'à ce que le dragon **[[Veshumirix]]** le tue et prenne sa **couronne** (qui commande les morts).
 
 ## Description
 Immense cité souterraine sombre (les morts-vivants haïssent la lumière), pillée et ruinée. Au sud, le quartier vivant de **[[Kovlar]]** (fondé par Khaddon). Les nains de Kovlar patrouillent les ruines (ex. [[Parjil Longuetresse]]).

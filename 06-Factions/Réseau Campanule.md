@@ -18,7 +18,7 @@ statut: complet
 - **[[Nolly Peltry]]** — cheffe du Réseau à [[Kintargo]] (stand de cerfs-volants).
 - **Laria Longueroute** — tient le **Café des longues routes** (QG public, planque « Nid de la guêpe »).
 - **[[Mialari Docur]]** / le **[[Lacunafex]]** — alliée secrète (planque à l'école).
-- Agents : Hundy Vosht, Elianda, Kebb…
+- Agents : Hundy Vosht, Elianda, [[Kebb]]…
 
 ## Sites stratégiques (Kintargo)
 - **Colline aux cerfs-volants** (messagerie codée), **Café des longues routes** (rendez-vous), **[[École pour filles de dame Docur]]** (planque) — les 3 sites que la Triade attaque au ch. 2 après les aveux de Hundy.

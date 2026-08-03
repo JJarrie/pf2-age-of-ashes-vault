@@ -26,7 +26,7 @@ Voir aussi [[Triade écarlate]] et [[Chronologie]] pour le contexte plus large d
 - **Archétype du Garde zéphyr** (p. 81) — dévouement et dons pour les gardes de la cité.
 
 ## Blocs de stats propres au livre (p. 82-93)
-- Aluum (exécuteur & lié spirituellement) p. 82-83 · [[Calikang]] p. 84 · Daémon, crucidaémon (daémon tortionnaire) p. 85 · Démon, nalfeshnie (démon sanglier) p. 86 · Diable, cornugon (diable cornu) p. 87 · Ichor immortel p. 88 · [[Rejetons de Xotani|Rejeton de Xotani]] p. 89 · Solifuge (géant & fléau des dunes) p. 90 · [[Sorcewyrd]] p. 91 · [[Uri Zandivar]] p. 92-93.
+- [[Aluum]] (exécuteur & lié spirituellement) p. 82-83 · [[Calikang]] p. 84 · Daémon, crucidaémon (daémon tortionnaire) p. 85 · Démon, nalfeshnie (démon sanglier) p. 86 · Diable, cornugon (diable cornu) p. 87 · Ichor immortel p. 88 · [[Rejetons de Xotani|Rejeton de Xotani]] p. 89 · Solifuge (géant & fléau des dunes) p. 90 · [[Sorcewyrd]] p. 91 · [[Uri Zandivar]] p. 92-93.
 
 ## Objets propres au livre
 - [[guêpe prise dans l'ambre|Guêpe prise dans l'ambre]] — la clef du portail de la Vengeance, objet-clef final du livre (p. 92-93).

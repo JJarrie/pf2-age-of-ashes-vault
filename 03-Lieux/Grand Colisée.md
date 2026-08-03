@@ -10,7 +10,7 @@ parent: "[[Katapesh]]"
 
 # Grand Colisée
 
-> Immense arène de **[[Katapesh]]**, siège de la **guilde des Gladiateurs**, pouvant accueillir jusqu'à 10 000 spectateurs. Théâtre de la **Tâche 3 : Du sang sur le sable**, où un PJ peut se faire un nom pour renverser la maîtresse de guilde **Bshez Shak**.
+> Immense arène de **[[Katapesh]]**, siège de la **guilde des Gladiateurs**, pouvant accueillir jusqu'à 10 000 spectateurs. Théâtre de la **Tâche 3 : Du sang sur le sable**, où un PJ peut se faire un nom pour renverser la maîtresse de guilde **[[Bshez Shak]]**.
 
 ## Description
 Dizaines de rangées de gradins autour d'une piste ovale de 90 m sur 60 m, au sol de terre tassée couverte de sable. Des passages souterrains mènent à des trappes et des plateformes élévatrices permettant des entrées spectaculaires.
@@ -25,7 +25,7 @@ Les PJ peuvent tenter l'activité **Rallier la foule** (Acrobaties, Athlétisme,
 - **Phase 3 — Duel** : affrontement final contre Bshez pour le contrôle de la guilde.
 
 ## Secrets (MJ)
-- Bshez Shak a instauré des combats à mort, réduisant le vivier de gladiateurs et le nombre de combats (deux fois par semaine). La guilde est sous l'influence croissante de la **[[Triade écarlate]]**.
+- **[[Bshez Shak]]** a instauré des combats à mort, réduisant le vivier de gladiateurs et le nombre de combats (deux fois par semaine). La guilde est sous l'influence croissante de la **[[Triade écarlate]]**.
 
 ## Liens
 - Rattaché à : [[Katapesh]]

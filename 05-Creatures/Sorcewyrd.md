@@ -20,7 +20,9 @@ traits: [humanoïde]
 
 ## Rôle dans la campagne
 - Les **maîtres du Pacte** de Katapesh, protecteurs légaux de la **[[Triade écarlate]]**, sont des sorcewyrds. Leur retrait de protection (Conseil des guildes) permet d'abattre la Triade.
+- Hors Katapesh, l'annexe *Écologie des sorcewyrds* cite **[[Ulutuar]]**, établi de longue date à Orvert (Kyonin), qui illustre l'entente naturelle entre sorcewyrds et elfes.
+- *Écologie des sorcewyrds* (p. 67-69) présente aussi des individus notables ailleurs sur Golarion, rencontrables comme commanditaires ou contacts : **[[Grekopek]]** (Baie Sanglante, Étendue du Mwangi) et **[[Cythrul]]** (Numérie).
 
 ## Liens
-- Membre notable : [[Tsandarkon]] · Lieu : [[Katapesh]]
+- Membre notable : [[Tsandarkon]] · Autres individus : [[Grekopek]] · [[Cythrul]] · Lieu : [[Katapesh]]
 - Scénario : [[Chapitre 3 — Raid contre la pyramide rouge]]

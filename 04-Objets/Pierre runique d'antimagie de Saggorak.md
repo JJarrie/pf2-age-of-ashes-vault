@@ -25,7 +25,7 @@ Objet doté d'une puissante résistance à la magie inhérente (assez forte pour
 
 ## Secrets (MJ)
 - **Tâche 6 — Un vol dans les caveaux** : la Maindor **Wuldi Fertrempé** signale la disparition de la pierre, vieille de cinq semaines, et des pages manquantes au registre des emprunts. Théa (déguisée en Chanceuse **[[Algera Kord]]**) a utilisé un symbole de régence prêté en secret par le Cœur de la montagne **[[Kolarun Cisèlepierre]]** (corrompu par la Triade écarlate) pour entrer et voler la pierre, avant de revenir échanger les symboles de régence et voler les pages du registre afin de brouiller les pistes.
-- L'aéon kolyarut **Esteldring**, gardien des caveaux, a tenté sans succès de localiser la pierre avec *localisation suprême* — échec dû à la résistance à la magie inhérente à la rune, ce qu'il soupçonne à juste titre.
+- L'aéon kolyarut **[[Esteldring]]**, gardien des caveaux, a tenté sans succès de localiser la pierre avec *localisation suprême* — échec dû à la résistance à la magie inhérente à la rune, ce qu'il soupçonne à juste titre.
 - Théa porte encore un anneau volé à la vraie Chanceuse Kord lors de son déguisement (revendable 100 po, ou 500 po de récompense si rendu à sa propriétaire).
 
 ## Liens

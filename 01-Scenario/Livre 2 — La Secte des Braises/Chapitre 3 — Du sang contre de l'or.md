@@ -33,7 +33,7 @@ La **[[Triade écarlate]]** a compris que l'or mwangi porte une **résonance dra
 > Rééquilibrage : le statbloc du Boucher charau-ka (B6/B11/C3) tel qu'imprimé est surtuné — utiliser la version mise à jour de *Lost Omens: Mwangi Expanse*. Voir [[Guide de fixing (Kalnix)]].
 - **B7 Poste de tri** — balance en argent, pépites d'[[or contaminé]] ; **cercle de convocation** (a servi à invoquer le vrock).
 - **B8 Laboratoire de [[Hezle]]** *(Faible 7)* — la patronne alchimiste ; **informatrice potentielle** (Triade, or, emplacements des colonnes/forteresse).
-- **B9 Cage de la bête** *(Modérée 7)* — **mokélé-mbembé** captif (Créature 9, p.89) ; le libérer/calmer (Nature DD 27) = allié improvisé, +2 PI.
+- **B9 Cage de la bête** *(Modérée 7)* — **[[Mokélé-mbembé]]** captif (Créature 9, p.89) ; le libérer/calmer (Nature DD 27) = allié improvisé, +2 PI.
 - **B10 Rebuts contaminés** *(Modérée 7)* — 3 **araignées de la boue** (Créature 6) ; harnois +1.
 - **B11 Mine d'or** *(Sérieuse 7)* — main-d'œuvre (charau-kas, [[Bourbiérin|bourbiérins]]) + bouchers + **colonne draconique violette** (étourdit) ; 6 **vers du néant** (protéens) inoffensifs. *(Bouchers charau-kas : voir ajustement en B6.)*
 - **B12 Mare des ruissellements** *(Modérée 7)* — 2 **naunets** (protéens, Créature 7) déguisés en anguilles ; défendent la colonne violette.

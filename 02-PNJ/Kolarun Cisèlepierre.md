@@ -15,9 +15,9 @@ faction: "[[Cour des Régents]]"
 
 ## Rôle dans la campagne (MJ)
 - Sape les défenses de la ville pour Ilssrah — **sans savoir** qu'elle laissera [[Veshumirix]] la ravager.
-- **Rejette** l'enquête de la Toutemenuisière Garnis ; hostile aux PJ (Scepticisme 5). S'ils le percent à jour, il déclenche la **fausse arrestation** (gardes corrompus) et gère une **[[Prison de Cisèlepierre|prison secrète]]** (dissidents, dont l'espionne Algret).
+- **Rejette** l'enquête de la Toutemenuisière Garnis ; hostile aux PJ (Scepticisme 5). S'ils le percent à jour, il déclenche la **fausse arrestation** (gardes corrompus) et gère une **[[Prison de Cisèlepierre|prison secrète]]** (dissidents, dont l'espionne [[Algret]]).
 - A prêté son **symbole de régence** à **[[Théa]]** pour le vol des caveaux (incriminant Kord/lui-même).
-- **Démasqué** (via Algret ou la Forge) → **arrêté**, il révèle des indices (localise la Forge cachée). *(+120 PX)*
+- **Démasqué** (via [[Algret]] ou la Forge) → **arrêté**, il révèle des indices (localise la Forge cachée). *(+120 PX)*
 
 ## Liens
 - Faction : [[Cour des Régents]] (maçons) · Manipulé par : [[Triade écarlate]] ([[Ilssrah Ambromel]])

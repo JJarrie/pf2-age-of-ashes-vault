@@ -10,7 +10,7 @@ parent: "[[Saggorak]]"
 
 # Temple de Tous les dieux
 
-> Immense **cathédrale du panthéon nain** de **[[Saggorak]]** (bâtie par Saggorn le Saint), intégrée à un pilier de roche au-dessus d'une **cheminée magmatique**. **QG d'[[Ilssrah Ambromel]]** et porte de l'antre de **[[Veshumirix]]**.
+> Immense **cathédrale du panthéon nain** de **[[Saggorak]]** (bâtie par **[[Saggorn le Saint]]**), intégrée à un pilier de roche au-dessus d'une **cheminée magmatique**. **QG d'[[Ilssrah Ambromel]]** et porte de l'antre de **[[Veshumirix]]**.
 
 ## Zones (H1-H12)
 - Chapelles des dieux nains (Bolka, Folgrit, Magrim, Drangvitt, **Torag**, Kols/Grundinnar…) ; **Droskar** relégué.

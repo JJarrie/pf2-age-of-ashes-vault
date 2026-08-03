@@ -20,7 +20,7 @@ faction: "[[Ekujae]]"
 ## Rôle dans la campagne
 - **Hôtesse & traductrice** du festin ; conte le mythe de la **Grande obscurité** (Événement 7).
 - Donne la **mission** (Événement 8) : investiguer au **sud-est**, dans la zone de **cécité** ; remet une **carte grossière** de la jungle (ch. 2) et des **cadeaux d'adieu** (objets magiques niv. 6).
-- **Alliée à rallier** (départ **indifférente**) — *Apprécie* : diplomatie, jeux de mots, ragots bon enfant, farces inoffensives. *Méprise* : ignorer un bon conseil, condescendance. **Cadeau** (serviable) : *charme d'œil de dragon*. *(+45 PX, +2 PI)*
+- **Alliée à rallier** (départ **indifférente**) — *Apprécie* : diplomatie, jeux de mots, ragots bon enfant, farces inoffensives. *Méprise* : ignorer un bon conseil, condescendance. **Cadeau** (serviable) : *[[Charme d'œil de dragon]]*. *(+45 PX, +2 PI)*
 - Organise l'entremise entre [[Jahsi]] et [[Akosa]] (« je suis demi-elfe, je peux me mêler de leur vie ! »).
 
 ## Liens

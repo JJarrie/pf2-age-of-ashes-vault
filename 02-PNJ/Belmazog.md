@@ -18,7 +18,7 @@ faction: "[[Griffes de braise]]"
 - Longtemps trop faible en magie pour ses rituels — jusqu'à ce que la **[[Triade écarlate]]** lui envoie de puissants magiciens.
 
 ## Le rituel — nul-acrumi vazghul (MJ) *(L2 p. 27-28)*
-- Rituel « **colère du seigneur de la Mort** » appris de la [[Triade écarlate]], lancé sur le **fossile de la manifestation de [[Dahak]]**, focaliseur = le **dragon rouge Kyrion** empalé sur un **éclat de l'[[orbe des dragons d'or]]** (zone C9).
+- Rituel « **colère du seigneur de la Mort** » appris de la [[Triade écarlate]], lancé sur le **fossile de la manifestation de [[Dahak]]**, focaliseur = le **dragon rouge Kyrion** empalé sur un **[[Éclat d'orbe|éclat de l'orbe des dragons d'or]]** (zone C9).
 - Effets tant que Kyrion reste attaché : **cécité** de tout Ekujae à ≤75 km de la **forteresse du Chagrin** + activation de **8 colonnes draconiques** protégeant la région (l'**enveloppe de Dahak** autour de la forteresse).
 - **Contrepartie** : Belmazog livre à la Triade tout l'**[[or contaminé]]** de sa mine.
 

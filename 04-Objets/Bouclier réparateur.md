@@ -21,8 +21,8 @@ Objet rare (abjuration), tenu à une main, encombrement 1. Solidité 15, 120 PV,
 - Chaque fois que son porteur Répare le bouclier, celui-ci récupère le double de PV habituel.
 
 ## Où le trouver
-- Lieu : [[Saggorak]] (trésors des ruines)
-- Détenu par : [[ ]]
+- Lieu : **D5 Forge**, dans la **[[Forge cachée]]** sous [[Kovlar]] (et non à Saggorak proprement dit) — voir [[Chapitre 2 — Bienvenue à Kovlar]]
+- Détenu par : gardé par un **[[Rejet de la forge maudit|rejet de la forge maudit]]** (Créature 15, mort-vivant animé par une chaîne d'âme), pas de porteur nommé
 
 ## Secrets (MJ)
 

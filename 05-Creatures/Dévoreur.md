@@ -10,7 +10,7 @@ traits: [peu courant, nm, grande, mort-vivant]
 
 # Dévoreur
 
-> Mort-vivant né lorsqu'un fiélon ou un incantateur maléfique puissant se perd au-delà des étendues du multivers. Environ 3 m de haut mais rarement plus de 90 kg (corps évidé et desséché), il se nourrit des âmes des vivants pour alimenter ses complots arcaniques.
+> Mort-vivant né lorsqu'un fiélon ou un incantateur maléfique puissant se perd au-delà des étendues du multivers. Environ 3 m de haut mais rarement plus de 90 kg (corps évidé et desséché), il se nourrit des âmes des vivants pour alimenter ses complots arcaniques. À **Saggorak**, un sous-groupe particulier de dévoreurs — les **nains dévoreurs**, mesurant près de 3,5 m, bras d'âmes partiellement dévorées jaillissant de leur cage thoracique — sont d'anciens nains s'étant détournés de Torag lors de la Chute de la cité pour implorer l'aide des plans inférieurs, qui les a corrompus.
 
 ## Bloc de stats
 - **Niveau** : 11 (Perception +22 ; vision dans le noir ; langues abyssal, céleste, commun, infernal, nécril)
@@ -24,5 +24,5 @@ traits: [peu courant, nm, grande, mort-vivant]
 Piège l'âme d'une victime tuée par Engloutissement d'âmes pour alimenter ses sorts (sorts d'âme), rendant la résurrection de la victime impossible sans magie puissante (souhait) ou déviation de sort réussie.
 
 ## Apparaît dans
-- Lieu : [[ ]]
-- Rencontre : [[ ]]
+- Lieu : [[Saggorak]]
+- Rencontre : rencontre urbaine optionnelle d'un **trio de nains dévoreurs** (*Faible 13*) pendant la traversée de la cité, en remplacement d'une patrouille de goules/blêmes trop faible pour rapporter de l'XP — voir [[Chapitre 3 — Au cœur de la cité hantée]] (section « Explorer Saggorak »)

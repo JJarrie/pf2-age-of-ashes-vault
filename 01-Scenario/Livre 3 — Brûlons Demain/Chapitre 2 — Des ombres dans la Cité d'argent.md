@@ -19,7 +19,7 @@ niveaux: 10
 
 ## 1. Les Importations du Crépuscule *(p. 30-34)*
 Entrepôt de la famille **Vashnarstill**, pris en otage par la Triade. **[[Sedranni Vashnarstill]]** (propriétaire terrifiée) coopère si rassurée/intimidée.
-- **F1 boutique** (Sedranni) · **F4 entrepôt** *(Faible 10)* : **golem de pierre** (Créature 11 ; phrase secrète) + colonnes de caisses renversables · **F5 recoin fortifié** *(Modérée 10)* : le cogneur **Lurb** + le kalavakus **Krawn** torturant **Hundy Vosht** (Campanule).
+- **F1 boutique** (Sedranni) · **F4 entrepôt** *(Faible 10)* : **[[Golem de pierre]]** (Créature 11 ; phrase secrète) + colonnes de caisses renversables · **F5 recoin fortifié** *(Modérée 10)* : le cogneur **Lurb** + le kalavakus **Krawn** torturant **Hundy Vosht** (Campanule).
 
 > [!tip] Ajustement (Guide de fixing)
 > F4 : remplacer le golem de pierre par un **Rempart de pierre** (version Remaster). Voir [[Guide de fixing (Kalnix)]].
@@ -43,7 +43,7 @@ Pensionnat de **[[Mialari Docur]]** (elfe, cheffe du réseau d'espionnage **[[La
 ## 5. La Tour Tanessen *(p. 42-47)*
 QG de la Triade à Kintargo (3 derniers niveaux de la tour, dans l'**Académie d'albâtre**). Voir [[Tour Tanessen]].
 - **H1 (6ᵉ)** *(Modérée 10)* : 3 esclavagistes (cogneuse **Ivena** + 2 **[[Empoisonneur de la Triade écarlate|empoisonneurs]]**).
-- **H2 (7ᵉ)** *(Sérieuse 10)* : 3 empoisonneurs + 2 **golems alchimiques** (Créature 9) ; labo (trésors).
+- **H2 (7ᵉ)** *(Sérieuse 10)* : 3 empoisonneurs + 2 **[[Golems alchimiques]]** (Créature 9) ; labo (trésors).
 - **H3 (8ᵉ)** *(Sérieuse 10)* : cellules (prisonniers dont **Laria** et manutentionnaires), 2 voyous, et **[[Barushak Ik-Varashma]]** (Créature 11) + 3 **[[Velstrac|velstracs évangélistes]]** ; il fuit vers [[Laslunn]] (carrière) sous 25 PV. Trésor : **Le Registre extraplanaire**, notes disculpant le Nidal.
 
 > [!tip] Ajustement (Guide de fixing)

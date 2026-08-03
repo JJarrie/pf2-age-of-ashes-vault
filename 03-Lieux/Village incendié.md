@@ -19,11 +19,11 @@ Ces abris saisonniers appartenaient au peuple des Éléphants, un groupe d'humai
 
 ## Rencontres & dangers
 - **Créatures** : deux éléphantes (Créature 7) protègent farouchement les lieux, agressives envers quiconque s'approche des maisons brûlées.
-- Un vieil homme, **Edka**, revenu seul chercher à réparer les dégâts, est piégé sous une poutre dans la maison la plus éloignée (appels à l'aide perceptibles à Perception DD 20). Le sauver (Athlétisme DD 22 pour soulever la poutre) calme les éléphantes ; les tuer inflige une pénalité de réputation auprès des Ekujaes (−3 PI).
+- Un vieil homme, **[[Edka]]**, revenu seul chercher à réparer les dégâts, est piégé sous une poutre dans la maison la plus éloignée (appels à l'aide perceptibles à Perception DD 20). Le sauver (Athlétisme DD 22 pour soulever la poutre) calme les éléphantes ; les tuer inflige une pénalité de réputation auprès des Ekujaes (−3 PI).
 - Diriger un animal (Nature DD 28, ou Diplomatie DD 23 avec empathie sauvage) permet d'apaiser les éléphantes sans combat.
 
 ## Secrets (MJ)
-- La plupart des habitants ont fui vers le sud plusieurs jours avant l'arrivée des PJ ; seul Edka est resté.
+- La plupart des habitants ont fui vers le sud plusieurs jours avant l'arrivée des PJ ; seul [[Edka]] est resté.
 - Sauver Edka rapporte 40 PX supplémentaires par PJ ; tuer les éléphantes coûte des points d'influence auprès du clan du Léopard.
 
 ## Liens

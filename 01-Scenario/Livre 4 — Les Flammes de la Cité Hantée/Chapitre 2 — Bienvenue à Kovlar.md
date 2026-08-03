@@ -20,7 +20,7 @@ Audience au Hall des Régents (10 chefs de guilde ; porte-parole **[[Kelda Halri
 
 ## 2. Les tâches des régents *(p. 21-25)* — donnent des **indices sur la Forge cachée**
 1. **Vérifier les murs** (Garnis) — irrégularités des runes de protection (source souterraine).
-2. **Portés disparus** (Pierrené/Dolgindir) — **Zamak** (→ Forge cachée) et **Algret** (→ prison de Cisèlepierre).
+2. **Portés disparus** (Pierrené/Dolgindir) — **Zamak** (→ Forge cachée) et **[[Algret]]** (→ prison de Cisèlepierre).
 3. **Une curieuse expédition** (Nalvuren) — escorter l'archimage au portail des Joyaux.
 4. **Affaires douteuses** (Halrig) — le forgeron **Brigven** (dévot de Droskar) vend des armes défectueuses.
 5. **Terreur profonde** (Chantemarteau) *(Modérée 12)* — le **lac Crabebleu** empoisonné (allié d'Ambromel) ; 2 **serpents lacustres** (Créature 12).
@@ -28,7 +28,7 @@ Audience au Hall des Régents (10 chefs de guilde ; porte-parole **[[Kelda Halri
 
 ## 3. Fausse arrestation & prison de Cisèlepierre *(p. 27-31)*
 - **Fausse arrestation** *(Modérée 12)* : Cisèlepierre envoie des **gardes corrompus** (Créature 12) filer/arrêter les PJ (bouc émissaire). Les suivre → la **[[Prison de Cisèlepierre|prison]]**.
-- **[[Prison de Cisèlepierre]]** *(Sérieuse 13, C1-C5)* : 6 gardes corrompus ; libérer **Algret** (espionne de la guilde des armes) → **preuves** contre Cisèlepierre → son **arrestation** (montée des tensions à Kovlar). *(+120 PX)*
+- **[[Prison de Cisèlepierre]]** *(Sérieuse 13, C1-C5)* : 6 gardes corrompus ; libérer **[[Algret]]** (espionne de la guilde des armes) → **preuves** contre Cisèlepierre → son **arrestation** (montée des tensions à Kovlar). *(+120 PX)*
 
 ## 4. La Forge cachée *(p. 31-35)*
 Temple secret de **Droskar** sous [[Kovlar]] (quartier de Terrefeu), dirigé par **[[Ilssrah Ambromel]]**. Localiser via les **indices** (intermède, DD 36 −2/indice).
@@ -37,11 +37,11 @@ Temple secret de **Droskar** sous [[Kovlar]] (quartier de Terrefeu), dirigé par
   > 2ᵉ occurrence de golems de pierre sur 4 dans l'AP — remplacer par des Golems de fer affaiblis (annonce ceux d'Embermead/Ilssrah plus loin) ou des Centurions en spirale élite, ou utiliser le Rempart de pierre (Remaster). Voir [[Guide de fixing (Kalnix)]].
 - **D2 Couloir** *(Modérée 13)* — le geôlier duergar **[[Kralgurn]]** (Créature 14) + la voleuse **[[Théa]]** (Créature 11).
 - **D3-D4** — esclaves ; **Moulin incessant** (autel de labeur inutile à Droskar) ; **Zamak** ici.
-- **D5 Forge** *(Modérée 13)* — un **rejet de la forge maudit** (Créature 15, mort-vivant, *chaîne d'âme*) ; *bouclier réparateur*.
+- **D5 Forge** *(Modérée 13)* — un **[[Rejet de la forge maudit|rejet de la forge maudit]]** (Créature 15, mort-vivant, *chaîne d'âme*) ; **[[Bouclier réparateur]]**.
 - **D6 Tunnel de sortie** — passe sous les murs jusqu'à **[[Saggorak]]** (zone E1 → chapitre 3).
 
 ## PNJ impliqués
-- Alliés : [[Cour des Régents]] ([[Kelda Halrig]]…) · esclaves libérés (Zamak, Algret)
+- Alliés : [[Cour des Régents]] ([[Kelda Halrig]]…) · esclaves libérés (Zamak, [[Algret]])
 - Adversaires : [[Kolarun Cisèlepierre]] · [[Théa]] · [[Kralgurn]] · [[Ilssrah Ambromel]] · **culte de Droskar**
 
 ## Récompenses & progression

@@ -65,4 +65,5 @@ views:
 ## Liens
 - Précédent : [[Livre 5 — Contre la Triade Écarlate]] · **Conclusion de la campagne**
 - Fil rouge : [[Mengkare]] · [[Dahak]] · [[Emaliza]] · [[orbe des dragons d'or]] · [[Anneau d'Alséta]] · [[Le secret de Mengkare]]
+- Boîte à outils : [[Boîte à outils du Livre 6]]
 - Campagne : [[Âge des Cendres — Tableau de bord]] · Sommaire : [[Sommaires des livres]]

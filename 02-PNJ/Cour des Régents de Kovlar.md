@@ -17,13 +17,13 @@ faction: "[[Cour des Régents de Kovlar]]"
 
 - **[[Kelda Halrig]]** — Maîtresse-Forgeronne, guilde des Enclumeurs (nain, LN). Consciencieuse, honnête, franche ; seule régente qui croit d'emblée en les PJ. Fiche dédiée.
 - **[[Kolarun Cisèlepierre]]** — Cœur de la montagne, régent complice de la **[[Triade écarlate]]** ; a prêté son symbole de régence à **Théa** pour le vol des caveaux. Fiche dédiée.
-- **Torra Garnis** (Toutemenuisière) — nain (f), N, guilde des charpentiers. Curieuse et sagace ; première (avec Cisèlepierre, pour d'autres raisons) à soupçonner une force maléfique derrière les incidents de Kovlar. Peu tolérante envers le manque d'imagination ou le cynisme. *Scepticisme 2 ; piste tâche 1 : Vérifier les murs.*
+- **[[Torra Garnis]]** (Toutemenuisière) — nain (f), N, guilde des charpentiers. Curieuse et sagace ; première (avec Cisèlepierre, pour d'autres raisons) à soupçonner une force maléfique derrière les incidents de Kovlar. Peu tolérante envers le manque d'imagination ou le cynisme. *Scepticisme 2 ; piste tâche 1 : Vérifier les murs.*
 - **Algera Kord** (Chanceuse) — nain (f), CN, guilde des parieurs. Humour cinglant et sarcastique, habituée à être injustement soupçonnée. **Accusée à tort du vol de la pierre runique des caveaux** (voir Secrets). Fiche dédiée : [[Algera Kord]].
-- **Grokar Chantemarteau** (Commandant) — nain (m), LN, guilde des armes. Respecte le courage et la compétence au combat, déteste les sadiques. *Scepticisme 1 ; piste tâche 5 : Terreur profonde.*
-- **Wuldi Fertrempé** (Maind'or) — nain (f), LN, guilde des pièces. Grégaire, accueillante, très au fait de l'actualité ; c'est elle qui découvre et signale le vol de la pierre runique aux caveaux. *Scepticisme 2 ; piste tâche 6 : Un vol dans les caveaux.*
-- **Frastin Pierrené** (Sentinelle) — nain (m), LB, guilde de la foi. Le plus sceptique envers les étrangers armés ; mal à l'aise avec les cultes chaotiques ou mauvais. *Scepticisme 3 ; piste tâche 2 : Portés disparus.*
+- **[[Grokar Chantemarteau]]** (Commandant) — nain (m), LN, guilde des armes. Respecte le courage et la compétence au combat, déteste les sadiques. *Scepticisme 1 ; piste tâche 5 : Terreur profonde.*
+- **[[Wuldi Fertrempé]]** (Maind'or) — nain (f), LN, guilde des pièces. Grégaire, accueillante, très au fait de l'actualité ; c'est elle qui découvre et signale le vol de la pierre runique aux caveaux. *Scepticisme 2 ; piste tâche 6 : Un vol dans les caveaux.*
+- **[[Frastin Pierrené]]** (Sentinelle) — nain (m), LB, guilde de la foi. Le plus sceptique envers les étrangers armés ; mal à l'aise avec les cultes chaotiques ou mauvais. *Scepticisme 3 ; piste tâche 2 : Portés disparus.*
 - **Stosk Dolgindir** (Ornementé) — nain (m), N, guilde des atours. Cousin de la Haute-Médecin Dolgindir ; grand sens de l'esthétique, prompt à commenter les tenues des autres. *Scepticisme 2 ; piste tâche 2 : Portés disparus.*
-- **Hromgar Nalvuren** (Archimage) — nain (m), LN, guilde des sorts. Passionné de magie au point de monopoliser la conversation ; n'apprécie pas les gens qui craignent ou méprisent la magie. *Scepticisme 2 ; piste tâche 3 : Une curieuse expédition.*
+- **[[Hromgar Nalvuren]]** (Archimage) — nain (m), LN, guilde des sorts. Passionné de magie au point de monopoliser la conversation ; n'apprécie pas les gens qui craignent ou méprisent la magie. *Scepticisme 2 ; piste tâche 3 : Une curieuse expédition.*
 - **Natri Dolgindir** (Haute-Médecin) — nain (f), LB, guilde des médecins. Perspicace, douée pour les consensus, peu tolérante envers l'arrogance. Si les PJ gagnent sa confiance, elle leur offre des soins gratuits (long repos = deux fois plus de PV récupérés) durant leur séjour à Kovlar. *Scepticisme 2 ; piste aucune.*
 
 *Kelda Halrig ouvre et préside les échanges avec les PJ au Hall des Régents. Chaque régent pose une question personnelle aux PJ pour les jauger ; leurs réponses font varier le **Scepticisme** du régent (0 = confiance totale, révèle sa piste).* (p. 18-21)
@@ -43,7 +43,7 @@ faction: "[[Cour des Régents de Kovlar]]"
 ## Liens
 
 - Lieu : [[Kovlar]] · [[Hall des Régents]]
-- Membres avec fiche dédiée : [[Kelda Halrig]] · [[Kolarun Cisèlepierre]] · [[Algera Kord]]
+- Membres avec fiche dédiée : [[Kelda Halrig]] · [[Kolarun Cisèlepierre]] · [[Algera Kord]] · [[Grokar Chantemarteau]] · [[Frastin Pierrené]] · [[Hromgar Nalvuren]] · [[Torra Garnis]] · [[Wuldi Fertrempé]]
 - Antagoniste liée : [[Théa]] (agente de la [[Triade écarlate]])
 - Apparaît dans : Chapitre 2 — Bienvenue à Kovlar
 
