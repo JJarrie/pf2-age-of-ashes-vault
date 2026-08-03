@@ -3,7 +3,7 @@ type: seance
 tags:
   - seance
 date: 2026-02-17
-numero:
+numero: 0
 statut: complet
 ---
 

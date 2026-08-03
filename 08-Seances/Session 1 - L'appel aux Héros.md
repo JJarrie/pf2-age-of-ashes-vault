@@ -3,11 +3,11 @@ type: seance
 tags:
   - seance
 date: 2026-03-15
-numero:
+numero: 1
 statut: complet
 ---
 
-# Séance 1 — 2026-07-24
+# Séance 1 — 2026-03-15
 
 ## Objectif de la séance
 
