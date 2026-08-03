@@ -18,6 +18,10 @@ Clore le **grand interlude** ouvert en fin de séance 10 (résumé narratif des 
 - [ ] PNJ à jouer : **[[Helba]]** (pousse le groupe à franchir le portail, au nom des Impétueux-bafouilleurs) · **[[Rénali]]** (guide potentiel côté Mwangi, si les PJ l'associent au voyage) · **[[Jahsi]]** (porte-parole ekujae, invite à **[[Akrivel]]**)
 - [ ] Lieux : **[[Citadelle d'Altaérein]]** (clôture de l'interlude) · **[[Anneau d'Alséta]]** (portail du Chasseur, D7) · **[[Zone relais du portail du Chasseur]]** (tube de lave) · **[[Temple de Kétéphys]]**
 
+## Message de reprise
+
+> 
+
 ## Notes de préparation
 
 **1. Clore l'interlude (montage narratif, pas de jeu case par case).**
