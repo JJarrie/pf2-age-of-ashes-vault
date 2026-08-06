@@ -15,11 +15,11 @@ niveaux: 7
 > Pages du **PDF** (imprimé −2). Partie de [[Livre 2 — La Secte des Braises]].
 
 ## Contexte (MJ) *(p. 44-45)*
-La **[[Triade écarlate]]** a compris que l'or mwangi porte une **résonance draconique** (l'influence de [[Dahak]]) : elle exige de [[Belmazog]] tout l'or « magiquement pur ». Les Griffes de braise ignorent qu'il est **contaminé à l'arsenic** — d'où les mineurs kobolds malades et en fuite (zone A3).
+La **[[Triade écarlate]]** a compris que l'or mwangi porte une **résonance draconique** (l'influence de [[Dahak]]) : elle exige de [[Belmazog]] tout l'or « magiquement pur ». Les [[Griffes de braise]] ignorent qu'il est **contaminé à l'arsenic** — d'où les mineurs kobolds malades et en fuite (zone A3).
 
 ## Défenses désorganisées *(p. 45)*
 - Hors alerte, tous les cultistes sont distraits (**−4 Perception**). Charau-kas et bourbiérins **ne se défendent pas mutuellement**. **[[Hezle]]** hésite à alerter [[Belmazog]] (peur des châtiments). → Les PJ peuvent lancer des **assauts répétés** sans renforts.
-- *Rumeurs* (Perception DD 17, table d6) : mécontentement, or maudit, la Triade, Kyrion, la colonne dans la mare.
+- *Rumeurs* (Perception DD 17, table d6) : mécontentement, or maudit, la Triade, [[Kyrion]], la colonne dans la mare.
 
 ## Zones B1–B12
 - **B1 Approche** — sentier ; odeur de la fosse à feu (Perception DD 12) ; la faune fuit (le vrock, B2).
@@ -44,7 +44,7 @@ La **[[Triade écarlate]]** a compris que l'or mwangi porte une **résonance dra
 ## Récompenses & progression
 - **Renseignements de [[Hezle]]** : rôle de la **[[Triade écarlate]]**, « pureté divine » de l'or, **emplacement de la forteresse** et des colonnes (carte). Coopération obtenue si on la met à l'abri des Ekujaes / la menace / on invoque les kobolds sauvés (*Écailles épineuses*).
 - Destruction de la **colonne violette** (8ᵉ) → dernière couche de l'enveloppe de Dahak abaissée.
-- Trésors de la mine + labo de Hezle. Prépare l'assaut de la **forteresse du Chagrin** (ch. 4).
+- Trésors de la mine + labo de Hezle. Prépare l'assaut de la **[[Forteresse du Chagrin]]** (ch. 4).
 
 ## Liens
 - Précédent : [[Chapitre 2 — Les colonnes de la ruine]] · Suivant : [[Chapitre 4 — L'héritage d'os et de cendres]]

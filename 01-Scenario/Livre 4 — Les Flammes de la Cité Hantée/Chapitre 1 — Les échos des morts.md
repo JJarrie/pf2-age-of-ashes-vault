@@ -27,7 +27,7 @@ Cavernes de l'Ombreterre supérieure (cristaux luminescents).
 
 ## 3. Le Hall des géants voraces *(p. 13-16)*
 Ancien complexe événementiel contre le mur de **[[Saggorak]]**, repaire d'un **clan de gugs** (élèvent des **blêmes** duergars).
-- **B1 Salle des débats** *(Modérée 12)* — 2 **[[Gug|gugs]]** (Créature 10) + un **déculi** (Créature 12) apprivoisé.
+- **B1 Salle des débats** *(Modérée 12)* — 2 **[[Gug|gugs]]** (Créature 10) + un **[[Déculi]]** (Créature 12) apprivoisé.
 - **B2 Hall décrépit** *(Modérée 12)* — 3 gugs ; **Danger : Toile cendrée** (Danger 10, spores).
 - **B3 Ferme blême** *(Triviale 12)* — cellules ; le blême **[[Bouchemorte]]** (informateur : « roi en fusion »).
 - **B4 Cuisine « hantée »** *(Modérée 12)* — un **grikkitog** (Créature 14) déguisé en fantôme nain.
@@ -36,7 +36,7 @@ Ancien complexe événementiel contre le mur de **[[Saggorak]]**, repaire d'un *
 - **B5 Grand hall** *(Sérieuse 12)* — **[[Gug|Xevalorg]]** (gug savant, Créature 13, dévot d'Azathoth) + 3 gugs. **Repos sûr** possible ici après (les morts-vivants évitent les gugs).
 
 ## 4. Rencontrer Parjil *(p. 16-17)*
-En sortant, les PJ entrent dans **[[Saggorak]]** (ville sombre, morts-vivants). L'éclaireuse **[[Parjil Longuetresse]]** (naine, prêtresse de **Magrim**) les hèle : si héros, elle les guide vers **[[Kovlar]]** (~1 h) pour alerter la **cour des Régents**. Elle est **surprise** par l'existence de l'aiudara et par la rumeur d'un **roi-dragon** / de la [[Triade écarlate]].
+En sortant, les PJ entrent dans **[[Saggorak]]** (ville sombre, morts-vivants). L'éclaireuse **[[Parjil Longuetresse]]** (naine, prêtresse de **Magrim**) les hèle : si héros, elle les guide vers **[[Kovlar]]** (~1 h) pour alerter la **[[Cour des Régents|cour des Régents]]**. Elle est **surprise** par l'existence de l'aiudara et par la rumeur d'un **roi-dragon** / de la [[Triade écarlate]].
 
 ## Rencontres (récap)
 | Lieu   | Rencontre                          | Diff.                   |             |

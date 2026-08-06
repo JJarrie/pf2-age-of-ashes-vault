@@ -15,7 +15,7 @@ niveaux: 5-6
 > Pages du **PDF** (imprimé −2). Partie de [[Livre 2 — La Secte des Braises]].
 
 ## 1. Réparer & franchir le portail du Chasseur *(p. 9-11)*
-- **Réparer** (activité *Modérée 5*, Artisanat ou Vol **DD 24**, 1 h ; la [[Pointe de flèche du chasseur]] fait office de kit) — ou faire appel aux maçons de [[Brèchemont]] (Améra Lang / Rorsk Hachefléau, 100 po). *(+80 PX)*
+- **Réparer** (activité *Modérée 5*, Artisanat ou Vol **DD 24**, 1 h ; la [[Pointe de flèche du chasseur]] fait office de kit) — ou faire appel aux maçons de [[Brèchemont]] ([[Améra Lang]] / [[Rorsk Hachefléau]], 100 po). *(+80 PX)*
 - **Activer** (contact avec la pointe de flèche) → brume dorée/argentée ; portail ouvert 10 min.
 - **Zone relais** = tube de lave (voir [[Zone relais du portail du Chasseur]]), **Sérieuse 5** à cause du **danger Vision de Dahak** (Danger 8, souffle de feu).
 

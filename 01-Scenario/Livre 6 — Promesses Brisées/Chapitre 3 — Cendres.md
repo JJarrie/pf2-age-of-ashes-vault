@@ -17,21 +17,21 @@ niveaux: 20
 - Apprendre/modifier le rituel (via **[[Jonivar]]**, **[[Mengkare]]** allié, ou étude des notes E7). Une créature qui connaît le rituel sert de **point d'ancrage** (Mengkare ou Jonivar se portent volontaires — évite qu'un PJ reste en arrière).
 
 ## Le [[Palier d'Alséta]] *(p. 53-63)*
-Accès en apposant les **5 clefs** (ou test DD 45) sur un portail. **Drain d'âme** : chaque round non protégé, l'état **condamné** augmente (mort → **âme-en-peine des aiudaras**).
+Accès en apposant les **5 clefs** (ou test DD 45) sur un portail. **Drain d'âme** : chaque round non protégé, l'état **condamné** augmente (mort → **[[Âme-en-peine des aiudaras|âme-en-peine des aiudaras]]**).
 - **F1** *(Modérée 20)* — plate-forme centrale à 5 arches ; **3 [[Vazgorlu|vazgorlus]]** *(Créature 20)*.
-- **F2 La demeure de Candlaron** *(Faible 20)* — l'**[[Écho de Candlaron]]** *(Créature 21, fantôme)*, hôte amical (refuge) qui **devient hostile** après 3 nodules purifiés.
+- **F2 [[La demeure de Candlaron]]** *(Faible 20)* — l'**[[Écho de Candlaron]]** *(Créature 21, fantôme)*, hôte amical (refuge) qui **devient hostile** après 3 nodules purifiés.
 
 ### Les 5 nodules *(un par livre — purifier = bonus permanent)*
 - **G — portail des Joyaux** *(Modérée 20)* [Livre 4] : le magicien **[[Ilgreth]]** *(Créature 20)* + 2 dragons rouges. *→ bonus vs contrôle mental.*
 - **H — portail du Crépuscule** *(Sérieuse 20)* [Livre 5] : **3 Xotanis** *(Créature 20)*. *→ résistance feu 20.*
 
 > [!tip] Ajustements (Guide de fixing)
-> Xotani doit avoir **Guérison rapide** au lieu de *Régénération* (sinon littéralement intuable). Remplacer aussi les 3 Xotani par 1 Xotani + 4 Rejetons de Xotani élite (affrontement réputé le plus dur du livre, et étrange narrativement avec 3 exemplaires d'un unique). Voir [[Guide de fixing (Kalnix)]].
+> Xotani doit avoir **Guérison rapide** au lieu de *Régénération* (sinon littéralement intuable). Remplacer aussi les 3 Xotani par 1 Xotani + 4 [[Rejetons de Xotani]] élite (affrontement réputé le plus dur du livre, et étrange narrativement avec 3 exemplaires d'un unique). Voir [[Guide de fixing (Kalnix)]].
 
-- **I — portail du Chasseur** *(Sérieuse 20)* [Livre 2] : un **tzitzimitl** *(Créature 19)* + 4 âmes-en-peine. *→ bonus vs négatif/drainé.*
+- **I — portail du Chasseur** *(Sérieuse 20)* [Livre 2] : un **[[Tzitzimitl|tzitzimitl]]** *(Créature 19)* + 4 [[Âme-en-peine des aiudaras|âmes-en-peine]]. *→ bonus vs négatif/drainé.*
 
 > [!warning] Avertissement (Guide de fixing)
-> Utiliser la version corrigée de la Tzitzimitl parue dans le **Bestiaire 3**, pas celle du livre. Voir [[Guide de fixing (Kalnix)]].
+> Utiliser la version corrigée de la **[[Tzitzimitl]]** parue dans le **Bestiaire 3**, pas celle du livre. Voir [[Guide de fixing (Kalnix)]].
 
 - **J — portail des Songes** *(Modérée 20)* [Livre 3] : faux **[[Barzillai Thrune]]** = 2 **[[Diantrefosse|diantrefosses]]** *(Créature 20)*. *→ vision lucide 1/jour.*
 
@@ -50,7 +50,7 @@ Les 5 nodules purifiés, tout accès au palier mène désormais au **Marais d'Ad
 > Combat jugé peu menaçant tel quel. Voir détail complet (danger « Puits des Venins » forçant le mouvement, retrait de sorts inutiles, gabarit 6×6, nerf optionnel d'*Invocation de l'Anima*) dans [[Guide de fixing (Kalnix)]].
 
 ## Conclure l'aventure *(p. 65-67)*
-La manifestation vaincue, le palier **s'effondre** et éjecte les PJ par le portail de la Vengeance. **Fin de l'Âge des Cendres** : plus jamais de tempêtes draconiques. Si **[[Mengkare]]** est vivant et allié, les PJ sont **célébrés** (le *jour de Promesse*) ; sinon, ils quittent Herméa discrètement.
+La manifestation vaincue, le palier **s'effondre** et éjecte les PJ par le portail de la Vengeance. **Fin de l'Âge des Cendres** : plus jamais de tempêtes draconiques. Si **[[Mengkare]]** est vivant et allié, les PJ sont **célébrés** (le *jour de Promesse*) ; sinon, ils quittent [[Herméa]] discrètement.
 
 ## Liens
 - Livre : [[Livre 6 — Promesses Brisées]] · Préc. : [[Chapitre 2 — Le prix du paradis]]

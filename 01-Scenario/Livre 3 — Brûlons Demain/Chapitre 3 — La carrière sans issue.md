@@ -15,7 +15,7 @@ niveaux: 11
 > Pages du **PDF** (imprimé −2). Partie de [[Livre 3 — Brûlons Demain]].
 
 ## En direction du sud *(p. 48-49)*
-- Via **[[Pierreblanche]]** (baron **Canton Jhaltero**, propriétaire de la carrière fermée) : il révèle les « chambres hantées » (sanctuaire de Minderhal) et s'inquiète de ses gardes disparus.
+- Via **[[Pierreblanche]]** (baron **[[Canton Jhaltero]]**, propriétaire de la carrière fermée) : il révèle les « chambres hantées » (sanctuaire de Minderhal) et s'inquiète de ses gardes disparus.
 - Rencontres de route optionnelles : **[[Roussalka]]**, **cauthooj**.
 
 ## Contexte de la carrière (MJ) *(p. 49)*
@@ -29,7 +29,7 @@ niveaux: 11
 
 > [!tip] Ajustement (Guide de fixing)
 > J3 : Malfrats → **Démonologistes**. J4 : la Brute → un **Raja Rakshasa** déguisé en Brute (effet de surprise). Voir la diversification des statblocs Triade dans [[Guide de fixing (Kalnix)]].
-- **J5 Quartiers des géants** *(Modérée 11)* — 4 **géants de pierre d'élite** (Créature 9, maquillés en crânes, fidèles de Jaggaki).
+- **J5 Quartiers des géants** *(Modérée 11)* — 4 **géants de pierre d'élite** (Créature 9, maquillés en crânes, fidèles de [[Jaggaki]]).
 - **J6 Vestibule** *(Modérée 11)* — 4 **[[Ours blême|ours blêmes]]** (Créature 9, morts-vivants).
 - **J7 Sanctuaire de Minderhal** *(Sérieuse 11)* — **[[Jaggaki]]** (liche, Créature 13) + 2 géants ; runes jotun (portail vers Cimepierre, en réalité inactivable). *Négociable (traître).*
 
@@ -47,15 +47,15 @@ niveaux: 11
 
 ## Le combat final (J11) *(p. 56-58)*
 - Laslunn **ouvre les écluses** dès le combat (dilemme : sauver les esclaves de J2 ou la poursuivre). Fuit sous 30 PV si elle le peut, sinon combat à mort.
-- **Ses notes (MJ)** : elle soupçonne la Triade de vouloir **transformer l'[[Anneau d'Alséta]] en arme** ; l'**[[Œil du sage]]** active le **portail des Joyaux** ; elle comptait s'en servir pour asseoir son influence sur sa supérieure **Ilssrah Ambromel** (qui sécurise l'autre accès sous les **Cinq Rois** → [[Livre 4 — Les Flammes de la Cité Hantée]]) ; elle **s'impatiente** et voudrait assaillir **[[Brèchemont]]**.
+- **Ses notes (MJ)** : elle soupçonne la Triade de vouloir **transformer l'[[Anneau d'Alséta]] en arme** ; l'**[[Œil du sage]]** active le **portail des Joyaux** ; elle comptait s'en servir pour asseoir son influence sur sa supérieure **[[Ilssrah Ambromel]]** (qui sécurise l'autre accès sous les **Cinq Rois** → [[Livre 4 — Les Flammes de la Cité Hantée]]) ; elle **s'impatiente** et voudrait assaillir **[[Brèchemont]]**.
 
 ## PNJ impliqués
 - Adversaires : [[Laslunn]] (boss) · [[Vaklish]] · [[Jaggaki]] · [[Géant de l'ombre|Aadrushian]] · [[Barushak Ik-Varashma]]
-- Allié : Canton Jhaltero ([[Pierreblanche]])
+- Allié : [[Canton Jhaltero]] ([[Pierreblanche]])
 
 ## Conclusion de l'aventure *(p. 57)*
-- Laslunn vaincue → la Triade **abandonne le Corbel** (pour l'instant) et **prend les PJ au sérieux**.
-- **Récompenses** : [[Réseau Campanule]] ([[Nolly Peltry]] — archétype de cultivateur du Campanule), [[Lacunafex]] ([[Mialari Docur]] — dons), **conseil d'Argent** (100/200 po), **cour des Ombres** (objet niv. 12 si le Nidal est disculpé).
+- Laslunn vaincue → la Triade **abandonne le [[Corbel]]** (pour l'instant) et **prend les PJ au sérieux**.
+- **Récompenses** : [[Réseau Campanule]] ([[Nolly Peltry]] — archétype de cultivateur du Campanule), [[Lacunafex]] ([[Mialari Docur]] — dons), **[[Conseil d'Argent|conseil d'Argent]]** (100/200 po), **cour des Ombres** (objet niv. 12 si le [[Nidal]] est disculpé).
 - **[[Œil du sage]]** récupéré → ouvre le **[[Livre 4 — Les Flammes de la Cité Hantée]]**.
 
 ## Liens

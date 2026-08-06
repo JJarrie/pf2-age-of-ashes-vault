@@ -16,7 +16,7 @@ niveaux: 15
 Zone relais d'inspiration **findeladlarienne** (élégance elfique), ouverte avec le **[[Ciseau d'orientation]]** rapporté du [[Livre 4 — Les Flammes de la Cité Hantée|Livre 4]]. Elle débouche sur le désert de Katapesh.
 
 - **Danger : Éternel vieillissement des elfes** *(Danger 17)* — piège magique findeladlarien vieillissant les intrus.
-- **Golems de pierre** sortis des fresques murales animées.
+- **[[Golem de pierre|Golems de pierre]]** sortis des fresques murales animées.
 - **[[Zaramuun]]** *(Créature 16)* — gardien élémentaire/génie du lieu.
 
 > [!tip] Ajustement (Guide de fixing)
@@ -31,14 +31,14 @@ Ville-marché gnome bâtie sur les ruines d'un royaume oublié, prise dans une *
 - **Cause de la tempête** : **[[La Plainte qui érode]]** *(Créature 17, variante de wendigo des sables)*, alliée à des **[[Uthul|uthuls]]** *(Créature 14, élémentaires de sable)*. Le wendigo n'est **destructible qu'avec du fer froid** (régénération 30 désactivée par le fer froid ; une arme adéquate se trouve dans les trésors du **marché bleu**).
 - **[[Satla Kivarn]]** — maîtresse du souk, organise la résistance et recrute les PJ.
 - **Le monticule royal** : **[[Narvimelbs]]**, gnome hautain se prétendant « Haut roi », terré dans son palais. Le convaincre d'aider la ville demande **3 tests de compétence DD 36** (sociales, ou un concours de boisson en Vigueur DD 36) avant 2 échecs.
-- **Éloisil** — gnome victime de la **malédiction du wendigo**, en pleine transformation ; il faut le **ligoter, lever la malédiction ou le tuer** avant qu'il ne terrorise le Bassin.
+- **[[Éloisil]]** — gnome victime de la **malédiction du wendigo**, en pleine transformation ; il faut le **ligoter, lever la malédiction ou le tuer** avant qu'il ne terrorise le Bassin.
 - **Récupérer des équipements** au marché bleu : 3 succès (tests DD 34 Artisanat/Perception/Vol, 10 min d'exposition chacun) ; butin utile + arme en fer froid.
 
 ### Récompenses *(p. 17)*
 Après la mort du wendigo, la tempête se dissipe en 12 h. Reconnaissance de la ville : **57 pp, 1 376 po, 1 420 pa** (monnaies de 27 nations), plus de Satla un **élixir d'œil de faucon majeur** et un **élixir de vie majeur**.
 
 ## C. Après la tempête — l'accroche *(p. 15)*
-Des rumeurs sur la **[[Triade écarlate]]** enflamment la ville : l'antiquaire gnome **[[Benneb]]** a été **enlevé et détroussé** par des agents de la Triade (graffiti « **T.E.** », chariot pillé, traces de lutte) qui ont filé vers **[[Katapesh]]**. Une cargaison de métaux rares a également disparu (vitale pour l'entreprise de **Mekrem Oagli**, voir Ch. 2 p. 38).
+Des rumeurs sur la **[[Triade écarlate]]** enflamment la ville : l'antiquaire gnome **[[Benneb]]** a été **enlevé et détroussé** par des agents de la Triade (graffiti « **T.E.** », chariot pillé, traces de lutte) qui ont filé vers **[[Katapesh]]**. Une cargaison de métaux rares a également disparu (vitale pour l'entreprise de **[[Mekrem Oagli]]**, voir Ch. 2 p. 38).
 
 **[[Satla Kivarn]]**, ulcérée, engage les PJ (**2 000 po** pour 10 jours) pour remonter la piste de Benneb à Katapesh et frapper la Triade. Elle offre ses nombreuses **relations dans la capitale** — aide précieuse au **[[Chapitre 2 — La triple défaite]]**.
 

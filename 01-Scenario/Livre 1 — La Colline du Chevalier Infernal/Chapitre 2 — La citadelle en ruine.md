@@ -43,7 +43,7 @@ Progression salle par salle. Rencontres clés en gras.
 - **A13. Tribunal de la Pointe** *(Modérée 1)* — **2 [[Carapace funeste|carapaces funestes]]** dans la mare. *(p. 25-26)*
 - **A14. Salle d'attente** — réserve du warg de A16.
 - **A15. Annexe du tribunal** — tanière de wargs ; **chiots wargs** (dilemme moral, voir [[Warg]]). *(p. 26)*
-- **A16. Bureau du licteur** *(Faible 1)* — **[[Warg]]** ; livre du père d'Alak (*Chevalier infernal T. Stagram*) → cadeau pour [[Alak Stagram]]. *(p. 26-27)*
+- **A16. Bureau du licteur** *(Faible 1)* — **[[Warg]]** ; livre du père d'Alak (*[[T. Stagram|Chevalier infernal T. Stagram]]*) → cadeau pour [[Alak Stagram]]. *(p. 26-27)*
 - **A17. Salle des archives** *(Faible 1)* — **3 [[Rat géant|rats géants]]** ; 2 potions de guérison mineures. *(p. 27)*
 - **A18. Salle de lecture** / **A20. Archives juridiques** — historique de l'ordre de la Pointe (Société DD 15).
 - **A19. Salle des greffiers** *(Faible 1)* — **[[Chauve-souris géante]]** ; trésors variés (élixirs, cristal de puissance…). *(p. 27-28)*
@@ -77,8 +77,8 @@ Six bûchers, dont 3 allumés (signal de détresse). **[[Calmont]]** tient **[[H
 
 ## Récompenses & progression
 - PX de rencontres + **60 PX** (sauver les chiots wargs A15) + **60 PX** (livre à Alak) + **60 PX** (Alak comme allié) + **120 PX** (sauver les gobelins) + **60 PX** (Calmont parle de l'Anneau).
-- **Révélations d'intrigue** : l'**[[Anneau d'Alséta]]**, les **[[Griffes de braise]]**, le lien avec l'**Étendue du Mwangi** (grauladon hors de son climat, Arcanes DD 16), la piste **[[Voz Lirayne]]**.
-- **Objets de campagne** évoqués par Alak : le **titre de propriété de la citadelle** (caché ; l'inventeur en hériterait) et son **anneau sigillaire familial** (dans les cryptes, ch. 3).
+- **Révélations d'intrigue** : l'**[[Anneau d'Alséta]]**, les **[[Griffes de braise]]**, le lien avec l'**[[Étendue du Mwangi]]** (grauladon hors de son climat, Arcanes DD 16), la piste **[[Voz Lirayne]]**.
+- **Objets de campagne** évoqués par Alak : le **[[Titre de propriété de la citadelle d'Altaérein|titre de propriété de la citadelle]]** (caché ; l'inventeur en hériterait) et son **anneau sigillaire familial** (dans les cryptes, ch. 3).
 - **Accès aux cryptes** (passage secret → B1) : ouvre le [[Chapitre 3 — La citadelle inférieure]].
 
 ## Bifurcations & imprévus (MJ)

@@ -22,7 +22,7 @@ Le tunnel (B17) débouche dans la cave de l'**[[Oreille confite]]**. **[[Roxie D
 
 ## 2. La Maison du bel ouvrage *(p. 48-49)*
 Boutique **fermée** (Voz a fui). Entrée : crochetage (Vol DD 20), effraction (Athlétisme DD 16, Discrétion DD 25) ou **mandat du conseil** (Diplomatie DD 18 auprès de [[Greta Gardania]]).
-- **Salle de recherche** : porte **piégée** (*Chambranle à pics*, Danger 4, Discrétion/Désamorçage DD 25/20). Notes : « **Entrée de l'Anneau d'Alséta — Voie du gardien** » (Société DD 17) ; **histoire secrète de Brèchemont** (+100 PX) — voir [[Le secret de Mengkare]].
+- **Salle de recherche** : porte **piégée** (*Chambranle à pics*, Danger 4, Discrétion/Désamorçage DD 25/20). Notes : « **Entrée de l'Anneau d'Alséta — Voie du gardien** » (Société DD 17) ; **histoire secrète de [[Brèchemont]]** (+100 PX) — voir [[Le secret de Mengkare]].
 - **Appartements de Voz** : livre *Brèchemont, l'avant-poste de la liberté* ; parchemins ; notes confirmant l'**[[Anneau d'Alséta]]**.
 - *Registre* : achat récent du parchemin d'invocation (celui volé par [[Calmont]]).
 
@@ -73,13 +73,13 @@ Réseau menant sous la [[Colline du Chevalier infernal]] jusqu'à l'Anneau.
 
 ## Révélations d'intrigue (MJ)
 - **[[Le secret de Mengkare]]** : le héros fondateur **Lamond Brècheton** était **[[Mengkare]]**, un dragon d'or, déguisé (Voz l'a manqué). Écaille dorée en D1.
-- **[[Triade écarlate]]** : guilde de Katapesh (façade) finançant Voz ; correspondant « **Laslunn** » (réapparaît au Livre 3).
-- **[[Anneau d'Alséta]]** : 6 aiudaras vers 6 destinations (Kyonin détruit, Ombreterre/Saggorak, Katapesh/Plaine-du-Trouveur, Mwangi, Herméa, côte du Corbel) — chacune ouvre un futur livre.
-- Le plan des **[[Griffes de braise]]** : réactiver le **portail du Chasseur** (clef = [[Pointe de flèche du chasseur]]) ; commandant **Belmazog** (demi-dragon) au Mwangi ; les elfes **ekujaes** bloquent l'accès.
+- **[[Triade écarlate]]** : guilde de [[Katapesh]] (façade) finançant Voz ; correspondant « **[[Laslunn]]** » (réapparaît au Livre 3).
+- **[[Anneau d'Alséta]]** : 6 aiudaras vers 6 destinations (Kyonin détruit, [[Ombreterre]]/[[Saggorak]], [[Katapesh]]/[[Plaine-du-Trouveur]], [[Étendue du Mwangi|Mwangi]], [[Herméa]], [[Corbel|côte du Corbel]]) — chacune ouvre un futur livre.
+- Le plan des **[[Griffes de braise]]** : réactiver le **[[Zone relais du portail du Chasseur|portail du Chasseur]]** (clef = [[Pointe de flèche du chasseur]]) ; commandant **[[Belmazog]]** (demi-dragon) au **[[Étendue du Mwangi|Mwangi]]** ; les elfes **[[Ekujae|ekujaes]]** bloquent l'accès.
 
 ## Conclusion & récompenses *(p. 63)*
 - **Titre de propriété** → les PJ peuvent **posséder la [[Citadelle d'Altaérein]]** et en faire une base (restauration au Livre 2). Alak se porte garant auprès de l'ordre.
-- Fin d'aventure : niveau **5**. Transition vers **[[Livre 2 — La Secte des Braises]]** (via le portail du Chasseur, une fois réparé).
+- Fin d'aventure : niveau **5**. Transition vers **[[Livre 2 — La Secte des Braises]]** (via le [[Zone relais du portail du Chasseur|portail du Chasseur]], une fois réparé).
 
 ## Liens
 - Précédent : [[Chapitre 3 — La citadelle inférieure]] · Suivant : [[Livre 2 — La Secte des Braises]]

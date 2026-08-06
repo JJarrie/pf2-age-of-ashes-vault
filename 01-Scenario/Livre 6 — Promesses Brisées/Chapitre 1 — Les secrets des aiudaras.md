@@ -28,7 +28,7 @@ Activer le dernier portail libère l'énergie de la manifestation, qui déchaîn
 > [!tip] Ajustement (Guide de fixing)
 > Laisser 10-30 minutes de repos (sans repos complet) entre les événements de cette vague selon leur enchaînement, à préciser aux joueurs. Voir [[Guide de fixing (Kalnix)]].
 
-4. **Le Cercle des fontaines** *(Sérieuse 18)* — 3 tempêtes draconiques animées attaquent les châteaux d'eau.
+4. **[[Cercle des fontaines|Le Cercle des fontaines]]** *(Sérieuse 18)* — 3 tempêtes draconiques animées attaquent les châteaux d'eau.
 
 > [!tip] Changement de rencontre (Guide de fixing)
 > Remplacer les 3 tempêtes draconiques animées par un dragon antique de chaque couleur chromatique (blanc, noir, vert affaibli, bleu affaibli, rouge affaibli) ; porter à 4 rounds le temps pour détruire une tour d'eau (5 assaillants). Voir [[Guide de fixing (Kalnix)]].
@@ -53,7 +53,7 @@ Activer le dernier portail libère l'énergie de la manifestation, qui déchaîn
 Selon les **points de victoire** (≤5 catastrophe … ≥18 dégâts superficiels) : ampleur des pertes de Brèchemont, état de la citadelle, PX (jusqu'à 120). Le corps de la manifestation tombe, mais son **énergie retourne dans sa prison** (→ Chapitre 3).
 
 ## La [[Zone relais du portail de la Vengeance]] *(p. 19-21)*
-La manifestation apaisée, le portail s'ouvre normalement vers la **Douce chapelle** (zone relais dédiée à **Calistria**, bâtie par **[[Candlaron le Sculpteur]]**). A1-A4 : tempêtes draconiques animées résiduelles (A1), le danger *La vengeance de Damurdielle* (apparition elfe, *Danger 19*, A2), trésors (A3), et la **salle du portail** (A4) → **[[Antre de Mengkare]]** sur **[[Herméa]]** (zone B1).
+La manifestation apaisée, le portail s'ouvre normalement vers la **Douce chapelle** (zone relais dédiée à **[[Calistria]]**, bâtie par **[[Candlaron le Sculpteur]]**). A1-A4 : tempêtes draconiques animées résiduelles (A1), le danger *La vengeance de [[Damurdielle]]* (apparition elfe, *Danger 19*, A2), trésors (A3), et la **salle du portail** (A4) → **[[Antre de Mengkare]]** sur **[[Herméa]]** (zone B1).
 
 ## Secrets (MJ)
 - Réactiver **tous** les portails de l'Anneau était nécessaire pour libérer la manifestation : les PJ, sans le savoir, ont déclenché l'assaut. L'énergie ne peut « jaillir d'un coup » — d'où les vagues, puis le repli dans la prison.

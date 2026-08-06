@@ -15,13 +15,13 @@ niveaux: 17-20
 > Pages du **PDF** (imprimé −2). Suite et **conclusion** de [[Livre 5 — Contre la Triade Écarlate]].
 
 ## Contexte (MJ) *(p. 4-7)*
-- Depuis la Chute, une **manifestation de [[Dahak]]** (avatar mineur) est **emprisonnée** dans les interstices de l'**[[Anneau d'Alséta]]** par l'**[[Invocation d'anima]]** des elfes ekujaes. Réactiver **tous** les portails **déverrouille** sa prison.
+- Depuis la Chute, une **manifestation de [[Dahak]]** (avatar mineur) est **emprisonnée** dans les interstices de l'**[[Anneau d'Alséta]]** par l'**[[Invocation d'anima]]** des elfes [[Ekujae|ekujaes]]. Réactiver **tous** les portails **déverrouille** sa prison.
 - **[[Mengkare]]** a découvert le portail de la Vengeance sous son antre, appris l'existence de la manifestation, et conçu la **Glorieuse Entreprise** : bâtir une cité d'« âmes parfaites » (**Promesse**) pour les **sacrifier** via l'Invocation d'anima et **détruire Dahak**. *Faille qu'il ignore : le rituel exige le **consentement** des sacrifiés.*
-- **[[Emaliza]]** (sœur d'Uri Zandivar, haute conseillère d'Herméa) a détourné la **[[Triade écarlate]]** et fait reconstituer l'**[[orbe des dragons d'or]]** pour **asservir Mengkare** et prendre Golarion en otage. L'orbe imparfait est désormais entre ses mains.
+- **[[Emaliza]]** (sœur d'[[Uri Zandivar]], haute conseillère d'Herméa) a détourné la **[[Triade écarlate]]** et fait reconstituer l'**[[orbe des dragons d'or]]** pour **asservir Mengkare** et prendre Golarion en otage. L'orbe imparfait est désormais entre ses mains.
 
 ## Déroulé — chapitres
 1. **[[Chapitre 1 — Les secrets des aiudaras]]** — *PDF p. 6-21* — Ouvrir le portail de la Vengeance déchaîne le **châtiment de Dahak** (3 vagues d'attaques sur la citadelle et Brèchemont, points de victoire), puis la **manifestation mineure de [[Dahak]]** *(Créature 22)*. Exploration de la **[[Zone relais du portail de la Vengeance]]** (Douce chapelle). (niv. 17→18)
-2. **[[Chapitre 2 — Le prix du paradis]]** — *PDF p. 22-51* — L'**[[Antre de Mengkare]]** (rencontre d'**[[Emaliza]]** & **[[Rinnarv Bontimar]]**), la cité de **Promesse**, l'infiltration de la **[[Citadelle Dorée]]** (Ingnovim, Jonivar, éclats de l'orbe), et la **confrontation avec [[Mengkare]]** *(Créature 23)* : le **convaincre** (jauge de doute) ou le **combattre**. (niv. 18→19)
+2. **[[Chapitre 2 — Le prix du paradis]]** — *PDF p. 22-51* — L'**[[Antre de Mengkare]]** (rencontre d'**[[Emaliza]]** & **[[Rinnarv Bontimar]]**), la cité de **Promesse**, l'infiltration de la **[[Citadelle Dorée]]** (Ingnovim, [[Jonivar]], éclats de l'orbe), et la **confrontation avec [[Mengkare]]** *(Créature 23)* : le **convaincre** (jauge de doute) ou le **combattre**. (niv. 18→19)
 3. **[[Chapitre 3 — Cendres]]** — *PDF p. 52-67* — L'**[[Invocation d'anima]] modifiée**, le **[[Palier d'Alséta]]** (5 nodules rappelant chaque livre), puis l'ultime combat contre la **[[Manifestation de Dahak]]** *(Créature 24)* dans le **[[Marais d'Adamantium]]**. (niv. 20)
 
 **Annexes** : *Herméa* (gazetier, p. 69-78) · Boîte à outils (stat blocks : [[Mengkare]] p. 90, [[Emaliza]] p. 86, Invocation d'anima p. 74 ; p. 79+).

@@ -16,7 +16,7 @@ niveaux: 15-17
 
 ## Contexte (MJ) *(p. 4-8)*
 - La **[[Triade écarlate]]** — esclavagistes, trafiquants et négociants sans scrupules — opère depuis **[[Katapesh]]**, la « Cité du commerce », où l'esclavage est légal et le secret facile à acheter. Son véritable fondateur et chef est **[[Uri Zandivar]]**, qui dirige depuis une **pyramide rouge** cachée dans le désert.
-- Depuis quatre livres, la Triade **reconstruit l'[[orbe des dragons d'or]]** : chaque éclat récupéré (Colline du Chevalier infernal, Mwangi, Corbel, Ombreterre) a convergé vers Katapesh. Zandivar croit servir ses propres intérêts, mais il n'est en réalité qu'un **pion de [[Mengkare]]**.
+- Depuis quatre livres, la Triade **reconstruit l'[[orbe des dragons d'or]]** : chaque éclat récupéré ([[Colline du Chevalier infernal]], Mwangi, [[Corbel]], [[Ombreterre]]) a convergé vers Katapesh. Zandivar croit servir ses propres intérêts, mais il n'est en réalité qu'un **pion de [[Mengkare]]**.
 - **Révélation centrale (MJ)** : ce n'est pas la Triade qui manipule Mengkare, mais l'inverse. Le dragon d'or veut réunir l'orbe pour son propre dessein (→ [[Le secret de Mengkare]], culmination au [[Livre 6 — Promesses Brisées]]).
 
 ## Accroche / mise en place *(p. 6)*

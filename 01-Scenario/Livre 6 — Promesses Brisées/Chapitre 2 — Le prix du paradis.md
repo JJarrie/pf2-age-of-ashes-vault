@@ -31,7 +31,7 @@ Capitole de Promesse ; trois complexes autour d'une salle centrale (gardes trié
 - **Archives (E)** : gardées par le **[[Gardien d'éclat draconique]]** *(Créature 22)*. **E7 archives de Mengkare** (notes sur l'Invocation d'anima — révèlent la **faille du consentement** ; histoire de Mengkare). **E8 chambre forte** (derniers **éclats de l'orbe**).
 
 > [!tip] Histoire (Guide de fixing)
-> Aux **archives citoyennes (E5)**, permettre aux PJ de fouiller les registres pour découvrir les vrais noms d'Emaliza et d'Inizra et confirmer qui est la sœur d'Uri (DD croissants selon le mystère voulu). Voir [[Guide de fixing (Kalnix)]].
+> Aux **archives citoyennes (E5)**, permettre aux PJ de fouiller les registres pour découvrir les vrais noms d'Emaliza et d'Inizra et confirmer qui est la sœur d'[[Uri Zandivar|Uri]] (DD croissants selon le mystère voulu). Voir [[Guide de fixing (Kalnix)]].
 
 ## La rencontre avec Mengkare *(p. 45-51)*
 Après 3 jours, **[[Mengkare]]** *(Créature 23)* revient et convoque les PJ (salle du conseil C1). Débat : **jauge de doute** (départ 10 ; ≥ 21 = il se repent). Arguments porteurs : *Dahak est le vrai ennemi*, *le libre arbitre / le consentement*, *modifier l'Invocation*, *la trahison d'Emaliza*, *la vérité sur la Triade*, *souviens-toi de ton passé*…
@@ -41,10 +41,10 @@ Après 3 jours, **[[Mengkare]]** *(Créature 23)* revient et convoque les PJ (sa
 ## Secrets (MJ)
 
 > [!tip] Histoire (Guide de fixing)
-> Les membres du conseil n'ont plus de nom de famille, remplacé par « d'Herméa » (renforcé par le contrat de citoyenneté) — évite la question « quel est ton nom de famille ? » qui trahirait le lien de parenté avec Uri. Voir [[Guide de fixing (Kalnix)]].
+> Les membres du conseil n'ont plus de nom de famille, remplacé par « d'Herméa » (renforcé par le contrat de citoyenneté) — évite la question « quel est ton nom de famille ? » qui trahirait le lien de parenté avec [[Uri Zandivar|Uri]]. Voir [[Guide de fixing (Kalnix)]].
 
 - L'**Invocation d'anima** de Mengkare est **vouée à l'échec** : les citoyens ne consentent pas à leur sacrifice. La révéler à Mengkare (E7 / **[[Jonivar]]**) le fait douter (+2 automatique).
-- **[[Emaliza]]** veut brandir Mengkare + Dahak comme armes pour rançonner Golarion.
+- **[[Emaliza]]** veut brandir Mengkare + [[Dahak]] comme armes pour rançonner Golarion.
 
 ## Liens
 - Livre : [[Livre 6 — Promesses Brisées]] · Préc. : [[Chapitre 1 — Les secrets des aiudaras]] · Suiv. : [[Chapitre 3 — Cendres]]

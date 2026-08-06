@@ -15,16 +15,16 @@ niveaux: 9-12
 > Pages du **PDF** (imprimé −2). Suite de [[Livre 2 — La Secte des Braises]].
 
 ## Contexte (MJ) *(p. 6-7)*
-La **[[Triade écarlate]]** (fondée par [[Mengkare]] en 4607, devenue esclavagiste) se diversifie : **[[Laslunn]]**, second lieutenant d'**Uri Zandivar**, réactive les vieux réseaux d'esclavagistes chélaxiens depuis le **[[Corbel]]** (ex-province du Chéliax). Son QG était aux **Importations du Crépuscule** (Kintargo) ; elle s'est ensuite retirée dans une **carrière de granit** (Ménador).
+La **[[Triade écarlate]]** (fondée par [[Mengkare]] en 4607, devenue esclavagiste) se diversifie : **[[Laslunn]]**, second lieutenant d'**[[Uri Zandivar]]**, réactive les vieux réseaux d'esclavagistes chélaxiens depuis le **[[Corbel]]** (ex-province du Chéliax). Son QG était aux **[[Importations du Crépuscule]]** (Kintargo) ; elle s'est ensuite retirée dans une **carrière de granit** (Ménador).
 - **Ambition personnelle de Laslunn** : grâce à sa correspondance avec **[[Voz Lirayne]]**, elle a entendu parler de l'**[[Anneau d'Alséta]]** — mais la Triade ne lui confie pas ses plans. Frustrée, elle a envoyé des agents à [[Brèchemont]] enquêter sur le silence de Voz. Elle ignore encore que **les PJ** ont tué Voz.
-- Face à elle : le **[[Réseau Campanule]]**, réseau clandestin d'abolitionnistes halfelins (Laria Longueroute, « [[Nolly Peltry]] »).
+- Face à elle : le **[[Réseau Campanule]]**, réseau clandestin d'abolitionnistes halfelins ([[Laria Longueroute]], « [[Nolly Peltry]] »).
 
 ## Accroche / mise en place *(p. 8)*
-Les PJ reçoivent une **invitation suspecte** (Heuberk Thropp) et découvrent que le charron **[[Fadelby Vusker]]** a été enlevé → embuscade dans sa boutique (chapitre 1).
+Les PJ reçoivent une **invitation suspecte** ([[Heuberk Thropp]]) et découvrent que le charron **[[Fadelby Vusker]]** a été enlevé → embuscade dans sa boutique (chapitre 1).
 
 ## Déroulé — chapitres
 1. **[[Chapitre 1 — Sur le chemin de Kintargo]]** — *PDF p. 6-27* — Embuscade d'**[[Heuberk Thropp]]**, traversée du **[[Zone relais du portail des Songes|portail des Songes]]** (cercle de guenaudes), défense de **[[Cap cyprès]]** ([[Amnin le Borgne]]). (niv. 9→10)
-2. **[[Chapitre 2 — Des ombres dans la Cité d'argent]]** — *PDF p. 28-47* — Enquête à **[[Kintargo]]**, alliance avec le **[[Réseau Campanule]]**, Importations du Crépuscule, École de dame Docur, Tour Tanessen. (niv. 10)
+2. **[[Chapitre 2 — Des ombres dans la Cité d'argent]]** — *PDF p. 28-47* — Enquête à **[[Kintargo]]**, alliance avec le **[[Réseau Campanule]]**, [[Importations du Crépuscule]], École de dame Docur, [[Tour Tanessen]]. (niv. 10)
 3. **[[Chapitre 3 — La carrière sans issue]]** — *PDF p. 48-59* — Assaut de la **carrière d'Ombrété** (Ménador), affrontement final avec **[[Laslunn]]**. (niv. 11)
 
 **Annexes** : *Le guide du Corbel* (gazetier [[Corbel]]/[[Kintargo]], p. 60-65) · *L'antre des dragons* (bestiaire des dragons, p. 66-71) · Boîte à outils (stat blocks : [[Laslunn]] p. 86, [[Nolly Peltry]]/[[Mialari Docur]] p. 90, p. 72+).

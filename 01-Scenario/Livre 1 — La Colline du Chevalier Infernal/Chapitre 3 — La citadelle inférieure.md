@@ -34,7 +34,7 @@ Souterrain plongé dans les ténèbres (plafonds 3 m couloirs / 4,5 m salles). P
 > Envisager d'épargner Pib et Zarf (les « mites-dragons ») plutôt que d'en faire un simple combat. Voir [[Guide de fixing (Kalnix)]].
 
 **Aile nord (Griffes de braise) :**
-- **B6. Maître des lames** *(Modérée 2)* — bourbiérins **Krikk et Roak** ([[Bourbiérin]]) ; interrogés → révèlent le plan (Malarunk, portail du Chasseur, Dahak). *(p. 37-38, +120 PX pour les infos)*
+- **B6. Maître des lames** *(Modérée 2)* — bourbiérins **Krikk et Roak** ([[Bourbiérin]]) ; interrogés → révèlent le plan (Malarunk, [[Zone relais du portail du Chasseur|portail du Chasseur]], Dahak). *(p. 37-38, +120 PX pour les infos)*
 - **B7. Antichambre** *(Modérée 2)* — bourbiérin **Werrt** + charau-kas **Vénak et Skorp** ([[Charau-ka]]) ; porte nord barricadée (grizzly de B8). *(p. 38-39)*
 - **B8. Appartements du licteur** *(Faible 2)* — **[[Gros Bafouilleur]]** (grizzly enragé) ; livres → emplacements des trésors des caveaux + histoire de l'ordre. *(p. 39-40)*
 - **B9. Salon** *(Modérée 2)* — 3 charau-kas (**Breckez, Sckreep, Zort**). *(p. 40)*
@@ -78,7 +78,7 @@ Souterrain plongé dans les ténèbres (plafonds 3 m couloirs / 4,5 m salles). P
 
 ## Récompenses & progression
 - Butin des caveaux (nombreux objets +1, baguette de guérison, etc.), +30/80/120 PX selon actions.
-- **Révélations** : le plan des [[Griffes de braise]] (réactiver le **portail du Chasseur**, faire venir une armée du Mwangi, **libérer [[Dahak]]**) ; le passage de **[[Voz Lirayne]]** ; le **[[Symbole d'Alséta]]** (clef D8).
+- **Révélations** : le plan des [[Griffes de braise]] (réactiver le **[[Zone relais du portail du Chasseur|portail du Chasseur]]**, faire venir une armée du **[[Étendue du Mwangi|Mwangi]]**, **libérer [[Dahak]]**) ; le passage de **[[Voz Lirayne]]** ; le **[[Symbole d'Alséta]]** (clef D8).
 - **Accès chapitre 4** : tunnel B17 → [[Oreille confite]] à [[Brèchemont]].
 
 ## Bifurcations & imprévus (MJ)
